@@ -291,7 +291,7 @@ footer { font-size: 12px; color: var(--ink-2); padding: 8px 4px 0; display: grid
     view: 'aporte', filtro: 'tudo', gt: 'BBAS3', gtPeriodo: 66,
     editando: false, cfiltro: 'tudo', rf: 'pos', ultimaCompra: null,
     rfForm: null, rfErro: null, rfRemover: false, idx: null, idxIni: null, idxEm: 0, idxErro: null, idxCarregando: false,
-    mercado: null, noticias: null, carteira: null,
+    mercado: null, noticias: null, sessoes: null, carteira: null,
     confirmed: false, slow: false, err: null, readOnly: false,
     escolhida: null, saving: false, pendingRender: false,
     acesso: 'iniciando', user: null, msgLogin: '', erroBanco: '',
@@ -354,7 +354,25 @@ footer { font-size: 12px; color: var(--ink-2); padding: 8px 4px 0; display: grid
       const txt = `Fechamento de ${diaSemana(fe)}, ${dm(fe)}`;
       fresc = n > 2 ? `<span class="pill warn"><span class="dot"></span>${txt} · desatualizado</span>` : `<span class="pill ok"><span class="dot"></span>${txt}</span>`;
     }
-    el.innerHTML = fresc + `<span class="pill accent">Fase ${f.n} · ${esc(f.nome)}</span>`;
+    el.innerHTML = fresc + pregaoHTML() + `<span class="pill accent">Fase ${f.n} · ${esc(f.nome)}</span>`;
+  }
+
+  // Próximo pregão, a partir de data/sessions.json (calendário gravado pela tarefa das 18h43).
+  // A conta é refeita aqui com o relógio de Brasília, para valer também no dia seguinte.
+  function pregaoHTML() {
+    const s = state.sessoes;
+    if (!s || !Array.isArray(s.proximosPregoes)) return '';
+    const agora = new Date(Date.now() - 3 * 3600 * 1000);
+    const hoje = agora.toISOString().slice(0, 10), hora = agora.getUTCHours();
+    const dias = [...new Set([s.ultimoPregao, ...s.proximosPregoes].filter(d => typeof d === 'string'))].sort();
+    const fmt = d => `${diaSemana(d)}, ${dm(d)}`;
+    if (dias.includes(hoje) && hora < 18) return `<span class="pill ok"><span class="dot"></span>Pregão hoje</span>`;
+    const prox = dias.find(d => d > hoje);
+    if (!prox) return '';
+    const amanha = new Date(Date.parse(hoje + 'T12:00:00Z') + 86400000).toISOString().slice(0, 10);
+    const fer = Array.isArray(s.feriados) ? s.feriados.find(x => x && x.d === hoje) : null;
+    const pre = fer && !dias.includes(hoje) ? `Hoje é feriado (${esc(fer.nome)}) · ` : '';
+    return `<span class="pill"><span class="dot"></span>${pre}Próximo pregão: ${prox === amanha ? 'amanhã, ' : ''}${fmt(prox)}</span>`;
   }
 
   function kpisHTML() {
@@ -1075,10 +1093,11 @@ footer { font-size: 12px; color: var(--ink-2); padding: 8px 4px 0; display: grid
   async function carregarDados() {
     clearTimeout(slowTimer);
     slowTimer = setTimeout(() => { if (!state.confirmed) { state.slow = true; renderAll(); } }, 10000);
-    const [m, n] = await Promise.allSettled([lerJSON('mercado'), lerJSON('noticias')]);
+    const [m, n, s] = await Promise.allSettled([lerJSON('mercado'), lerJSON('noticias'), lerJSON('sessions')]);
     clearTimeout(slowTimer);
     if (m.status === 'fulfilled') { state.mercado = m.value; state.confirmed = true; state.slow = false; }
     if (n.status === 'fulfilled') state.noticias = n.value;
+    if (s.status === 'fulfilled') state.sessoes = s.value;
     state.err = (m.status === 'rejected' && !state.mercado) ? 'não consegui ler data/mercado.json' : null;
     state.carregadoEm = Date.now();
     renderAll();

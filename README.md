@@ -36,6 +36,7 @@ Velas diárias com volume e médias de 20 e 50 dias, feitas com [Lightweight Cha
 
 `data/sessions.json` (calendário de pregões da B3, gerado por `python3 scripts/sessoes.py`)
 - `hoje`, `pregaoHoje`, `motivoSemPregao`, `ultimoPregao`, `proximosPregoes[]` (10 datas), `feriados[]: {d, nome, diaUtil}`
+- A página usa esse arquivo para mostrar no topo "Pregão hoje" ou o próximo pregão (e o feriado do dia, se houver), refazendo a conta com o horário de Brasília.
 - Calculado a partir dos feriados nacionais (inclusive Carnaval, Sexta-feira Santa e Corpus Christi, que dependem da Páscoa), da Consciência Negra e de 24/12 e 31/12, quando a B3 não abre. Exceções do calendário oficial da B3 não entram.
 
 Antes de cada commit:
