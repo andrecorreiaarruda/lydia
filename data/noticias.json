@@ -1,6 +1,60 @@
 {
- "atualizadoEm": "2026-11-27T18:45:49-03:00",
+ "atualizadoEm": "2026-11-30T18:45:21-03:00",
  "itens": [
+  {
+   "ativos": [
+    "ITUB4",
+    "BBSE3",
+    "BBAS3"
+   ],
+   "confirma": false,
+   "data": "2026-11-30",
+   "fonte": "Money Times",
+   "id": "2026-11-30-bolsa",
+   "nota": "ITUB4 subiu 2,6% e BBSE3 2,2%; BBAS3 devolveu 1,3%.",
+   "resumo": "O índice subiu 1,01% na segunda, a 178.348 pontos, ainda embalado pela escolha de Trabuco para a Fazenda. O dólar subiu 0,95%, a R$ 5,568, com remessas de lucros ao exterior típicas de fim de ano.",
+   "tema": "macro",
+   "tese": "nao",
+   "tipo": "fato",
+   "titulo": "Ibovespa fecha novembro com alta de 6,2%, a maior desde janeiro",
+   "url": "https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/"
+  },
+  {
+   "ativos": [],
+   "confirma": false,
+   "data": "2026-11-30",
+   "fonte": "Money Times",
+   "id": "2026-11-30-caged",
+   "resumo": "O saldo do Caged foi fraco, e o ministro do Trabalho, Luiz Marinho, atribuiu o resultado aos juros altos, que estariam freando investimento e atividade.",
+   "tema": "macro",
+   "tese": "nao",
+   "tipo": "fato",
+   "titulo": "Economia criou só 3.271 vagas formais em outubro",
+   "url": "https://www.moneytimes.com.br/tempo-real-30-11-2026-davs/"
+  },
+  {
+   "ativos": [],
+   "confirma": false,
+   "data": "2026-11-30",
+   "fonte": "Gazeta do Povo",
+   "id": "2026-11-30-congresso",
+   "leituras": [
+    {
+     "diz": "Um Congresso mais à direita tende a cobrar corte real de despesas e a barrar aumento de impostos, o que pode forçar um ajuste de melhor qualidade.",
+     "quem": "Oposição"
+    },
+    {
+     "diz": "Sem base sólida, reformas fiscais ficam reféns de negociação pontual; por isso faz sentido aprovar a PEC antes da troca da legislatura.",
+     "quem": "Governo e aliados"
+    }
+   ],
+   "resumo": "A partir de fevereiro de 2027, o PL terá as maiores bancadas (121 deputados e 29 senadores), e uma PEC exige 308 votos na Câmara e 49 no Senado. Por isso o governo quer enviar nova proposta fiscal ainda em 2026, e parte da base de Lula resiste ao nome do banqueiro.",
+   "tema": "politica",
+   "tese": "nao",
+   "tipo": "fato",
+   "titulo": "Trabuco terá de negociar ajuste com um Congresso mais à direita",
+   "url": "https://www.gazetadopovo.com.br/republica/trabuco-tera-de-dialogar-com-um-congresso-adverso-para-aprovar-plano-de-ajuste-fiscal/"
+  },
   {
    "ativos": [
     "QQQM",
@@ -310,69 +364,6 @@
    "tipo": "fato",
    "titulo": "Câmara aprova pacote fiscal por 353 a 128 e texto vai à sanção",
    "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-ajuste-fiscal/"
-  },
-  {
-   "ativos": [
-    "QQQM",
-    "NASD11"
-   ],
-   "confirma": false,
-   "data": "2026-11-20",
-   "fonte": "Jornal de Negócios",
-   "id": "2026-11-20-nasdaq",
-   "nota": "O QQQM caiu 5,4% na sexta, para US$ 251,23; o preço no painel só é atualizado no próximo pregão da B3, pois hoje foi feriado aqui.",
-   "resumo": "O S&P 500 caiu 3,49% e entrou em correção, mais de 10% abaixo das máximas de outubro, com o medo de que os investimentos em inteligência artificial não se paguem. A Nvidia, alvo de uma investigação da SEC sobre práticas contábeis, acumulou a sétima semana de queda.",
-   "tema": "carteira",
-   "tese": "observar",
-   "tipo": "fato",
-   "titulo": "Nasdaq despenca 5,3% e Nvidia cai 14% com investigação da SEC",
-   "url": "https://jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-afunda-sob-pressao-da-ia-nasdaq-recua-mais-de-5-nvidia-desce-14"
-  },
-  {
-   "ativos": [],
-   "confirma": false,
-   "data": "2026-11-20",
-   "fonte": "Tribuna do Planalto",
-   "id": "2026-11-20-camara",
-   "leituras": [
-    {
-     "diz": "Aprovar o texto sem mudanças dá previsibilidade ao Orçamento de 2027 e tira um foco de incerteza do câmbio e dos juros.",
-     "quem": "A favor de votar rápido"
-    },
-    {
-     "diz": "A Câmara não deveria carimbar um pacote baseado em receitas incertas; o debate é a chance de incluir cortes de despesa de verdade.",
-     "quem": "A favor de mudar o texto"
-    }
-   ],
-   "resumo": "O relator na Câmara, Mauro Benevides Filho, apresentou parecer sem mudanças de mérito para que o texto não precise voltar ao Senado. A votação ainda depende da aprovação da urgência e da presença de ao menos 257 deputados.",
-   "tema": "politica",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Câmara deve analisar o pacote fiscal na segunda (23)",
-   "url": "https://tribunadoplanalto.com.br/camara-deve-analisar-ajuste-fiscal-de-lula-na-segunda-feira-23/"
-  },
-  {
-   "ativos": [],
-   "confirma": false,
-   "data": "2026-11-20",
-   "fonte": "Brasil 247 (com CNN Brasil)",
-   "id": "2026-11-20-plano",
-   "leituras": [
-    {
-     "diz": "Anunciar um plano futuro sem detalhes nem ministro da Fazenda não reduz a incerteza; o mercado quer medidas concretas agora.",
-     "quem": "Céticos"
-    },
-    {
-     "diz": "Um plano de quatro anos com o vice-presidente envolvido dá horizonte e coordenação ao ajuste, em vez de medidas soltas.",
-     "quem": "Governo e apoiadores"
-    }
-   ],
-   "resumo": "Segundo apuração da CNN Brasil, o presidente quer novos limites para as despesas federais nos próximos quatro anos, preservando programas sociais e investimentos. O ministro do Planejamento disse que a prioridade agora é concluir a votação do pacote atual.",
-   "tema": "politica",
-   "tese": "nao",
-   "tipo": "rumor",
-   "titulo": "Lula prepara plano fiscal para 2027–2030 com Alckmin e Moretti",
-   "url": "https://www.brasil247.com/economia/lula-prepara-novo-plano-fiscal-para-2027-a-2030-e-quer-alckmin-na-elaboracao-das-medidas/"
   }
  ]
 }
