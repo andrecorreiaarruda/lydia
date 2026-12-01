@@ -357,37 +357,68 @@ footer { font-size: 12px; color: var(--ink-2); padding: 8px 4px 0; display: grid
     el.innerHTML = fresc + pregaoHTML() + `<span class="pill accent">Fase ${f.n} · ${esc(f.nome)}</span>`;
   }
 
-  // Próximo pregão, a partir de data/sessions.json (calendário gravado pela tarefa das 18h43).
-  // A conta é refeita aqui com o relógio de Brasília, para valer também no dia seguinte.
+  // Calendário da B3 calculado aqui, a cada acesso, com o relógio de Brasília: fins de semana,
+  // feriados nacionais (inclusive os que dependem da Páscoa), Consciência Negra e 24/12 e 31/12,
+  // quando a B3 não abre. Mesma regra de scripts/sessoes.py. Exceções da B3 não entram.
+  const isoUTC = d => d.toISOString().slice(0, 10);
+  function pascoa(y) {
+    const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25);
+    const g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4;
+    const l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    return Date.UTC(y, Math.floor((h + l - 7 * m + 114) / 31) - 1, ((h + l - 7 * m + 114) % 31) + 1);
+  }
+  const feriadosCache = {};
+  function feriadosAno(y) {
+    if (feriadosCache[y]) return feriadosCache[y];
+    const p = pascoa(y), dia = n => isoUTC(new Date(p + n * 86400000)), fx = (m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    return (feriadosCache[y] = {
+      [fx(1, 1)]: 'Confraternização Universal', [dia(-48)]: 'Carnaval', [dia(-47)]: 'Carnaval', [dia(-2)]: 'Sexta-feira Santa',
+      [fx(4, 21)]: 'Tiradentes', [fx(5, 1)]: 'Dia do Trabalho', [dia(60)]: 'Corpus Christi', [fx(9, 7)]: 'Independência',
+      [fx(10, 12)]: 'Nossa Senhora Aparecida', [fx(11, 2)]: 'Finados', [fx(11, 15)]: 'Proclamação da República',
+      [fx(11, 20)]: 'Consciência Negra', [fx(12, 24)]: 'Véspera de Natal', [fx(12, 25)]: 'Natal', [fx(12, 31)]: 'Último dia do ano'
+    });
+  }
+  const feriado = iso => feriadosAno(+iso.slice(0, 4))[iso] || null;
+  const diaUtil = iso => { const w = new Date(iso + 'T12:00:00Z').getUTCDay(); return w > 0 && w < 6; };
+  const temPregao = iso => diaUtil(iso) && !feriado(iso);
+  const somaDias = (iso, n) => isoUTC(new Date(Date.parse(iso + 'T12:00:00Z') + n * 86400000));
+  // Quarta-feira de Cinzas tem pregão com horário especial (a B3 abre à tarde): não mostra a grade normal
+  const cinzas = iso => iso === isoUTC(new Date(pascoa(+iso.slice(0, 4)) - 46 * 86400000));
+
   function pregaoHTML() {
-    const s = state.sessoes;
-    if (!s || !Array.isArray(s.proximosPregoes)) return '';
     const agora = new Date(Date.now() - 3 * 3600 * 1000);
     const hoje = agora.toISOString().slice(0, 10), min = agora.getUTCHours() * 60 + agora.getUTCMinutes();
-    const dias = [...new Set([s.ultimoPregao, ...s.proximosPregoes].filter(d => typeof d === 'string'))].sort();
     const fmt = d => `${diaSemana(d)}, ${dm(d)}`;
-    // horário só vale dentro da vigência gravada (a B3 muda a grade com o horário de verão dos EUA)
+    // horário vem de data/sessions.json e só vale dentro da vigência (a B3 muda a grade com o horário de verão dos EUA)
+    const s = state.sessoes || {};
     const h = s.horario && typeof s.horario.abertura === 'string' ? s.horario : null;
-    const vale = d => h && (!h.de || d >= h.de) && (!h.ate || d <= h.ate);
+    const vale = d => !!h && !cinzas(d) && (!h.de || d >= h.de) && (!h.ate || d <= h.ate);
+    const especial = d => cinzas(d) ? ' · Quarta-feira de Cinzas, horário especial (confira a B3)' : '';
     const hm = t => { const [a, b] = t.split(':'); return +b ? `${+a}h${b}` : `${+a}h`; };
     const mins = t => { const [a, b] = t.split(':'); return +a * 60 + +b; };
-    const fimDia = vale(hoje) ? mins(h.leilaoAte || h.fechamento) : 18 * 60;
     const pill = (c, t) => `<span class="pill ${c}"><span class="dot"></span>${t}</span>`;
-    if (dias.includes(hoje) && min < fimDia) {
-      if (!vale(hoje)) return pill('ok', 'Pregão hoje');
-      const ab = mins(h.abertura), fe = mins(h.fechamento);
-      if (min < ab) return pill('ok', `Pregão hoje · abre às ${hm(h.abertura)}, fecha às ${hm(h.fechamento)}`);
-      if (min < fe) return pill('ok', `Pregão aberto · fecha às ${hm(h.fechamento)}`);
-      return pill('ok', `Leilão de fechamento até ${hm(h.leilaoAte)}`);
+    let out = '';
+    const fimDia = vale(hoje) ? mins(h.leilaoAte || h.fechamento) : 18 * 60;
+    if (temPregao(hoje) && min < fimDia) {
+      if (!vale(hoje)) out = pill('ok', 'Pregão hoje' + especial(hoje));
+      else if (min < mins(h.abertura)) out = pill('ok', `Pregão hoje · abre às ${hm(h.abertura)}, fecha às ${hm(h.fechamento)}`);
+      else if (min < mins(h.fechamento)) out = pill('ok', `Pregão aberto · fecha às ${hm(h.fechamento)}`);
+      else out = pill('ok', `Leilão de fechamento até ${hm(h.leilaoAte)}`);
+    } else {
+      let prox = somaDias(hoje, 1); while (!temPregao(prox)) prox = somaDias(prox, 1);
+      const fHoje = feriado(hoje);
+      const pre = fHoje ? `Hoje é feriado (${esc(fHoje)}), sem pregão · ` : '';
+      const hor = vale(prox) ? ` · ${hm(h.abertura)} às ${hm(h.fechamento)}` : especial(prox);
+      out = pill(fHoje ? 'warn' : '', `${pre}Próximo pregão: ${prox === somaDias(hoje, 1) ? 'amanhã, ' : ''}${fmt(prox)}${hor}`);
     }
-    const prox = dias.find(d => d > hoje);
-    if (!prox) return '';
-    const amanha = new Date(Date.parse(hoje + 'T12:00:00Z') + 86400000).toISOString().slice(0, 10);
-    const fer = Array.isArray(s.feriados) ? s.feriados.find(x => x && x.d === hoje) : null;
-    const pre = fer && !dias.includes(hoje) ? `Hoje é feriado (${esc(fer.nome)}) · ` : '';
-    const hor = vale(prox) ? ` · ${hm(h.abertura)} às ${hm(h.fechamento)}` : '';
-    return pill('', `${pre}Próximo pregão: ${prox === amanha ? 'amanhã, ' : ''}${fmt(prox)}${hor}`);
+    // próximo feriado em dia útil nos próximos 30 dias (o de hoje já aparece acima)
+    for (let n = 1; n <= 30; n++) {
+      const d = somaDias(hoje, n), f = feriado(d);
+      if (f && diaUtil(d)) { out += pill('warn', `B3 fechada ${n === 1 ? 'amanhã' : fmt(d)} · ${esc(f)}`); break; }
+    }
+    return out;
   }
+
 
 
   function kpisHTML() {
@@ -1120,6 +1151,8 @@ footer { font-size: 12px; color: var(--ink-2); padding: 8px 4px 0; display: grid
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible' && Date.now() - state.carregadoEm > 20 * 60 * 1000) carregarDados();
   });
+  // o selo do pregão depende da hora: redesenha a cada minuto enquanto a página está aberta
+  setInterval(() => { if (state.acesso === 'ok' && document.visibilityState === 'visible') renderPills(); }, 60e3);
 
   // ---------- plano: fases pessoais guardadas no Firestore ----------
   function validarPlano(p) {

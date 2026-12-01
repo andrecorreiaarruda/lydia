@@ -37,7 +37,7 @@ Velas diárias com volume e médias de 20 e 50 dias, feitas com [Lightweight Cha
 `data/sessions.json` (calendário de pregões da B3, gerado por `python3 scripts/sessoes.py`)
 - `hoje`, `pregaoHoje`, `motivoSemPregao`, `ultimoPregao`, `proximosPregoes[]` (10 datas), `feriados[]: {d, nome, diaUtil}`
 - `horario`: `{de, ate, preAbertura, abertura, fechamento, leilaoAte, fonte, url}` do mercado à vista de ações, conferido na grade oficial da B3 e gravado em `HORARIOS` dentro de `scripts/sessoes.py`. A B3 muda o horário quando começa e termina o horário de verão dos EUA; fora da vigência o campo sai `null` e a página mostra só a data, até alguém acrescentar a nova grade.
-- A página usa esse arquivo para mostrar no topo "Pregão hoje" ou o próximo pregão (e o feriado do dia, se houver), refazendo a conta com o horário de Brasília.
+- A página calcula o mesmo calendário sozinha a cada acesso (função `feriadosAno` em `index.html`, mesma regra do script) e mostra no topo se há pregão, o horário, o próximo pregão e o próximo feriado em dia útil nos 30 dias seguintes. De `data/sessions.json` ela usa só o `horario`. O selo se redesenha a cada minuto.
 - Calculado a partir dos feriados nacionais (inclusive Carnaval, Sexta-feira Santa e Corpus Christi, que dependem da Páscoa), da Consciência Negra e de 24/12 e 31/12, quando a B3 não abre. Exceções do calendário oficial da B3 não entram.
 
 Antes de cada commit:
