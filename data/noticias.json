@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T12:55:00-03:00",
+ "atualizadoEm": "2026-12-01T18:55:00-03:00",
  "itens": [
   {
    "id": "2026-12-01-bb",
@@ -37,24 +37,43 @@
    "id": "2026-12-01-trabuco",
    "data": "2026-12-01",
    "tema": "politica",
-   "titulo": "Trabuco faz primeira fala como futuro ministro e começa a transição",
-   "resumo": "O futuro ministro da Fazenda fala nesta terça no almoço de fim de ano da Febraban, ao lado de Dario Durigan, e a transição na pasta deve correr ao longo de dezembro. Ele assume em janeiro de 2027 e deve participar da proposta de ajuste nas despesas obrigatórias.",
-   "fonte": "Exame",
-   "url": "https://exame.com/invest/mercados/o-que-o-mercado-espera-da-primeira-fala-de-trabuco-como-futuro-ministro-da-fazenda/",
+   "titulo": "Trabuco promete metas fiscais e conter gastos no primeiro discurso",
+   "resumo": "No almoço da Febraban, o futuro ministro da Fazenda disse que vai cumprir as metas, conter despesas e estabilizar a dívida, sem abrir mão das políticas sociais, e pediu apoio do Congresso e do Judiciário. Ele também defendeu mais coordenação com o Banco Central para baixar o custo do crédito.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/economia/2026/12/1/trabuco-faz-1-discurso-apos-indicacao-para-a-fazenda-em-evento-da-febraban-veja-o-que-ele-disse",
    "ativos": [],
    "tipo": "fato",
    "tese": "nao",
    "confirma": false,
    "leituras": [
     {
-     "quem": "Quem aposta na escolha",
-     "diz": "um banqueiro experiente na Fazenda dá credibilidade ao ajuste e pode baixar juros e dólar, como o mercado já sinalizou na semana passada."
+     "quem": "Quem gostou do discurso",
+     "diz": "o compromisso explícito com metas e com a estabilização da dívida, vindo de um banqueiro respeitado, ajuda a ancorar expectativas e pode abrir espaço para juros menores."
     },
     {
-     "quem": "Quem desconfia",
-     "diz": "o nome sozinho não corta gastos; sem apoio do Planalto e do Congresso a medidas impopulares, o efeito sobre as contas pode ser pequeno."
+     "quem": "Quem ficou cético",
+     "diz": "o discurso repetiu promessas genéricas sem dizer quais gastos serão cortados, e manter todas as políticas sociais torna o ajuste difícil; a bolsa caiu no mesmo dia."
     }
    ]
+  },
+  {
+   "id": "2026-12-01-bolsa",
+   "data": "2026-12-01",
+   "tema": "macro",
+   "titulo": "Ibovespa cai 2,1% e dólar sobe a R$ 5,59 à espera de detalhes do ajuste",
+   "resumo": "A bolsa fechou aos 174,6 mil pontos e o dólar subiu 0,33%, com investidores frustrados pela falta de medidas concretas na fala de Trabuco. Bancos como Itaú, BTG e BB Seguridade caíram mais de 3%.",
+   "nota": "O dia devolveu parte da alta de novembro nas ações da carteira; os FIIs também recuaram, com o PVBI11 perdendo mais de 4%.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-sobe-mercado-espera-trabuco/",
+   "ativos": [
+    "ITUB4",
+    "BPAC11",
+    "BBSE3",
+    "CXSE3"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
   },
   {
    "ativos": [
