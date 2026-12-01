@@ -53,6 +53,21 @@ def feriados(ano: int) -> dict:
     return dict(sorted(f.items()))
 
 
+# Horário do mercado à vista de ações, conferido na grade oficial da B3.
+# A B3 muda o horário quando começa e termina o horário de verão dos EUA; fora da vigência,
+# o arquivo sai sem horário (null) até alguém conferir a nova grade e acrescentar aqui.
+HORARIOS = [
+    {"de": "2026-11-03", "ate": "2027-03-12", "preAbertura": "09:45", "abertura": "10:00",
+     "fechamento": "17:55", "leilaoAte": "18:00", "fonte": "B3",
+     "url": "https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/"},
+]
+
+
+def horario(d: date):
+    iso = d.isoformat()
+    return next((h for h in HORARIOS if h["de"] <= iso <= h["ate"]), None)
+
+
 def tem_pregao(d: date, fer: dict) -> bool:
     return d.weekday() < 5 and d not in fer
 
@@ -82,6 +97,7 @@ def main():
         "motivoSemPregao": None if tem_pregao(hoje, fer) else (fer.get(hoje) or "fim de semana"),
         "ultimoPregao": ultimo.isoformat(),
         "proximosPregoes": proximos,
+        "horario": horario(hoje),
         "feriados": [{"d": k.isoformat(), "nome": v, "diaUtil": k.weekday() < 5}
                      for k, v in fer.items() if k >= hoje - timedelta(days=31)],
         "aviso": "Calendário calculado a partir dos feriados nacionais e das regras fixas da B3; confira o calendário oficial da B3 para exceções.",

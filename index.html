@@ -363,17 +363,32 @@ footer { font-size: 12px; color: var(--ink-2); padding: 8px 4px 0; display: grid
     const s = state.sessoes;
     if (!s || !Array.isArray(s.proximosPregoes)) return '';
     const agora = new Date(Date.now() - 3 * 3600 * 1000);
-    const hoje = agora.toISOString().slice(0, 10), hora = agora.getUTCHours();
+    const hoje = agora.toISOString().slice(0, 10), min = agora.getUTCHours() * 60 + agora.getUTCMinutes();
     const dias = [...new Set([s.ultimoPregao, ...s.proximosPregoes].filter(d => typeof d === 'string'))].sort();
     const fmt = d => `${diaSemana(d)}, ${dm(d)}`;
-    if (dias.includes(hoje) && hora < 18) return `<span class="pill ok"><span class="dot"></span>Pregão hoje</span>`;
+    // horário só vale dentro da vigência gravada (a B3 muda a grade com o horário de verão dos EUA)
+    const h = s.horario && typeof s.horario.abertura === 'string' ? s.horario : null;
+    const vale = d => h && (!h.de || d >= h.de) && (!h.ate || d <= h.ate);
+    const hm = t => { const [a, b] = t.split(':'); return +b ? `${+a}h${b}` : `${+a}h`; };
+    const mins = t => { const [a, b] = t.split(':'); return +a * 60 + +b; };
+    const fimDia = vale(hoje) ? mins(h.leilaoAte || h.fechamento) : 18 * 60;
+    const pill = (c, t) => `<span class="pill ${c}"><span class="dot"></span>${t}</span>`;
+    if (dias.includes(hoje) && min < fimDia) {
+      if (!vale(hoje)) return pill('ok', 'Pregão hoje');
+      const ab = mins(h.abertura), fe = mins(h.fechamento);
+      if (min < ab) return pill('ok', `Pregão hoje · abre às ${hm(h.abertura)}, fecha às ${hm(h.fechamento)}`);
+      if (min < fe) return pill('ok', `Pregão aberto · fecha às ${hm(h.fechamento)}`);
+      return pill('ok', `Leilão de fechamento até ${hm(h.leilaoAte)}`);
+    }
     const prox = dias.find(d => d > hoje);
     if (!prox) return '';
     const amanha = new Date(Date.parse(hoje + 'T12:00:00Z') + 86400000).toISOString().slice(0, 10);
     const fer = Array.isArray(s.feriados) ? s.feriados.find(x => x && x.d === hoje) : null;
     const pre = fer && !dias.includes(hoje) ? `Hoje é feriado (${esc(fer.nome)}) · ` : '';
-    return `<span class="pill"><span class="dot"></span>${pre}Próximo pregão: ${prox === amanha ? 'amanhã, ' : ''}${fmt(prox)}</span>`;
+    const hor = vale(prox) ? ` · ${hm(h.abertura)} às ${hm(h.fechamento)}` : '';
+    return pill('', `${pre}Próximo pregão: ${prox === amanha ? 'amanhã, ' : ''}${fmt(prox)}${hor}`);
   }
+
 
   function kpisHTML() {
     const s = ind('selic'), c = ind('cdi'), i = ind('ipca12m'), u = ind('usdbrl'), b = ind('ibov');
