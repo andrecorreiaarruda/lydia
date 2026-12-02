@@ -1,6 +1,40 @@
 {
- "atualizadoEm": "2026-12-02T12:55:00-03:00",
+ "atualizadoEm": "2026-12-02T19:10:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-02-bolsa",
+   "data": "2026-12-02",
+   "tema": "macro",
+   "titulo": "Ibovespa cai 1,15% com PIB fraco; dólar fica estável",
+   "resumo": "A bolsa fechou aos 172,6 mil pontos, pressionada pela queda da economia no terceiro trimestre e pela cautela fiscal. O dólar terminou praticamente parado, a R$ 5,587.",
+   "texto": "O Ibovespa terminou a quarta-feira com queda de 1,15%, aos 172.625 pontos, no segundo dia seguido de perdas. Na véspera, o índice já tinha recuado 2,08%. O dólar comercial ficou praticamente estável, com alta de 0,01%, a R$ 5,587.\n\nO principal peso do dia foi o PIB do terceiro trimestre, que encolheu 0,4% em relação ao trimestre anterior, segundo o IBGE. Foi a primeira retração em mais de cinco anos e veio um pouco pior do que os analistas esperavam. Entre as maiores quedas do índice esteve a Magazine Luiza, com tombo de 11%; a Embraer subiu quase 4% e foi o destaque positivo.\n\nOs analistas leram o dado de dois jeitos. Para o lucro das empresas que dependem do consumo interno, uma economia mais fraca é má notícia. Para os juros, ela reforça a ideia de que a Selic alta já está freando a atividade, o que pode antecipar o início dos cortes em 2027.\n\nO mercado também acompanha a transição na Fazenda, de Dario Durigan para Luiz Carlos Trabuco, e o envio da proposta de ajuste nas despesas obrigatórias. O próximo grande evento é a reunião do Copom, nos dias 8 e 9 de dezembro.",
+   "nota": "Os bancos da carteira caíram de novo (BBAS3, ITUB4 e CXSE3), enquanto BPAC11 e VALE3 fecharam em alta.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-cai-115-172-mil-pontos-pib-fraco-cautela-fiscal/",
+   "ativos": [
+    "BBAS3",
+    "ITUB4",
+    "CXSE3"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-02-tesouro",
+   "data": "2026-12-02",
+   "tema": "macro",
+   "titulo": "Taxas do Tesouro Direto recuam depois da fala de Trabuco",
+   "resumo": "Prefixados e títulos atrelados à inflação passaram a pagar um pouco menos nesta quarta. O maior recuo foi do IPCA+ 2050, de 7,22% para 7,10% acima da inflação.",
+   "texto": "Os títulos do Tesouro Direto abriram a quarta-feira pagando um pouco menos do que no fechamento de terça. O movimento veio um dia depois do primeiro discurso de Luiz Carlos Trabuco como futuro ministro da Fazenda, em que ele prometeu cumprir as metas fiscais e conter o crescimento dos gastos.\n\nNos prefixados, o Tesouro Prefixado 2029 passou a pagar 13,65% ao ano, o 2032 foi para 14,12% e o 2037 com juros semestrais, para 14,24%. As quedas foram de poucos centésimos, um pouco maiores nos prazos longos.\n\nEntre os títulos corrigidos pela inflação, o destaque foi o IPCA+ 2050, cuja taxa real caiu de 7,22% para 7,10% ao ano. Os demais IPCA+, RendA+ e Educa+ recuaram menos de um décimo de ponto.\n\nTaxa menor significa que o título ficou mais caro: quem já tem o papel ganha com a marcação a mercado, e quem compra agora trava um retorno um pouco menor. O próximo ponto de atenção é o Copom, nos dias 8 e 9 de dezembro.",
+   "nota": "Para as compras de renda fixa do plano, as taxas seguem altas em termos históricos, mesmo com o recuo do dia.",
+   "fonte": "InvestNews",
+   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-taxas-recuam-02122026/",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-02-pib",
    "data": "2026-12-02",
@@ -8,8 +42,8 @@
    "titulo": "PIB cai 0,4% no terceiro trimestre, primeira queda desde 2021",
    "resumo": "Segundo o IBGE, os serviços recuaram 0,4%, o consumo das famílias caiu 0,1% e o investimento 0,7%, enquanto indústria e agropecuária cresceram. O resultado veio um pouco pior que a queda de 0,3% esperada pelo mercado.",
    "nota": "Economia esfriando pode pesar sobre o crédito dos bancos da carteira e, ao mesmo tempo, reforça a discussão sobre quando a Selic começa a cair.",
-   "fonte": "IBGE",
-   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
    "ativos": [
     "ITUB4",
     "BBAS3",
@@ -17,7 +51,8 @@
    ],
    "tipo": "fato",
    "tese": "observar",
-   "confirma": false
+   "confirma": false,
+   "texto": "A economia brasileira encolheu 0,4% no terceiro trimestre de 2026 em relação ao segundo, na série com ajuste sazonal, segundo o IBGE. É o primeiro resultado trimestral negativo desde o segundo trimestre de 2021, quando o recuo foi de 0,7%. A pesquisa da Reuters com analistas esperava queda um pouco menor, de 0,3%.\n\nO IBGE também revisou para baixo o segundo trimestre, de alta de 0,5% para 0,3%. Na comparação com o mesmo período de 2025, o PIB ainda cresceu 1,1%; no ano até setembro, a alta acumulada é de 1,9%.\n\nOs serviços, que são a maior parte da economia, recuaram 0,4%, a primeira queda do setor desde 2020, com comércio, informação e comunicação e administração pública no vermelho. Indústria (1,0%) e agropecuária (0,6%) cresceram. Pelo lado da demanda, o consumo das famílias caiu 0,1% e o investimento, 0,7%.\n\nO dado reforça que os juros altos estão freando a atividade. Isso pesa no lucro das empresas e no crédito dos bancos, mas também alimenta a discussão sobre quando o Banco Central começa a cortar a Selic; a próxima reunião do Copom é nos dias 8 e 9 de dezembro."
   },
   {
    "id": "2026-12-02-ifix",
