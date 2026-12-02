@@ -17,7 +17,7 @@ Painel de fim de dia: indicadores, carteira-alvo, renda fixa e notícias. Não �
 - `ativos.{TICKER}`: `{preco, var, dy, pvp, pl, ultimoRend: {valor, dataCom, pagamento}, data, obs, fonte, url, hist: [{d, p}], velas: [{d, o, h, l, c, v}]}` (no máximo 60 pontos em `hist` e 250 velas diárias em `velas`, da mais antiga para a mais nova)
 
 `data/noticias.json`
-- `atualizadoEm`, `itens[]`: `{id, data, tema: carteira|macro|politica, titulo, resumo, nota?, fonte, url, ativos[], tipo: fato|opiniao|rumor, tese: nao|observar|risco, confirma, contraponto?, leituras: [{quem, diz}, {quem, diz}]}` (7 dias, até 25 itens, da mais nova para a mais antiga)
+- `atualizadoEm`, `itens[]`: `{id, data, tema: carteira|macro|politica, titulo, resumo, texto?, nota?, fonte, url, ativos[], tipo: fato|opiniao|rumor, tese: nao|observar|risco, confirma, contraponto?, leituras: [{quem, diz}, {quem, diz}]}` (7 dias, até 25 itens, da mais nova para a mais antiga). `texto` é a leitura completa mostrada dentro do painel, escrita com as próprias palavras em 3 a 5 parágrafos separados por linha em branco; nunca é cópia da matéria.
 
 As velas vêm da [brapi.dev](https://brapi.dev) (plano gratuito: velas diárias, até 3 meses por chamada, 1 ativo por vez):
 

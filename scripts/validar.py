@@ -235,6 +235,11 @@ def conferir_noticias(n):
             erro(f"{nome}.confirma: true ou false")
         elif x["confirma"] and not texto(x.get("contraponto")):
             erro(f"{nome}.contraponto: obrigatório quando confirma é true")
+        tx = x.get("texto")
+        if tx is not None and (not isinstance(tx, str) or len(tx) > 4000):
+            erro(f"{nome}.texto: texto de até 4000 caracteres")
+        elif isinstance(tx, str) and tx.strip() and len(tx.split()) < 60:
+            avisos.append(f"{nome}.texto: curto demais para a leitura completa")
         le = x.get("leituras")
         if x.get("tema") == "politica" or le is not None:
             if not isinstance(le, list) or len(le) != 2 or not all(isinstance(y, dict) and texto(y.get("quem")) and texto(y.get("diz")) for y in le):
