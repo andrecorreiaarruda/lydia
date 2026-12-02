@@ -1,6 +1,85 @@
 {
- "atualizadoEm": "2026-12-01T18:55:00-03:00",
+ "atualizadoEm": "2026-12-02T12:55:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-02-pib",
+   "data": "2026-12-02",
+   "tema": "macro",
+   "titulo": "PIB cai 0,4% no terceiro trimestre, primeira queda desde 2021",
+   "resumo": "Segundo o IBGE, os serviços recuaram 0,4%, o consumo das famílias caiu 0,1% e o investimento 0,7%, enquanto indústria e agropecuária cresceram. O resultado veio um pouco pior que a queda de 0,3% esperada pelo mercado.",
+   "nota": "Economia esfriando pode pesar sobre o crédito dos bancos da carteira e, ao mesmo tempo, reforça a discussão sobre quando a Selic começa a cair.",
+   "fonte": "IBGE",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+   "ativos": [
+    "ITUB4",
+    "BBAS3",
+    "BPAC11"
+   ],
+   "tipo": "fato",
+   "tese": "observar",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-02-ifix",
+   "data": "2026-12-02",
+   "tema": "carteira",
+   "titulo": "IFIX cai 2% no primeiro pregão de dezembro",
+   "resumo": "O índice de fundos imobiliários fechou a terça (1º) aos 3.616 pontos, na mínima do dia. KNRI11 e XPLG11 seguiam em queda forte nesta quarta.",
+   "nota": "Os FIIs da carteira acompanharam a queda do setor; os rendimentos de dezembro (data com 30/11) já estão garantidos para quem tinha cota.",
+   "fonte": "FIIs.com.br",
+   "url": "https://fiis.com.br/noticias/ifix-fechamento-011226-vrtm11-brcr11/",
+   "ativos": [
+    "KNRI11",
+    "XPLG11",
+    "HGLG11",
+    "PVBI11",
+    "KNCR11",
+    "KNSC11",
+    "RBRP11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-02-bb",
+   "data": "2026-12-02",
+   "tema": "carteira",
+   "titulo": "Planalto procura nome de carreira para presidir o BB",
+   "resumo": "Segundo a imprensa, a saída de Tarciana Medeiros é dada como quase certa e o governo prefere um funcionário de carreira; Paulo Caffarelli e Marcelo Labuto estão entre os nomes citados. Ainda não há anúncio oficial.",
+   "nota": "A escolha do novo presidente vai indicar se o BB prioriza rentabilidade ou políticas de governo, o que pesa nos dividendos do BBAS3.",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/politica/planalto-avalia-nomes-de-carreira-para-comandar-o-banco-do-brasil/",
+   "ativos": [
+    "BBAS3"
+   ],
+   "tipo": "rumor",
+   "tese": "observar",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-02-seletivo",
+   "data": "2026-12-02",
+   "tema": "politica",
+   "titulo": "Congresso instala comissão da MP do Imposto Seletivo",
+   "resumo": "A comissão mista que analisa as alíquotas de 2027 do chamado imposto do pecado, sobre bebidas, cigarros e outros produtos, deve ser instalada nesta quarta. O relator diz ter acordo com os setores para votar ainda este ano.",
+   "fonte": "PlatôBR",
+   "url": "https://platobr.com.br/imposto-do-pecado-relator-diz-ter-acordo-com-setores-economicos-para-votar-mp-este-ano",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem defende o imposto",
+     "diz": "tributar produtos que causam danos à saúde e ao ambiente cobre parte do custo que eles geram ao SUS e ajuda a compensar a redução de outros tributos na reforma."
+    },
+    {
+     "quem": "Quem critica",
+     "diz": "o imposto aumenta a carga sobre o consumidor, abre espaço para o governo arrecadar mais escolhendo setores e pesa mais no bolso dos mais pobres."
+    }
+   ]
+  },
   {
    "id": "2026-12-01-bb",
    "data": "2026-12-01",
@@ -282,60 +361,6 @@
    "tipo": "fato",
    "titulo": "Lula discute PEC para conter despesas obrigatórias",
    "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-discute-pec-fiscal-com-alckmin-e-tres-ministros"
-  },
-  {
-   "ativos": [
-    "VALE3"
-   ],
-   "confirma": false,
-   "data": "2026-11-24",
-   "fonte": "InfoMoney",
-   "id": "2026-11-24-vale",
-   "nota": "VALE3 acumula forte queda desde o 3º trimestre; o dividendo ordinário segue a política normal, mas os extras ficam menos prováveis.",
-   "resumo": "A ação fechou a R$ 55,24, pressionada pelo minério perto de US$ 90, custos em alta e revisões negativas de analistas. Analistas dizem que a geração de caixa ficou mais incerta e que a empresa tem priorizado reduzir dívida em vez de pagar proventos extraordinários.",
-   "tema": "carteira",
-   "tese": "observar",
-   "tipo": "fato",
-   "titulo": "Vale cai 5,4% com minério fraco e dúvida sobre dividendos extras",
-   "url": "https://www.infomoney.com.br/mercados/por-que-a-vale-vale3-caiu-mais-de-5-nesta-terca/"
-  },
-  {
-   "ativos": [
-    "VALE3"
-   ],
-   "confirma": false,
-   "data": "2026-11-24",
-   "fonte": "BPMoney",
-   "id": "2026-11-24-bolsa",
-   "resumo": "O Ibovespa chegou a subir pela manhã com a queda dos juros futuros após a aprovação do pacote, mas fechou em baixa de 0,43%. Também foi sancionada a lei que muda regras de execução do Orçamento e permite excluir até R$ 10,5 bilhões da meta fiscal de 2026.",
-   "tema": "macro",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Bolsa perde força com Vale e Petrobras; dólar recua a R$ 5,91",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-com-pressao-de-vale-e-petrobras/"
-  },
-  {
-   "ativos": [],
-   "confirma": false,
-   "data": "2026-11-24",
-   "fonte": "Tribuna do Norte",
-   "id": "2026-11-24-sancao",
-   "leituras": [
-    {
-     "diz": "Com a lei em vigor, o governo tem instrumentos para conter gastos já em 2027 e dar previsibilidade ao Orçamento.",
-     "quem": "A favor"
-    },
-    {
-     "diz": "Restringir compensações tributárias pesa sobre as empresas, e a maior parte do ajuste depende de receitas que podem não se confirmar.",
-     "quem": "Contra"
-    }
-   ],
-   "resumo": "A Lei Complementar 239/2026 foi publicada horas após a votação na Câmara: reduz de 2,5% para 2% o limite de crescimento real das despesas, dobra o corte de benefícios tributários e restringe compensações de tributos. A sanção abre caminho para um novo bloqueio de gastos.",
-   "tema": "politica",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Lula sanciona sem vetos o pacote fiscal",
-   "url": "https://tribunadonorte.com.br/politica/lula-sanciona-sem-vetos-projeto-de-ajuste-fiscal/"
   }
  ]
 }
