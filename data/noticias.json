@@ -1,6 +1,30 @@
 {
- "atualizadoEm": "2026-12-02T19:10:00-03:00",
+ "atualizadoEm": "2026-12-03T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-03-pec",
+   "data": "2026-12-03",
+   "tema": "politica",
+   "titulo": "Fazenda prepara PEC de cerca de R$ 20 bilhões para conter gastos obrigatórios",
+   "resumo": "Dario Durigan disse que o governo elabora uma emenda constitucional para frear o crescimento das despesas obrigatórias, que será discutida com Lula e com Trabuco antes de ir ao Congresso. A ideia é enviar o texto ainda em dezembro.",
+   "texto": "O ministro da Fazenda, Dario Durigan, confirmou na quarta-feira (2) que a equipe econômica está escrevendo uma proposta de emenda à Constituição para controlar o crescimento das despesas obrigatórias. O texto ainda passará pelo presidente Lula e pelo futuro ministro, Luiz Carlos Trabuco, antes de ser enviado ao Congresso.\n\nO impacto estimado é de cerca de R$ 20 bilhões, mas o conteúdo final e o valor exato ainda não foram fechados. Segundo Durigan, a medida não mira o Orçamento de 2026: a ideia é mudar as regras de crescimento desses gastos para abrir espaço nas contas dos próximos anos.\n\nA PEC é tratada como a segunda etapa do ajuste fiscal. A primeira, um projeto de lei complementar, passou na Câmara em 23 de novembro e foi sancionada no dia seguinte. O governo quer mandar a emenda ao Legislativo ainda em dezembro, para que seja analisada antes do recesso; Durigan também vai levar ao presidente do Senado, Davi Alcolumbre, a lista de temas econômicos pendentes.\n\nEnquanto isso, Trabuco começou nesta semana as reuniões de transição em Brasília, e as decisões da Fazenda até o fim do ano passam a ser compartilhadas com ele. Uma PEC precisa de dois turnos de votação em cada Casa, com 308 votos na Câmara e 49 no Senado.",
+   "fonte": "Brasil em Folhas",
+   "url": "https://brasilemfolhas.com.br/2026/12/governo-prepara-pec-de-controle-de-gastos-publicos/",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem defende a PEC",
+     "diz": "limitar o crescimento das despesas obrigatórias é a única forma de o arcabouço fiscal parar de pé, e fazer isso por emenda dá mais segurança ao ajuste do que medidas pontuais."
+    },
+    {
+     "quem": "Quem critica",
+     "diz": "R$ 20 bilhões é pouco perto do tamanho do problema, e mexer em pisos de saúde e educação pode tirar recursos de serviços essenciais sem atacar outras fontes de gasto."
+    }
+   ]
+  },
   {
    "id": "2026-12-02-bolsa",
    "data": "2026-12-02",
@@ -327,75 +351,6 @@
    "tipo": "fato",
    "titulo": "Prévia da inflação sobe 0,22% em novembro, abaixo do esperado",
    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-26112026/#ipca15"
-  },
-  {
-   "ativos": [
-    "BPAC11",
-    "BBAS3",
-    "VALE3",
-    "ITUB4"
-   ],
-   "confirma": false,
-   "data": "2026-11-25",
-   "fonte": "Money Times",
-   "id": "2026-11-25-bolsa",
-   "nota": "Dia de alta ampla na carteira: BPAC11 +5,9%, BBAS3 +3,6%, VALE3 +3,1% e FIIs de tijolo em recuperação.",
-   "resumo": "O Ibovespa recuperou os 166 mil pontos e o dólar caiu 1,59%, ajudados pela expectativa de uma PEC que limite gastos e pela especulação sobre o nome do ministro da Fazenda. Os bancos lideraram, com o BTG subindo 5,9%.",
-   "tema": "macro",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Bolsa sobe 1,6% e dólar cai a R$ 5,82",
-   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-alta-e-recupera-os-166-mil-pontos-com-pec-fiscal-e-expectativas-sobre-equipe-economica-de-lula-davs/"
-  },
-  {
-   "ativos": [
-    "BBAS3",
-    "BBSE3",
-    "CXSE3"
-   ],
-   "confirma": false,
-   "data": "2026-11-25",
-   "fonte": "Money Times",
-   "id": "2026-11-25-trabuco",
-   "leituras": [
-    {
-     "diz": "Um nome com experiência no setor privado e credibilidade técnica ajudaria a reduzir os prêmios de risco e o custo da dívida.",
-     "quem": "Mercado"
-    },
-    {
-     "diz": "Colocar um banqueiro no comando da economia pode aproximar demais a política econômica dos interesses do setor financeiro.",
-     "quem": "Críticos da indicação"
-    }
-   ],
-   "resumo": "Circulou a informação de que Luiz Carlos Trabuco, presidente do conselho do Bradesco, pode ser nomeado ministro da Fazenda a partir de 2027. Não há confirmação do governo.",
-   "tema": "politica",
-   "tese": "nao",
-   "tipo": "rumor",
-   "titulo": "Mercado reage à hipótese de Trabuco, do Bradesco, na Fazenda",
-   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-alta-e-recupera-os-166-mil-pontos-com-pec-fiscal-e-expectativas-sobre-equipe-economica-de-lula-davs/#trabuco"
-  },
-  {
-   "ativos": [],
-   "confirma": false,
-   "data": "2026-11-25",
-   "fonte": "SBT News",
-   "id": "2026-11-25-pec",
-   "leituras": [
-    {
-     "diz": "Sem mexer nas despesas que crescem por regra constitucional, nenhum ajuste se sustenta; a PEC ataca o problema na raiz.",
-     "quem": "A favor"
-    },
-    {
-     "diz": "Limitar os pisos de saúde e educação pode reduzir serviços para quem mais depende deles; o ajuste deveria vir de outras fontes.",
-     "quem": "Contra"
-    }
-   ],
-   "resumo": "O presidente reuniu Alckmin, os ministros da Fazenda, do Planejamento e da Casa Civil e o presidente do Banco Central para tratar de uma emenda constitucional de ajuste ainda em 2026. Segundo relatos, a proposta deve limitar o crescimento de gastos com saúde, educação e emendas parlamentares.",
-   "tema": "politica",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Lula discute PEC para conter despesas obrigatórias",
-   "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-discute-pec-fiscal-com-alckmin-e-tres-ministros"
   }
  ]
 }
