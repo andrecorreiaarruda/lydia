@@ -1,6 +1,67 @@
 {
- "atualizadoEm": "2026-12-03T12:58:00-03:00",
+ "atualizadoEm": "2026-12-03T19:15:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-03-moodys",
+   "data": "2026-12-03",
+   "tema": "carteira",
+   "titulo": "Moody's rebaixa nota individual do BB, mas mantém rating Ba1",
+   "resumo": "A agência cortou de Ba1 para Ba2 a avaliação que mede a força do banco sem ajuda do governo, citando menor formação de capital. O rating principal ficou em Ba1, com perspectiva estável, sustentado pela expectativa de apoio da União.",
+   "texto": "A Moody's publicou nesta quinta-feira (3) uma revisão do Banco do Brasil. A agência manteve em Ba1 a nota principal do banco, com perspectiva estável, mas rebaixou de Ba1 para Ba2 a chamada avaliação de crédito de base, que mede a saúde financeira da instituição como se ela tivesse de enfrentar uma crise sozinha, sem socorro do governo.\n\nO motivo apontado foi a perda de capacidade de absorver prejuízos. Segundo a Moody's, o banco formou menos capital nos últimos anos, em parte porque distribuiu uma fatia maior do lucro aos acionistas, e seus indicadores de capital estão abaixo dos grandes bancos privados. Um título de capital emitido no exterior por uma subsidiária também caiu, de B1 para B2.\n\nO que segurou a nota principal foi a expectativa de que a União, controladora do banco, o apoiaria numa situação extrema. A agência também destacou pontos fortes: a ampla base de depósitos, o peso no sistema financeiro, a presença no agronegócio e a liquidez considerada robusta.\n\nA revisão chega depois do terceiro trimestre fraco, com lucro em forte queda, e em meio à discussão sobre a troca no comando do banco. As ações caíram de novo no dia.",
+   "nota": "Menos capital sobrando tende a pressionar o pagamento de dividendos do BBAS3 nos próximos trimestres; vale acompanhar o próximo balanço e a política de proventos.",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/moodys-corta-nota-do-banco-do-brasil-bbas3-mas-mantem-rating-por-expectativa-de-apoio-do-governo-mlim/",
+   "ativos": [
+    "BBAS3"
+   ],
+   "tipo": "fato",
+   "tese": "observar",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-03-pacote",
+   "data": "2026-12-03",
+   "tema": "politica",
+   "titulo": "Governo deve apresentar novo pacote fiscal na sexta; saúde e educação ficam fora do teto",
+   "resumo": "Segundo o Broadcast, Lula, Alcolumbre e Motta combinaram anunciar na sexta (4) uma PEC e ao menos um projeto de lei com cortes de despesas e aumento de receitas. O Planalto negou ter recuado e disse que nunca cogitou pôr os gastos com saúde e educação sob o limite do arcabouço.",
+   "texto": "Lula se reuniu na manhã desta quinta-feira (3) com os presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta, no Palácio da Alvorada. Segundo o Broadcast, do Grupo Estado, os três fecharam acordo para que a nova etapa das medidas fiscais seja apresentada na sexta-feira (4), com uma proposta de emenda à Constituição e pelo menos um projeto de lei.\n\nO texto ainda estava sendo fechado. De acordo com pessoas a par do assunto, entre as diretrizes já definidas estão a redução de emendas parlamentares e gatilhos envolvendo benefícios como o BPC, além de medidas de aumento de receita. O governo tem chamado o conjunto de pacote de desenvolvimento.\n\nNo mesmo dia, uma reportagem do Estadão disse que Lula teria barrado a ideia de limitar os gastos com saúde e educação. Em nota, a Secretaria de Comunicação negou recuo e afirmou que o presidente nunca cogitou submeter essas despesas ao teto do arcabouço, que limita o crescimento dos gastos a 2,5% acima da inflação. Segundo a Reuters, o governo estuda uma fórmula alternativa, com altas menores que as das regras atuais.\n\nO mercado reagiu mal: o dólar subiu 1,77%, a R$ 5,6864, e os juros futuros avançaram em toda a curva.",
+   "fonte": "Money Times (Estadão Conteúdo e Reuters)",
+   "url": "https://www.moneytimes.com.br/lula-descarta-limitar-gastos-com-saude-e-educacao-ao-arcabouco-fiscal-mas-incerteza-pesa-sobre-o-mercado-lils/",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem apoia a decisão do governo",
+     "diz": "saúde e educação são serviços essenciais com pisos garantidos pela Constituição, e cortar emendas parlamentares e rever benefícios mal focalizados é um caminho mais justo para equilibrar as contas."
+    },
+    {
+     "quem": "Quem critica",
+     "diz": "deixar fora do limite os dois maiores gastos obrigatórios esvazia o ajuste, e um pacote que depende de aumento de receita repete a estratégia de subir a carga tributária em vez de cortar despesas."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-bolsa",
+   "data": "2026-12-03",
+   "tema": "macro",
+   "titulo": "Ibovespa cai pelo terceiro dia e dólar sobe 1,8% a R$ 5,69",
+   "resumo": "A bolsa recuou 1,11%, aos 170.703 pontos, com dúvidas sobre a segunda etapa do ajuste fiscal. O dólar teve a quarta alta seguida e os juros futuros subiram em toda a curva.",
+   "texto": "O Ibovespa fechou a quinta-feira em queda de 1,11%, aos 170.703 pontos, na terceira sessão seguida de perdas. O dólar à vista subiu 1,77%, a R$ 5,6864, acompanhando também a alta da moeda americana no exterior.\n\nO principal motivo foi a incerteza sobre o novo pacote fiscal, que o governo deve apresentar na sexta-feira. A notícia de que saúde e educação ficarão fora do limite do arcabouço pesou nos preços. Os juros futuros subiram: o DI para janeiro de 2028 foi a cerca de 13,69% e o de janeiro de 2035, a 14,31%.\n\nOs bancos voltaram a cair. No Tesouro Direto, os prefixados também subiram ao longo do dia, com o Prefixado 2032 chegando a 14,30% ao ano no fechamento, segundo o InfoMoney. Nos Estados Unidos, o S&P 500 e o Nasdaq fecharam em leve alta.",
+   "nota": "BBAS3, CXSE3 e BBSE3 caíram mais de 2%; NASD11 subiu cerca de 2%, ajudado pela alta do dólar.",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/",
+   "ativos": [
+    "BBAS3",
+    "CXSE3",
+    "BBSE3",
+    "NASD11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-03-pec",
    "data": "2026-12-03",
