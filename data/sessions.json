@@ -1,11 +1,10 @@
 {
- "atualizadoEm": "2026-12-03T18:44:05-03:00",
- "hoje": "2026-12-03",
+ "atualizadoEm": "2026-12-04T12:43:57-03:00",
+ "hoje": "2026-12-04",
  "pregaoHoje": true,
  "motivoSemPregao": null,
- "ultimoPregao": "2026-12-03",
+ "ultimoPregao": "2026-12-04",
  "proximosPregoes": [
-  "2026-12-04",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
@@ -14,7 +13,8 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "horario": {
   "de": "2026-11-03",
@@ -27,11 +27,6 @@
   "url": "https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/"
  },
  "feriados": [
-  {
-   "d": "2026-11-02",
-   "nome": "Finados",
-   "diaUtil": true
-  },
   {
    "d": "2026-11-15",
    "nome": "Proclamação da República",
