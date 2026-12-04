@@ -1,6 +1,49 @@
 {
- "atualizadoEm": "2026-12-03T19:15:00-03:00",
+ "atualizadoEm": "2026-12-04T19:10:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-04-adiamento",
+   "data": "2026-12-04",
+   "tema": "politica",
+   "titulo": "Governo adia para a próxima semana o envio do novo pacote fiscal",
+   "resumo": "A segunda etapa do ajuste, que deveria sair nesta sexta, ficou para segunda ou terça por divergências internas. O pacote tem uma PEC e um projeto de lei, com corte de emendas, de gastos administrativos e medidas de arrecadação.",
+   "texto": "O governo federal adiou para a semana que vem o envio ao Congresso da segunda etapa do ajuste fiscal, que vinha chamando de Plano de Desenvolvimento. A apresentação havia sido combinada para esta sexta-feira na reunião de quinta entre Lula e os presidentes da Câmara e do Senado, mas o texto ainda passa por ajustes finais; a nova previsão é segunda ou terça-feira.\n\nO conjunto deve ter uma proposta de emenda à Constituição e um projeto de lei, com impacto estimado entre R$ 70 bilhões e R$ 80 bilhões. Estão previstos cortes em emendas parlamentares, que somam R$ 57,5 bilhões no Orçamento do ano que vem, redução de gastos administrativos e medidas para aumentar a arrecadação.\n\nO principal ponto de desacordo é uma sugestão da Fazenda de criar uma trava para o crescimento dos gastos com saúde e educação caso a dívida pública suba rápido demais. Lula rejeitou a ideia, e ela pode ficar fora do texto.\n\nNo fim de semana, a equipe econômica atual deve fechar os detalhes com o futuro ministro da Fazenda, Luiz Carlos Trabuco. Alcolumbre e Motta querem aprovar as propostas antes do recesso parlamentar.",
+   "fonte": "CBN Caruaru",
+   "url": "https://cbncaruaru.com/2026/12/04/governo-adia-para-semana-que-vem-o-envio-do-novo-pacote-de-ajuste-fiscal-ao-congresso/",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem vê o adiamento com bons olhos",
+     "diz": "mais alguns dias para ajustar o texto com Trabuco e com o Congresso aumentam a chance de aprovar um pacote consistente, em vez de anunciar medidas que depois caem na votação."
+    },
+    {
+     "quem": "Quem vê como mau sinal",
+     "diz": "adiar depois de marcar data, por briga interna sobre saúde e educação, mostra que o governo resiste a mexer nos maiores gastos e alimenta a desconfiança que já pressiona dólar e juros."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-bolsa",
+   "data": "2026-12-04",
+   "tema": "macro",
+   "titulo": "Dólar sobe pela quinta vez e fecha a semana em R$ 5,71",
+   "resumo": "O dólar subiu 0,40% e acumulou alta de 3,5% na semana, com o adiamento do pacote fiscal e o dado fraco de emprego nos EUA. O Ibovespa caiu 0,25%, aos 170,3 mil pontos.",
+   "texto": "O mercado brasileiro fechou a sexta-feira com mais cautela. O dólar comercial subiu 0,40%, a R$ 5,708, na quinta alta seguida, e acumulou valorização de cerca de 3,5% na semana. O Ibovespa recuou 0,25%, aos 170.284 pontos, e terminou a semana com perda de cerca de 3,3%.\n\nO adiamento do novo pacote fiscal para a próxima semana manteve os investidores na defensiva. No Tesouro Direto, os prefixados abriram em forte alta: o Prefixado 2032 foi de 14,30% para 14,52% ao ano, segundo o InfoMoney.\n\nNo exterior, o relatório de emprego dos Estados Unidos apontou estagnação das vagas, e as preocupações com empresas de inteligência artificial pressionaram as bolsas americanas, especialmente as de tecnologia.\n\nNa B3, Petrobras subiu e empresas de educação e saneamento avançaram, mas os grandes bancos voltaram a cair, com Banco do Brasil entre os papéis mais negociados. Na próxima semana, o foco fica no envio do pacote fiscal e no Copom, que decide a Selic na quarta-feira (9).",
+   "nota": "QQQM e NASD11 caíram cerca de 2% com a queda das ações de tecnologia nos EUA; VALE3 e alguns FIIs subiram.",
+   "fonte": "Misto Brasil",
+   "url": "https://mistobrasil.com/2026/12/04/ibovespa-fecha-aos-1706-mil-pontos-e-dolar-sobe-a-r-5708/",
+   "ativos": [
+    "QQQM",
+    "NASD11",
+    "BBAS3"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-03-moodys",
    "data": "2026-12-03",
@@ -347,71 +390,6 @@
    "tipo": "fato",
    "titulo": "Dólar despenca 4% a R$ 5,52 com Trabuco confirmado na Fazenda",
    "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/"
-  },
-  {
-   "ativos": [
-    "BBAS3",
-    "BPAC11",
-    "ITUB4",
-    "CXSE3",
-    "BBSE3",
-    "VALE3"
-   ],
-   "confirma": false,
-   "data": "2026-11-26",
-   "fonte": "InfoMoney",
-   "id": "2026-11-26-bolsa",
-   "nota": "Recuperação forte na carteira: BBAS3 +12,6%, BPAC11 +11,5%, ITUB4 +6,4%, CXSE3 +3,8%; o QQQM não negociou por causa do feriado nos EUA.",
-   "resumo": "O índice fechou a 176.800 pontos, ganho de mais de 10 mil pontos, e o dólar caiu 1,25%, a R$ 5,744, com os juros futuros em queda. Quase todas as ações do índice subiram, puxadas pelos bancos.",
-   "tema": "macro",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Ibovespa dispara 6,1%, maior alta desde o 1º turno",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-26112026/"
-  },
-  {
-   "ativos": [
-    "BBAS3",
-    "BBSE3",
-    "CXSE3"
-   ],
-   "confirma": false,
-   "data": "2026-11-26",
-   "fonte": "InfoMoney",
-   "id": "2026-11-26-trabuco",
-   "leituras": [
-    {
-     "diz": "Um nome com trânsito no setor privado sinaliza compromisso com as contas públicas e ajuda a baixar dólar e juros.",
-     "quem": "Mercado"
-    },
-    {
-     "diz": "Entregar a economia a um banqueiro pode privilegiar o setor financeiro, e o ajuste depende mais da disposição do presidente do que do nome do ministro.",
-     "quem": "Críticos da escolha"
-    }
-   ],
-   "resumo": "O presidente do conselho do Bradesco aceitou o convite na noite de 26/11, no Palácio da Alvorada, e é o primeiro nome confirmado do novo ministério. O líder do PT na Câmara disse horas antes que ele não seria a melhor opção.",
-   "tema": "politica",
-   "tese": "observar",
-   "tipo": "fato",
-   "titulo": "Lula anuncia Trabuco como ministro da Fazenda a partir de 2027",
-   "url": "https://www.infomoney.com.br/politica/governo-lula-anuncia-luiz-carlos-trabuco-para-ministerio-da-fazenda/"
-  },
-  {
-   "ativos": [
-    "KNCR11",
-    "KNSC11"
-   ],
-   "confirma": false,
-   "data": "2026-11-26",
-   "fonte": "InfoMoney",
-   "id": "2026-11-26-ipca15",
-   "nota": "Selic alta por mais tempo mantém o CDI favorável para KNCR11, KNSC11 e para a renda fixa.",
-   "resumo": "O IPCA-15 veio abaixo da projeção de 0,36%, com alimentos subindo e combustível e passagem aérea aliviando; em 12 meses foi a 4,64%. O ministro da Fazenda, Dario Durigan, disse que a Selic não vai cair à força e que não se discute mudar a meta de inflação.",
-   "tema": "macro",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Prévia da inflação sobe 0,22% em novembro, abaixo do esperado",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-26112026/#ipca15"
   }
  ]
 }
