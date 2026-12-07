@@ -1,6 +1,53 @@
 {
- "atualizadoEm": "2026-12-07T12:58:00-03:00",
+ "atualizadoEm": "2026-12-07T19:15:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-07-csll",
+   "data": "2026-12-07",
+   "tema": "carteira",
+   "titulo": "Pacote fiscal sobe a CSLL dos bancos de 20% para 25%, e ações do setor caem",
+   "resumo": "O governo propôs elevar a contribuição sobre o lucro das instituições financeiras e cobrar, via IOF, o equivalente a 5% de IR sobre LCI, LCA, CRI, CRA e debêntures incentivadas. Itaú, BTG e Banco do Brasil caíram entre 1,9% e 3,1%.",
+   "texto": "Entre as medidas do segundo pacote fiscal, apresentado nesta segunda-feira (7), está o aumento da Contribuição Social sobre o Lucro Líquido (CSLL) das instituições financeiras, de 20% para 25%. A equipe econômica estima arrecadar R$ 5 bilhões em 2027 e R$ 21,2 bilhões entre 2027 e 2030. A mudança alcança os grandes bancos, como Itaú, Bradesco, Banco do Brasil, Santander e Caixa.\n\nAs ações do setor caíram em bloco. No fechamento, BPAC11 recuou 3,1%, ITUB4 2,5% e BBAS3 1,9%. Um gestor ouvido pelo Seu Dinheiro calculou que, se o aumento for permanente, o lucro líquido dos bancos pode cair cerca de 9% em teoria, já que a fatia do governo sobre o lucro antes dos impostos passaria de 45% para 50%. Ele lembra que o efeito real depende do texto final e do planejamento tributário de cada banco, e que parte do custo pode ser repassada aos juros do crédito.\n\nO pacote também cria uma cobrança de IOF equivalente a 5% de Imposto de Renda sobre títulos hoje isentos, como LCI, LCA, CRI, CRA e debêntures incentivadas. O rendimento líquido desses papéis passa a ficar abaixo do anunciado.\n\nAs medidas ainda dependem do Congresso. Parte delas vem por emenda constitucional e parte por projetos de lei.",
+   "nota": "Se aprovado, o imposto maior reduz o lucro que sobra para dividendos de ITUB4, BBAS3 e BPAC11; é uma mudança a acompanhar na tramitação, ainda não aprovada.",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/bancos-em-alerta-acoes-caem-apos-pacote-fiscal-imposto-maior-pode-bater-em-lucros/",
+   "ativos": [
+    "ITUB4",
+    "BBAS3",
+    "BPAC11"
+   ],
+   "tipo": "fato",
+   "tese": "observar",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-07-pacote",
+   "data": "2026-12-07",
+   "tema": "politica",
+   "titulo": "Governo apresenta pacote de R$ 75,5 bilhões com teto de 1,8% para gastos",
+   "resumo": "Moretti, Durigan e Trabuco apresentaram a segunda etapa do ajuste, com impacto de R$ 17,3 bilhões em 2027 e R$ 75,5 bilhões até 2030. O texto limita o crescimento das despesas a 1,8%, corta 20% dos benefícios tributários e cria novas cobranças sobre bancos, big techs e alta renda agrícola.",
+   "texto": "No fim da tarde desta segunda-feira (7), os ministros do Planejamento, Bruno Moretti, e da Fazenda, Dario Durigan, ao lado do futuro ministro Luiz Carlos Trabuco, apresentaram a segunda etapa das medidas fiscais. O conjunto prevê impacto de R$ 17,3 bilhões em 2027 e de R$ 75,5 bilhões entre 2027 e 2030.\n\nA proposta de emenda constitucional limita o crescimento das despesas a 1,8% ao ano. Além disso, o pacote corta 20% dos benefícios tributários e traz medidas por lei: uma Cide sobre grandes plataformas digitais, o aumento da CSLL dos bancos de 20% para 25%, a cobrança sobre títulos hoje isentos de IR e a inclusão da renda agrícola de pessoas físicas de alta renda na base do Imposto de Renda. Os pisos constitucionais de saúde e educação foram preservados.\n\nEconomistas fizeram contas próprias. Para o economista-chefe da Ativa Investimentos, a melhora efetiva nas contas de 2027 seria de R$ 43,2 bilhões, cerca de 0,29% do PIB. O mercado reagiu com cautela: o Ibovespa caiu 0,83%, aos 168.867 pontos, no quinto pregão seguido de baixa, enquanto o dólar recuou 0,30%, a R$ 5,69.\n\nOs textos agora vão ao Congresso, onde uma PEC precisa de 308 votos na Câmara e 49 no Senado, em dois turnos. Os presidentes das duas Casas querem votar antes do recesso.",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-7-12-26-lils/",
+   "ativos": [
+    "ITUB4",
+    "BBAS3",
+    "BPAC11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem defende o pacote",
+     "diz": "um teto de 1,8% para os gastos, corte de benefícios fiscais e cobrança de setores que pagam pouco imposto, como big techs e alta renda agrícola, distribuem o esforço sem tirar dinheiro de saúde, educação e programas sociais."
+    },
+    {
+     "quem": "Quem critica",
+     "diz": "a maior parte do ajuste vem de aumento de impostos, que pesa sobre bancos, crédito e investidores, enquanto os pisos e as despesas obrigatórias que mais crescem ficaram intocados; o efeito real em 2027 é bem menor que o anunciado."
+    }
+   ]
+  },
   {
    "id": "2026-12-07-focus",
    "data": "2026-12-07",
