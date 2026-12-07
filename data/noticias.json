@@ -1,6 +1,25 @@
 {
- "atualizadoEm": "2026-12-04T19:10:00-03:00",
+ "atualizadoEm": "2026-12-07T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-07-focus",
+   "data": "2026-12-07",
+   "tema": "macro",
+   "titulo": "Focus: inflação esperada sobe de novo e Selic segue em 13,75% antes do Copom",
+   "resumo": "No último boletim antes do Copom, o mercado elevou o IPCA de 2026 para 5,18% e o de 2027 para 5,32%, oitava alta seguida. A Selic esperada para o fim do ano ficou em 13,75%, e o PIB de 2027 foi cortado para 0,71%.",
+   "texto": "O Banco Central divulgou nesta segunda-feira (7) o Boletim Focus, a pesquisa semanal com as projeções do mercado. É o último antes da reunião do Copom, que decide a Selic na quarta-feira (9).\n\nA inflação esperada subiu mais uma vez. A mediana do IPCA de 2026 passou de 5,17% para 5,18%, e a de 2027 foi de 5,19% para 5,32%, na oitava semana seguida de alta. Para 2028, a projeção avançou de 4,00% para 4,02%.\n\nA Selic esperada para o fim de 2026 ficou em 13,75% ao ano, o nível atual, o que indica aposta de manutenção nesta semana. Para o fim de 2027 a projeção está em 13,00%, e para 2028, em 11,00%.\n\nO crescimento perdeu força nas contas dos analistas. O PIB de 2026 seguiu em 1,70%, mas o de 2027 caiu de 0,90% para 0,71%, oitavo corte seguido, e o de 2028 recuou de 1,70% para 1,60%. O dólar projetado para o fim deste ano ficou em R$ 5,60.\n\nAlém do Copom, a semana tem o IPCA de novembro e o IBC-Br, previstos para sexta-feira (11).",
+   "nota": "Juros altos por mais tempo seguem favorecendo o KNCR11 e os títulos do Tesouro, enquanto crescimento fraco pesa sobre os bancos da carteira.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/economia/boletim-focus-selic-13-75-inflacao-2026/",
+   "ativos": [
+    "KNCR11",
+    "ITUB4",
+    "BBAS3"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-04-adiamento",
    "data": "2026-12-04",
@@ -370,26 +389,6 @@
    "tipo": "fato",
    "titulo": "Trabuco terá de negociar ajuste com um Congresso mais à direita",
    "url": "https://www.gazetadopovo.com.br/republica/trabuco-tera-de-dialogar-com-um-congresso-adverso-para-aprovar-plano-de-ajuste-fiscal/"
-  },
-  {
-   "ativos": [
-    "QQQM",
-    "VALE3",
-    "BBAS3",
-    "BPAC11",
-    "CXSE3"
-   ],
-   "confirma": false,
-   "data": "2026-11-27",
-   "fonte": "Money Times",
-   "id": "2026-11-27-dolar",
-   "nota": "Dólar mais barato reduz o custo em reais do aporte em QQQM; na carteira, VALE3 caiu 2,6% e CXSE3 2,6%, enquanto BBAS3 e BPAC11 subiram cerca de 2%.",
-   "resumo": "A moeda caiu pela quinta sessão seguida e acumulou recuo de 7,07% na semana. O Ibovespa abriu em alta de quase 4%, mas fechou em leve queda de 0,13% com realização de lucros e a baixa de Petrobras e Vale, ainda com ganho de 6,13% na semana.",
-   "tema": "macro",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Dólar despenca 4% a R$ 5,52 com Trabuco confirmado na Fazenda",
-   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/"
   }
  ]
 }
