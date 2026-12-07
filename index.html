@@ -1148,9 +1148,13 @@ footer { font-size: 12px; color: var(--ink-2); padding: 8px 4px 0; display: grid
     if (i.matches('input.qtd')) { const n = parseNum(i.value); local.qtd[i.dataset.t] = n && n > 0 ? n : 0; agendarSalvar(); }
     if (i.id === 'in-aporte') { const n = parseNum(i.value); local.aporte = n && n > 0 ? n : null; agendarSalvar(); }
   });
+  // Redesenha ao sair de um campo de digitação (o que ficou adiado enquanto se digitava).
+  // Ao trocar o foco entre links e botões não redesenha: o redesenho no meio do clique
+  // trocava o elemento entre o apertar e o soltar e o clique se perdia.
   document.getElementById('view').addEventListener('focusout', e => {
+    if (!(e.target && e.target.matches && e.target.matches('input, textarea, select'))) return;
     const prox = e.relatedTarget;
-    if (prox && prox.closest && prox.closest('#view button')) return;
+    if (prox && prox.closest && prox.closest('#view button, #view a')) return;
     setTimeout(renderView, 0);
   });
   function lerHash() {
