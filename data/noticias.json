@@ -1,13 +1,32 @@
 {
- "atualizadoEm": "2026-12-08T12:58:00-03:00",
+ "atualizadoEm": "2026-12-08T19:10:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-08-bolsa",
+   "data": "2026-12-08",
+   "tema": "macro",
+   "titulo": "Ibovespa cai pelo sexto dia e dólar volta a R$ 5,72 com pacote fiscal",
+   "resumo": "A bolsa recuou 0,68%, aos 167.726 pontos, e o dólar subiu 0,57%, a R$ 5,724, depois de passar de R$ 5,80. Para analistas, o pacote apoia-se demais em aumento de arrecadação.",
+   "texto": "O Ibovespa fechou a terça-feira em queda de 0,68%, aos 167.726 pontos, no sexto pregão seguido de baixa. O dólar comercial subiu 0,57%, a R$ 5,724, depois de oscilar entre R$ 5,702 e R$ 5,798 ao longo do dia.\n\nO principal motivo foi a reação ao pacote fiscal apresentado na véspera. Segundo um analista ouvido pelo BPMoney, as medidas não convenceram porque priorizam o aumento da arrecadação, enquanto os investidores esperavam cortes maiores de despesas. A saída de capital estrangeiro ajudou a pressionar o câmbio, e os juros futuros subiram. No Tesouro Direto, o Prefixado 2032 abriu a 14,61% ao ano, o maior nível desde 26 de novembro, segundo o InfoMoney.\n\nNa carteira, o Banco do Brasil foi exceção e subiu 7,45%, com a notícia de que Rossano Maranhão deve assumir o comando do banco, enquanto Itaú e BTG voltaram a cair com a proposta de aumento da CSLL.\n\nNesta quarta-feira (9) é a Super Quarta: o Copom anuncia a Selic à noite e o Federal Reserve decide os juros americanos.",
+   "nota": "Os prefixados do Tesouro pagam as maiores taxas desde o fim de novembro; ITUB4 e BPAC11 seguem pressionados pela proposta da CSLL.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-sobe-pacote-fiscal-super-quarta/",
+   "ativos": [
+    "ITUB4",
+    "BPAC11",
+    "BBAS3"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-08-bb",
    "data": "2026-12-08",
    "tema": "carteira",
    "titulo": "Rossano Maranhão deve assumir o Banco do Brasil, e ação sobe",
    "resumo": "Segundo O Globo e o Estadão, Lula escolheu Rossano Maranhão, ex-presidente do BB e do Safra, para o lugar de Tarciana Medeiros; o anúncio oficial é esperado ainda nesta semana. O banco não comentou.",
-   "texto": "O presidente Lula teria escolhido Rossano Maranhão para comandar o Banco do Brasil no lugar de Tarciana Medeiros, segundo o colunista Lauro Jardim, do jornal O Globo, nesta terça-feira (8). O Estadão também confirmou a informação, e a expectativa é de anúncio oficial ainda nesta semana. Procurado, o BB disse que não comenta.\n\nMaranhão tem 68 anos e é funcionário de carreira do banco, que presidiu entre o fim de 2004 e 2006, no primeiro mandato de Lula. Depois, comandou o Banco Safra por 12 anos, até 2019. Segundo o Estadão, ele tem trânsito no mercado e em Brasília e é amigo de longa data do futuro ministro da Fazenda, Luiz Carlos Trabuco.\n\nNo fim de semana, Tarciana disse em entrevista que não havia recebido nenhum sinal de que deixaria o cargo e que tratava o assunto como especulação.\n\nA ação BBAS3 subia cerca de 5% perto do meio-dia, na contramão de Itaú e Bradesco, que caíam com a proposta de aumento da CSLL dos bancos. Analistas lembram que o novo nome não resolve sozinho os problemas do banco: o lucro ajustado caiu 66% no terceiro trimestre e a inadimplência no agronegócio continua pesando. O mercado quer saber quanta liberdade a nova gestão terá.",
+   "texto": "O presidente Lula teria escolhido Rossano Maranhão para comandar o Banco do Brasil no lugar de Tarciana Medeiros, segundo o colunista Lauro Jardim, do jornal O Globo, nesta terça-feira (8). O Estadão também confirmou a informação, e a expectativa é de anúncio oficial ainda nesta semana. Procurado, o BB disse que não comenta.\n\nMaranhão tem 68 anos e é funcionário de carreira do banco, que presidiu entre o fim de 2004 e 2006, no primeiro mandato de Lula. Depois, comandou o Banco Safra por 12 anos, até 2019. Segundo o Estadão, ele tem trânsito no mercado e em Brasília e é amigo de longa data do futuro ministro da Fazenda, Luiz Carlos Trabuco.\n\nNo fim de semana, Tarciana disse em entrevista que não havia recebido nenhum sinal de que deixaria o cargo e que tratava o assunto como especulação.\n\nA ação BBAS3 fechou em alta de 7,45%, a R$ 16,16, na contramão de Itaú e Bradesco, que caíam com a proposta de aumento da CSLL dos bancos. Analistas lembram que o novo nome não resolve sozinho os problemas do banco: o lucro ajustado caiu 66% no terceiro trimestre e a inadimplência no agronegócio continua pesando. O mercado quer saber quanta liberdade a nova gestão terá. Até o fechamento, a indicação ainda não havia sido oficializada.",
    "nota": "Uma gestão com experiência no setor privado pode ajudar a recuperar a rentabilidade do BBAS3, mas a qualidade do crédito no agro segue como o ponto a acompanhar.",
    "fonte": "Seu Dinheiro",
    "url": "https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-deve-ganhar-velho-conhecido-no-comando-e-acoes-sobem-mazv/",
