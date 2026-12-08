@@ -1,6 +1,23 @@
 {
- "atualizadoEm": "2026-12-07T19:15:00-03:00",
+ "atualizadoEm": "2026-12-08T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-08-bb",
+   "data": "2026-12-08",
+   "tema": "carteira",
+   "titulo": "Rossano Maranhão deve assumir o Banco do Brasil, e ação sobe",
+   "resumo": "Segundo O Globo e o Estadão, Lula escolheu Rossano Maranhão, ex-presidente do BB e do Safra, para o lugar de Tarciana Medeiros; o anúncio oficial é esperado ainda nesta semana. O banco não comentou.",
+   "texto": "O presidente Lula teria escolhido Rossano Maranhão para comandar o Banco do Brasil no lugar de Tarciana Medeiros, segundo o colunista Lauro Jardim, do jornal O Globo, nesta terça-feira (8). O Estadão também confirmou a informação, e a expectativa é de anúncio oficial ainda nesta semana. Procurado, o BB disse que não comenta.\n\nMaranhão tem 68 anos e é funcionário de carreira do banco, que presidiu entre o fim de 2004 e 2006, no primeiro mandato de Lula. Depois, comandou o Banco Safra por 12 anos, até 2019. Segundo o Estadão, ele tem trânsito no mercado e em Brasília e é amigo de longa data do futuro ministro da Fazenda, Luiz Carlos Trabuco.\n\nNo fim de semana, Tarciana disse em entrevista que não havia recebido nenhum sinal de que deixaria o cargo e que tratava o assunto como especulação.\n\nA ação BBAS3 subia cerca de 5% perto do meio-dia, na contramão de Itaú e Bradesco, que caíam com a proposta de aumento da CSLL dos bancos. Analistas lembram que o novo nome não resolve sozinho os problemas do banco: o lucro ajustado caiu 66% no terceiro trimestre e a inadimplência no agronegócio continua pesando. O mercado quer saber quanta liberdade a nova gestão terá.",
+   "nota": "Uma gestão com experiência no setor privado pode ajudar a recuperar a rentabilidade do BBAS3, mas a qualidade do crédito no agro segue como o ponto a acompanhar.",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-deve-ganhar-velho-conhecido-no-comando-e-acoes-sobem-mazv/",
+   "ativos": [
+    "BBAS3"
+   ],
+   "tipo": "rumor",
+   "tese": "observar",
+   "confirma": false
+  },
   {
    "id": "2026-12-07-csll",
    "data": "2026-12-07",
@@ -382,60 +399,6 @@
    "tipo": "fato",
    "tese": "nao",
    "confirma": false
-  },
-  {
-   "ativos": [
-    "ITUB4",
-    "BBSE3",
-    "BBAS3"
-   ],
-   "confirma": false,
-   "data": "2026-11-30",
-   "fonte": "Money Times",
-   "id": "2026-11-30-bolsa",
-   "nota": "ITUB4 subiu 2,6% e BBSE3 2,2%; BBAS3 devolveu 1,3%.",
-   "resumo": "O índice subiu 1,01% na segunda, a 178.348 pontos, ainda embalado pela escolha de Trabuco para a Fazenda. O dólar subiu 0,95%, a R$ 5,568, com remessas de lucros ao exterior típicas de fim de ano.",
-   "tema": "macro",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Ibovespa fecha novembro com alta de 6,2%, a maior desde janeiro",
-   "url": "https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/"
-  },
-  {
-   "ativos": [],
-   "confirma": false,
-   "data": "2026-11-30",
-   "fonte": "Money Times",
-   "id": "2026-11-30-caged",
-   "resumo": "O saldo do Caged foi fraco, e o ministro do Trabalho, Luiz Marinho, atribuiu o resultado aos juros altos, que estariam freando investimento e atividade.",
-   "tema": "macro",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Economia criou só 3.271 vagas formais em outubro",
-   "url": "https://www.moneytimes.com.br/tempo-real-30-11-2026-davs/"
-  },
-  {
-   "ativos": [],
-   "confirma": false,
-   "data": "2026-11-30",
-   "fonte": "Gazeta do Povo",
-   "id": "2026-11-30-congresso",
-   "leituras": [
-    {
-     "diz": "Um Congresso mais à direita tende a cobrar corte real de despesas e a barrar aumento de impostos, o que pode forçar um ajuste de melhor qualidade.",
-     "quem": "Oposição"
-    },
-    {
-     "diz": "Sem base sólida, reformas fiscais ficam reféns de negociação pontual; por isso faz sentido aprovar a PEC antes da troca da legislatura.",
-     "quem": "Governo e aliados"
-    }
-   ],
-   "resumo": "A partir de fevereiro de 2027, o PL terá as maiores bancadas (121 deputados e 29 senadores), e uma PEC exige 308 votos na Câmara e 49 no Senado. Por isso o governo quer enviar nova proposta fiscal ainda em 2026, e parte da base de Lula resiste ao nome do banqueiro.",
-   "tema": "politica",
-   "tese": "nao",
-   "tipo": "fato",
-   "titulo": "Trabuco terá de negociar ajuste com um Congresso mais à direita",
-   "url": "https://www.gazetadopovo.com.br/republica/trabuco-tera-de-dialogar-com-um-congresso-adverso-para-aprovar-plano-de-ajuste-fiscal/"
   }
  ]
 }
