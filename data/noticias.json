@@ -1,6 +1,43 @@
 {
- "atualizadoEm": "2026-12-09T12:58:00-03:00",
+ "atualizadoEm": "2026-12-09T19:10:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-09-fed",
+   "data": "2026-12-09",
+   "tema": "macro",
+   "titulo": "Fed sobe juros para 4% a 4,25% e indica mais duas altas em 2027",
+   "resumo": "A decisão foi unânime e veio em linha com o esperado. As projeções dos dirigentes apontam mais 0,5 ponto de alta até o fim de 2027, apesar da pressão de Trump por cortes.",
+   "texto": "O Federal Reserve elevou os juros americanos em 0,25 ponto nesta quarta-feira (9), para a faixa de 4% a 4,25% ao ano. A decisão foi unânime e estava dentro do esperado pelo mercado. Segundo o banco central, os principais indicadores de inflação ganharam força desde a reunião de outubro, e os dirigentes passaram a duvidar de que os preços cedam sem juros mais altos.\n\nAs projeções divulgadas junto com a decisão mostram que a mediana dos dirigentes vê necessidade de subir os juros mais 0,5 ponto até o fim de 2027, revertendo essas altas até o fim de 2028. Em setembro, a projeção era de nenhuma alta em 2027.\n\nA decisão contraria o presidente Donald Trump, que vem pressionando o Fed por cortes e chegou a dizer que reagiria com descontentamento a uma alta.\n\nNo Brasil, o dólar caiu 0,66%, a R$ 5,686, e o Ibovespa subiu 0,23%. Juros americanos mais altos tendem a atrair capital para os EUA e a pesar sobre ações de tecnologia, mas hoje o mercado já esperava o movimento.",
+   "nota": "Juros mais altos nos EUA por mais tempo costumam pressionar as ações de tecnologia do QQQM e do NASD11.",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/economia/federal-reserve-decisao-juros-eua-dezembro-2026/",
+   "ativos": [
+    "QQQM",
+    "NASD11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-09-bolsa",
+   "data": "2026-12-09",
+   "tema": "macro",
+   "titulo": "Ibovespa interrompe seis quedas e dólar cai a R$ 5,69",
+   "resumo": "A bolsa subiu 0,23%, aos 168.112 pontos, com a expectativa de mudanças no pacote fiscal no Congresso. O dólar recuou 0,66% e os juros futuros cederam.",
+   "texto": "O Ibovespa fechou a quarta-feira em alta de 0,23%, aos 168.112 pontos, e interrompeu uma sequência de seis pregões de queda. O dólar comercial caiu 0,66%, a R$ 5,686, e os juros futuros também recuaram.\n\nSegundo um analista do Andbank ouvido pelo BPMoney, o mercado passou a contar com mudanças no pacote fiscal durante a tramitação no Congresso, ou até com uma redução do alcance das medidas, o que diminuiu parte do prêmio de risco. Ele pondera, porém, que um pacote desidratado pode comprometer a credibilidade do ajuste.\n\nNo Tesouro Direto, as taxas abriram em queda depois de duas altas seguidas: o Prefixado 2032 foi de 14,53% para 14,45% ao ano, segundo o InfoMoney.\n\nNa carteira, BPAC11 subiu 2,6%, enquanto BBAS3 devolveu 2,0% depois da forte alta de terça. Entre os FIIs, PVBI11 caiu 2,7%. O Copom divulga a decisão sobre a Selic depois do fechamento, e o mercado espera manutenção em 13,75%.",
+   "nota": "O alívio do dia foi pequeno perto das quedas recentes; o rumo do pacote no Congresso segue como principal fator para bancos e Tesouro.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-alivio-fiscal-dolar-cai-5-68/",
+   "ativos": [
+    "BPAC11",
+    "BBAS3",
+    "PVBI11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-09-superquarta",
    "data": "2026-12-09",
