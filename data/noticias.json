@@ -1,6 +1,23 @@
 {
- "atualizadoEm": "2026-12-09T19:10:00-03:00",
+ "atualizadoEm": "2026-12-10T13:00:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-10-copom",
+   "data": "2026-12-10",
+   "tema": "macro",
+   "titulo": "Copom mantém Selic em 13,75% e eleva projeção de inflação",
+   "resumo": "Por unanimidade, o Banco Central deixou a Selic parada pela segunda reunião seguida e subiu de 3,5% para 3,6% a inflação projetada para o horizonte de 2028. O comunicado repete a mensagem de cautela e não indica quando os cortes voltam.",
+   "texto": "O Copom manteve a Selic em 13,75% ao ano na noite de quarta-feira (9), por unanimidade, na última reunião de 2026. Foi a segunda decisão seguida sem mudança, depois de cinco cortes de 0,25 ponto ao longo do ano. A taxa termina 2026 em 1,25 ponto abaixo dos 15% com que começou.\n\nNo comunicado, o Banco Central elevou de 3,5% para 3,6% a sua projeção de inflação para o segundo trimestre de 2028, o horizonte que hoje guia as decisões. A estimativa continua acima do centro da meta, de 3%. O comitê repetiu que o momento pede serenidade e cautela e não deu pistas sobre quando os cortes podem voltar.\n\nEntre os riscos de alta para a inflação, o BC citou expectativas acima da meta, inflação de serviços resistente, a desvalorização prolongada do real e estímulos ao consumo. Do outro lado, uma desaceleração mais forte da economia ou queda das commodities ajudaria a conter os preços. O Focus mais recente projeta IPCA de 5,18% em 2026 e 5,32% em 2027.\n\nA decisão saiu poucas horas depois de o Fed subir os juros americanos. A ata da reunião, com o raciocínio detalhado, sai na terça-feira (15).",
+   "nota": "Selic parada em 13,75% mantém o rendimento do KNCR11 e do Tesouro Selic; juros altos por mais tempo seguem pesando sobre ações e FIIs de tijolo.",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
+   "ativos": [
+    "KNCR11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-09-fed",
    "data": "2026-12-09",
@@ -284,120 +301,6 @@
     {
      "quem": "Quem critica",
      "diz": "R$ 20 bilhões é pouco perto do tamanho do problema, e mexer em pisos de saúde e educação pode tirar recursos de serviços essenciais sem atacar outras fontes de gasto."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-02-bolsa",
-   "data": "2026-12-02",
-   "tema": "macro",
-   "titulo": "Ibovespa cai 1,15% com PIB fraco; dólar fica estável",
-   "resumo": "A bolsa fechou aos 172,6 mil pontos, pressionada pela queda da economia no terceiro trimestre e pela cautela fiscal. O dólar terminou praticamente parado, a R$ 5,587.",
-   "texto": "O Ibovespa terminou a quarta-feira com queda de 1,15%, aos 172.625 pontos, no segundo dia seguido de perdas. Na véspera, o índice já tinha recuado 2,08%. O dólar comercial ficou praticamente estável, com alta de 0,01%, a R$ 5,587.\n\nO principal peso do dia foi o PIB do terceiro trimestre, que encolheu 0,4% em relação ao trimestre anterior, segundo o IBGE. Foi a primeira retração em mais de cinco anos e veio um pouco pior do que os analistas esperavam. Entre as maiores quedas do índice esteve a Magazine Luiza, com tombo de 11%; a Embraer subiu quase 4% e foi o destaque positivo.\n\nOs analistas leram o dado de dois jeitos. Para o lucro das empresas que dependem do consumo interno, uma economia mais fraca é má notícia. Para os juros, ela reforça a ideia de que a Selic alta já está freando a atividade, o que pode antecipar o início dos cortes em 2027.\n\nO mercado também acompanha a transição na Fazenda, de Dario Durigan para Luiz Carlos Trabuco, e o envio da proposta de ajuste nas despesas obrigatórias. O próximo grande evento é a reunião do Copom, nos dias 8 e 9 de dezembro.",
-   "nota": "Os bancos da carteira caíram de novo (BBAS3, ITUB4 e CXSE3), enquanto BPAC11 e VALE3 fecharam em alta.",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-cai-115-172-mil-pontos-pib-fraco-cautela-fiscal/",
-   "ativos": [
-    "BBAS3",
-    "ITUB4",
-    "CXSE3"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-02-tesouro",
-   "data": "2026-12-02",
-   "tema": "macro",
-   "titulo": "Taxas do Tesouro Direto recuam depois da fala de Trabuco",
-   "resumo": "Prefixados e títulos atrelados à inflação passaram a pagar um pouco menos nesta quarta. O maior recuo foi do IPCA+ 2050, de 7,22% para 7,10% acima da inflação.",
-   "texto": "Os títulos do Tesouro Direto abriram a quarta-feira pagando um pouco menos do que no fechamento de terça. O movimento veio um dia depois do primeiro discurso de Luiz Carlos Trabuco como futuro ministro da Fazenda, em que ele prometeu cumprir as metas fiscais e conter o crescimento dos gastos.\n\nNos prefixados, o Tesouro Prefixado 2029 passou a pagar 13,65% ao ano, o 2032 foi para 14,12% e o 2037 com juros semestrais, para 14,24%. As quedas foram de poucos centésimos, um pouco maiores nos prazos longos.\n\nEntre os títulos corrigidos pela inflação, o destaque foi o IPCA+ 2050, cuja taxa real caiu de 7,22% para 7,10% ao ano. Os demais IPCA+, RendA+ e Educa+ recuaram menos de um décimo de ponto.\n\nTaxa menor significa que o título ficou mais caro: quem já tem o papel ganha com a marcação a mercado, e quem compra agora trava um retorno um pouco menor. O próximo ponto de atenção é o Copom, nos dias 8 e 9 de dezembro.",
-   "nota": "Para as compras de renda fixa do plano, as taxas seguem altas em termos históricos, mesmo com o recuo do dia.",
-   "fonte": "InvestNews",
-   "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-taxas-recuam-02122026/",
-   "ativos": [],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-02-pib",
-   "data": "2026-12-02",
-   "tema": "macro",
-   "titulo": "PIB cai 0,4% no terceiro trimestre, primeira queda desde 2021",
-   "resumo": "Segundo o IBGE, os serviços recuaram 0,4%, o consumo das famílias caiu 0,1% e o investimento 0,7%, enquanto indústria e agropecuária cresceram. O resultado veio um pouco pior que a queda de 0,3% esperada pelo mercado.",
-   "nota": "Economia esfriando pode pesar sobre o crédito dos bancos da carteira e, ao mesmo tempo, reforça a discussão sobre quando a Selic começa a cair.",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
-   "ativos": [
-    "ITUB4",
-    "BBAS3",
-    "BPAC11"
-   ],
-   "tipo": "fato",
-   "tese": "observar",
-   "confirma": false,
-   "texto": "A economia brasileira encolheu 0,4% no terceiro trimestre de 2026 em relação ao segundo, na série com ajuste sazonal, segundo o IBGE. É o primeiro resultado trimestral negativo desde o segundo trimestre de 2021, quando o recuo foi de 0,7%. A pesquisa da Reuters com analistas esperava queda um pouco menor, de 0,3%.\n\nO IBGE também revisou para baixo o segundo trimestre, de alta de 0,5% para 0,3%. Na comparação com o mesmo período de 2025, o PIB ainda cresceu 1,1%; no ano até setembro, a alta acumulada é de 1,9%.\n\nOs serviços, que são a maior parte da economia, recuaram 0,4%, a primeira queda do setor desde 2020, com comércio, informação e comunicação e administração pública no vermelho. Indústria (1,0%) e agropecuária (0,6%) cresceram. Pelo lado da demanda, o consumo das famílias caiu 0,1% e o investimento, 0,7%.\n\nO dado reforça que os juros altos estão freando a atividade. Isso pesa no lucro das empresas e no crédito dos bancos, mas também alimenta a discussão sobre quando o Banco Central começa a cortar a Selic; a próxima reunião do Copom é nos dias 8 e 9 de dezembro."
-  },
-  {
-   "id": "2026-12-02-ifix",
-   "data": "2026-12-02",
-   "tema": "carteira",
-   "titulo": "IFIX cai 2% no primeiro pregão de dezembro",
-   "resumo": "O índice de fundos imobiliários fechou a terça (1º) aos 3.616 pontos, na mínima do dia. KNRI11 e XPLG11 seguiam em queda forte nesta quarta.",
-   "nota": "Os FIIs da carteira acompanharam a queda do setor; os rendimentos de dezembro (data com 30/11) já estão garantidos para quem tinha cota.",
-   "fonte": "FIIs.com.br",
-   "url": "https://fiis.com.br/noticias/ifix-fechamento-011226-vrtm11-brcr11/",
-   "ativos": [
-    "KNRI11",
-    "XPLG11",
-    "HGLG11",
-    "PVBI11",
-    "KNCR11",
-    "KNSC11",
-    "RBRP11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-02-bb",
-   "data": "2026-12-02",
-   "tema": "carteira",
-   "titulo": "Planalto procura nome de carreira para presidir o BB",
-   "resumo": "Segundo a imprensa, a saída de Tarciana Medeiros é dada como quase certa e o governo prefere um funcionário de carreira; Paulo Caffarelli e Marcelo Labuto estão entre os nomes citados. Ainda não há anúncio oficial.",
-   "nota": "A escolha do novo presidente vai indicar se o BB prioriza rentabilidade ou políticas de governo, o que pesa nos dividendos do BBAS3.",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/politica/planalto-avalia-nomes-de-carreira-para-comandar-o-banco-do-brasil/",
-   "ativos": [
-    "BBAS3"
-   ],
-   "tipo": "rumor",
-   "tese": "observar",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-02-seletivo",
-   "data": "2026-12-02",
-   "tema": "politica",
-   "titulo": "Congresso instala comissão da MP do Imposto Seletivo",
-   "resumo": "A comissão mista que analisa as alíquotas de 2027 do chamado imposto do pecado, sobre bebidas, cigarros e outros produtos, deve ser instalada nesta quarta. O relator diz ter acordo com os setores para votar ainda este ano.",
-   "fonte": "PlatôBR",
-   "url": "https://platobr.com.br/imposto-do-pecado-relator-diz-ter-acordo-com-setores-economicos-para-votar-mp-este-ano",
-   "ativos": [],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false,
-   "leituras": [
-    {
-     "quem": "Quem defende o imposto",
-     "diz": "tributar produtos que causam danos à saúde e ao ambiente cobre parte do custo que eles geram ao SUS e ajuda a compensar a redução de outros tributos na reforma."
-    },
-    {
-     "quem": "Quem critica",
-     "diz": "o imposto aumenta a carga sobre o consumidor, abre espaço para o governo arrecadar mais escolhendo setores e pesa mais no bolso dos mais pobres."
     }
    ]
   }
