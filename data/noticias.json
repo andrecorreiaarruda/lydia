@@ -1,6 +1,50 @@
 {
- "atualizadoEm": "2026-12-10T13:00:00-03:00",
+ "atualizadoEm": "2026-12-10T19:15:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-10-pec",
+   "data": "2026-12-10",
+   "tema": "politica",
+   "titulo": "Senado aprova PEC do ajuste, mas reduz corte de emendas para 10%",
+   "resumo": "A PEC passou em dois turnos, por 68 a 7 e 66 a 8, e segue para a Câmara. Os senadores cortaram o alcance da redução de emendas, tiraram o Fundo Partidário do corte e reabriram a doação de empresas para campanhas.",
+   "texto": "O Senado aprovou nesta quinta-feira (10), em dois turnos, a PEC 26/2026, do ajuste fiscal. O placar foi de 68 a 7 no primeiro turno e de 66 a 8 no segundo. O texto agora vai à Câmara, que precisa votá-lo também em dois turnos.\n\nA proposta reduz o limite de crescimento das despesas para 1,8% ao ano acima da inflação sempre que a dívida pública subir em relação ao PIB; hoje o arcabouço permite até 2,5%. Nesses anos, entram gatilhos como o corte de 30% nas despesas de custeio, exceto em saúde e educação, e de 30% no Fundo Eleitoral. O governo estima uma redução anual de despesas de pelo menos R$ 78,4 bilhões.\n\nNa votação, porém, o texto perdeu força. O corte nas emendas parlamentares caiu de 30% para 10%, o que reduz a economia estimada com essa medida de R$ 17,2 bilhões para R$ 5,7 bilhões. O Fundo Partidário saiu do corte. O relator, senador Camilo Santana, incluiu a volta das doações de empresas para campanhas nos anos em que a dívida crescer, proibidas pelo STF desde 2015.\n\nO mercado reagiu mal à desidratação: o Ibovespa caiu 1,51% e o dólar subiu 1,69%, a R$ 5,782.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem defende o texto aprovado",
+     "diz": "a regra que aperta os gastos quando a dívida sobe foi mantida e aprovada com folga, o que é um avanço institucional; ajustes nas emendas e no financiamento eleitoral fazem parte da negociação para garantir os votos."
+    },
+    {
+     "quem": "Quem critica",
+     "diz": "o Congresso preservou os próprios recursos, cortando de 30% para 10% o corte nas emendas e poupando o Fundo Partidário, e ainda aproveitou para reabrir a doação de empresas, o que tira credibilidade do ajuste e transfere o esforço para outros gastos."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-bolsa",
+   "data": "2026-12-10",
+   "tema": "macro",
+   "titulo": "Ibovespa cai 1,5% e dólar sobe a R$ 5,78 com pacote desidratado e Fed duro",
+   "resumo": "A bolsa fechou aos 165.566 pontos, na sétima queda em oito pregões, e o dólar avançou 1,69%. Pesaram as mudanças no pacote fiscal no Senado e o sinal do Fed de mais altas de juros, que derrubou as bolsas americanas.",
+   "texto": "O Ibovespa fechou a quinta-feira em queda de 1,51%, aos 165.566 pontos, na sétima derrota em oito pregões. O dólar comercial subiu 1,69%, a R$ 5,782, perto da máxima do dia, e os juros futuros avançaram em toda a curva.\n\nNo Brasil, o mercado digeriu duas notícias. O Copom manteve a Selic em 13,75% com um comunicado quase igual ao anterior, o que consolidou a visão de que não há espaço para cortes no curto prazo. E o Senado aprovou a PEC do ajuste com menos cortes em emendas parlamentares do que o governo havia proposto, o que, segundo analistas, reduziu o alcance do pacote.\n\nLá fora, as bolsas americanas caíram depois que o Fed sinalizou mais altas de juros em 2027. Ações de tecnologia sofreram mais, porque juros altos reduzem o valor presente dos lucros futuros. Um estrategista ouvido pelo BPMoney disse que, enquanto o fiscal não convencer, qualquer notícia ruim de fora pesa mais por aqui.\n\nNa carteira, BPAC11 caiu 2,9% e VALE3 1,6%; o QQQM recuou 3,2% em dólar.",
+   "nota": "Dólar alto ajuda a compensar em reais a queda do QQQM e do NASD11, mas a pressão sobre bancos e FIIs continua enquanto os juros futuros sobem.",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+   "ativos": [
+    "BPAC11",
+    "VALE3",
+    "QQQM",
+    "NASD11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-10-copom",
    "data": "2026-12-10",
