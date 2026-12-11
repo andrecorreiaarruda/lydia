@@ -1,6 +1,50 @@
 {
- "atualizadoEm": "2026-12-11T12:58:00-03:00",
+ "atualizadoEm": "2026-12-11T19:15:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-11-pec",
+   "data": "2026-12-11",
+   "tema": "politica",
+   "titulo": "Câmara aprova PEC do ajuste fiscal e texto vai à promulgação",
+   "resumo": "A PEC passou em segundo turno por 362 a 121 e seria promulgada na mesma sexta-feira. Os deputados derrubaram o teto de 30% para doações de empresas ao Fundo Eleitoral e retiraram o limite aos repasses a estados e municípios.",
+   "texto": "A Câmara aprovou nesta sexta-feira (11), em segundo turno, a PEC 26/2026, do ajuste fiscal, por 362 votos a 121 e duas abstenções; eram necessários 308. No primeiro turno, na noite de quinta, o placar tinha sido de 356 a 116. Como as mudanças da Câmara apenas retiraram trechos, o texto não precisa voltar ao Senado e seguiria para promulgação no Congresso na mesma tarde.\n\nA PEC cria gatilhos de contenção de despesas sempre que a dívida pública crescer em relação ao PIB: limite menor para o crescimento real dos gastos, cortes no custeio administrativo e redução de emendas parlamentares e do Fundo Eleitoral. O governo estimava inicialmente um impacto de mais de R$ 78 bilhões em 2027; depois das mudanças no Congresso, a economia caiu para cerca de R$ 70 bilhões.\n\nDois destaques foram aprovados. Um, do PP, tirou o teto de 30% para a contribuição de empresas ao Fundo Eleitoral, permitindo que todo o valor venha de doações privadas. O outro, do presidente da Câmara, Hugo Motta, retirou o limite que prendia ao Orçamento, até 2030, os repasses de FPE, FPM e da complementação do Fundeb a estados e municípios.\n\nA Câmara também concluiu a votação do projeto que tributa grandes empresas de tecnologia, outra parte do pacote.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/congresso/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-texto-segue-para-a-promulgacao",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem comemora a aprovação",
+     "diz": "o país passa a ter na Constituição uma regra automática que freia os gastos quando a dívida sobe, aprovada com ampla maioria, e preservar os repasses a estados e municípios protege a autonomia dos entes federados."
+    },
+    {
+     "quem": "Quem critica",
+     "diz": "o texto final economiza menos do que o prometido, poupou emendas e fundos dos próprios parlamentares e ainda liberou doações ilimitadas de empresas a campanhas, o que pode aumentar a influência do poder econômico na política."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-bolsa",
+   "data": "2026-12-11",
+   "tema": "macro",
+   "titulo": "Dólar recua a R$ 5,75 e Ibovespa fecha perto da estabilidade",
+   "resumo": "O dólar caiu 0,56% depois da forte alta de quinta, e a bolsa terminou praticamente estável. Investidores pesaram a aprovação do pacote fiscal, com cortes menores que os propostos, e o IPCA de novembro.",
+   "texto": "O mercado fechou a sexta-feira com movimentos moderados. O dólar comercial caiu 0,56%, a R$ 5,750, devolvendo parte da alta de 1,69% da véspera. O Ibovespa terminou perto da estabilidade, aos 165.174 pontos segundo a brapi, depois de alternar entre leves ganhos e perdas ao longo do dia.\n\nNo lado fiscal, a Câmara concluiu a aprovação da PEC de contenção de despesas e do projeto que tributa grandes empresas de tecnologia. O avanço tirou parte da incerteza imediata, mas o mercado seguiu cauteloso com as mudanças feitas pelos parlamentares, como a redução do corte nas emendas de 30% para 10%.\n\nO IPCA de novembro subiu 0,36%, puxado pelos alimentos, e o acumulado em 12 meses chegou a 4,82%, terceiro mês seguido acima do teto da meta. O dado reforçou a leitura de que o Banco Central tem pouco espaço para cortar juros no curto prazo. A queda do petróleo pesou sobre a Petrobras.\n\nNo Tesouro Direto, as taxas abriram em queda: o Prefixado 2032 foi a 14,36% ao ano, segundo o InfoMoney.",
+   "nota": "Na carteira, BBAS3 caiu 2%, enquanto VALE3, BPAC11 e XPLG11 subiram mais de 1%.",
+   "fonte": "Diário do Grande ABC",
+   "url": "https://www.dgabc.com.br/Noticia/4373862/dolar-cai-a-rs-5-75-e-ibovespa-fecha-estavel-com-pacote-fiscal-e-inflacao",
+   "ativos": [
+    "BBAS3",
+    "VALE3",
+    "BPAC11",
+    "XPLG11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-11-ipca",
    "data": "2026-12-11",
