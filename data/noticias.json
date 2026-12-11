@@ -1,6 +1,23 @@
 {
- "atualizadoEm": "2026-12-10T19:15:00-03:00",
+ "atualizadoEm": "2026-12-11T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-11-ipca",
+   "data": "2026-12-11",
+   "tema": "macro",
+   "titulo": "IPCA sobe 0,36% em novembro e acumula 4,82% em 12 meses",
+   "resumo": "A inflação oficial acelerou puxada por alimentos, que subiram 1,70%, a maior alta do grupo desde abril de 2022. O acumulado em 12 meses segue acima do teto da meta, de 4,5%.",
+   "texto": "O IPCA, a inflação oficial do país, subiu 0,36% em novembro, segundo o IBGE, depois de 0,14% em outubro. No acumulado de 12 meses, o índice chegou a 4,82%, acima do teto da meta, de 4,5%. O resultado veio praticamente em linha com o esperado: analistas consultados pela Reuters projetavam 0,35% no mês e 4,80% em 12 meses.\n\nO peso maior veio dos alimentos. O grupo alimentação e bebidas subiu 1,70% e respondeu sozinho por 0,36 ponto do índice, a maior alta desde abril de 2022. O tomate disparou 43,36% no mês e acumula 172% no ano; carnes subiram 3,54% e a cebola, 18,40%.\n\nDo outro lado, os transportes caíram 0,37%, com passagens aéreas 9,57% mais baratas. Entre as capitais, Goiânia teve a maior alta, de 0,97%, e Recife a menor, de 0,02%.\n\nO dado reforça a cautela do Banco Central, que manteve a Selic em 13,75% nesta semana e citou o risco de choques de oferta, como o El Niño, sobre os alimentos. A prévia de dezembro, o IPCA-15, sai no dia 23.",
+   "nota": "Inflação acima do teto mantém a Selic alta por mais tempo, o que favorece o KNCR11 e os títulos do Tesouro atrelados à inflação.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/economia/ipca-inflacao-novembro-2026-sobe-ibge/",
+   "ativos": [
+    "KNCR11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-10-pec",
    "data": "2026-12-10",
@@ -262,91 +279,6 @@
    "tipo": "fato",
    "tese": "nao",
    "confirma": false
-  },
-  {
-   "id": "2026-12-03-moodys",
-   "data": "2026-12-03",
-   "tema": "carteira",
-   "titulo": "Moody's rebaixa nota individual do BB, mas mantém rating Ba1",
-   "resumo": "A agência cortou de Ba1 para Ba2 a avaliação que mede a força do banco sem ajuda do governo, citando menor formação de capital. O rating principal ficou em Ba1, com perspectiva estável, sustentado pela expectativa de apoio da União.",
-   "texto": "A Moody's publicou nesta quinta-feira (3) uma revisão do Banco do Brasil. A agência manteve em Ba1 a nota principal do banco, com perspectiva estável, mas rebaixou de Ba1 para Ba2 a chamada avaliação de crédito de base, que mede a saúde financeira da instituição como se ela tivesse de enfrentar uma crise sozinha, sem socorro do governo.\n\nO motivo apontado foi a perda de capacidade de absorver prejuízos. Segundo a Moody's, o banco formou menos capital nos últimos anos, em parte porque distribuiu uma fatia maior do lucro aos acionistas, e seus indicadores de capital estão abaixo dos grandes bancos privados. Um título de capital emitido no exterior por uma subsidiária também caiu, de B1 para B2.\n\nO que segurou a nota principal foi a expectativa de que a União, controladora do banco, o apoiaria numa situação extrema. A agência também destacou pontos fortes: a ampla base de depósitos, o peso no sistema financeiro, a presença no agronegócio e a liquidez considerada robusta.\n\nA revisão chega depois do terceiro trimestre fraco, com lucro em forte queda, e em meio à discussão sobre a troca no comando do banco. As ações caíram de novo no dia.",
-   "nota": "Menos capital sobrando tende a pressionar o pagamento de dividendos do BBAS3 nos próximos trimestres; vale acompanhar o próximo balanço e a política de proventos.",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/moodys-corta-nota-do-banco-do-brasil-bbas3-mas-mantem-rating-por-expectativa-de-apoio-do-governo-mlim/",
-   "ativos": [
-    "BBAS3"
-   ],
-   "tipo": "fato",
-   "tese": "observar",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-03-pacote",
-   "data": "2026-12-03",
-   "tema": "politica",
-   "titulo": "Governo deve apresentar novo pacote fiscal na sexta; saúde e educação ficam fora do teto",
-   "resumo": "Segundo o Broadcast, Lula, Alcolumbre e Motta combinaram anunciar na sexta (4) uma PEC e ao menos um projeto de lei com cortes de despesas e aumento de receitas. O Planalto negou ter recuado e disse que nunca cogitou pôr os gastos com saúde e educação sob o limite do arcabouço.",
-   "texto": "Lula se reuniu na manhã desta quinta-feira (3) com os presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta, no Palácio da Alvorada. Segundo o Broadcast, do Grupo Estado, os três fecharam acordo para que a nova etapa das medidas fiscais seja apresentada na sexta-feira (4), com uma proposta de emenda à Constituição e pelo menos um projeto de lei.\n\nO texto ainda estava sendo fechado. De acordo com pessoas a par do assunto, entre as diretrizes já definidas estão a redução de emendas parlamentares e gatilhos envolvendo benefícios como o BPC, além de medidas de aumento de receita. O governo tem chamado o conjunto de pacote de desenvolvimento.\n\nNo mesmo dia, uma reportagem do Estadão disse que Lula teria barrado a ideia de limitar os gastos com saúde e educação. Em nota, a Secretaria de Comunicação negou recuo e afirmou que o presidente nunca cogitou submeter essas despesas ao teto do arcabouço, que limita o crescimento dos gastos a 2,5% acima da inflação. Segundo a Reuters, o governo estuda uma fórmula alternativa, com altas menores que as das regras atuais.\n\nO mercado reagiu mal: o dólar subiu 1,77%, a R$ 5,6864, e os juros futuros avançaram em toda a curva.",
-   "fonte": "Money Times (Estadão Conteúdo e Reuters)",
-   "url": "https://www.moneytimes.com.br/lula-descarta-limitar-gastos-com-saude-e-educacao-ao-arcabouco-fiscal-mas-incerteza-pesa-sobre-o-mercado-lils/",
-   "ativos": [],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false,
-   "leituras": [
-    {
-     "quem": "Quem apoia a decisão do governo",
-     "diz": "saúde e educação são serviços essenciais com pisos garantidos pela Constituição, e cortar emendas parlamentares e rever benefícios mal focalizados é um caminho mais justo para equilibrar as contas."
-    },
-    {
-     "quem": "Quem critica",
-     "diz": "deixar fora do limite os dois maiores gastos obrigatórios esvazia o ajuste, e um pacote que depende de aumento de receita repete a estratégia de subir a carga tributária em vez de cortar despesas."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-03-bolsa",
-   "data": "2026-12-03",
-   "tema": "macro",
-   "titulo": "Ibovespa cai pelo terceiro dia e dólar sobe 1,8% a R$ 5,69",
-   "resumo": "A bolsa recuou 1,11%, aos 170.703 pontos, com dúvidas sobre a segunda etapa do ajuste fiscal. O dólar teve a quarta alta seguida e os juros futuros subiram em toda a curva.",
-   "texto": "O Ibovespa fechou a quinta-feira em queda de 1,11%, aos 170.703 pontos, na terceira sessão seguida de perdas. O dólar à vista subiu 1,77%, a R$ 5,6864, acompanhando também a alta da moeda americana no exterior.\n\nO principal motivo foi a incerteza sobre o novo pacote fiscal, que o governo deve apresentar na sexta-feira. A notícia de que saúde e educação ficarão fora do limite do arcabouço pesou nos preços. Os juros futuros subiram: o DI para janeiro de 2028 foi a cerca de 13,69% e o de janeiro de 2035, a 14,31%.\n\nOs bancos voltaram a cair. No Tesouro Direto, os prefixados também subiram ao longo do dia, com o Prefixado 2032 chegando a 14,30% ao ano no fechamento, segundo o InfoMoney. Nos Estados Unidos, o S&P 500 e o Nasdaq fecharam em leve alta, enquanto o Dow Jones interrompeu uma sequência de sete altas. O petróleo caiu mais de 2%, com a expectativa de mais oferta global e estoques maiores nos EUA.\n\nNa sexta, o foco fica no anúncio das medidas fiscais e na reação dos juros às vésperas do Copom, marcado para os dias 8 e 9 de dezembro.",
-   "nota": "BBAS3, CXSE3 e BBSE3 caíram mais de 2%; NASD11 subiu cerca de 2% e VALE3 fechou em leve alta.",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/",
-   "ativos": [
-    "BBAS3",
-    "CXSE3",
-    "BBSE3",
-    "NASD11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-03-pec",
-   "data": "2026-12-03",
-   "tema": "politica",
-   "titulo": "Fazenda prepara PEC de cerca de R$ 20 bilhões para conter gastos obrigatórios",
-   "resumo": "Dario Durigan disse que o governo elabora uma emenda constitucional para frear o crescimento das despesas obrigatórias, que será discutida com Lula e com Trabuco antes de ir ao Congresso. A ideia é enviar o texto ainda em dezembro.",
-   "texto": "O ministro da Fazenda, Dario Durigan, confirmou na quarta-feira (2) que a equipe econômica está escrevendo uma proposta de emenda à Constituição para controlar o crescimento das despesas obrigatórias. O texto ainda passará pelo presidente Lula e pelo futuro ministro, Luiz Carlos Trabuco, antes de ser enviado ao Congresso.\n\nO impacto estimado é de cerca de R$ 20 bilhões, mas o conteúdo final e o valor exato ainda não foram fechados. Segundo Durigan, a medida não mira o Orçamento de 2026: a ideia é mudar as regras de crescimento desses gastos para abrir espaço nas contas dos próximos anos.\n\nA PEC é tratada como a segunda etapa do ajuste fiscal. A primeira, um projeto de lei complementar, passou na Câmara em 23 de novembro e foi sancionada no dia seguinte. O governo quer mandar a emenda ao Legislativo ainda em dezembro, para que seja analisada antes do recesso; Durigan também vai levar ao presidente do Senado, Davi Alcolumbre, a lista de temas econômicos pendentes.\n\nEnquanto isso, Trabuco começou nesta semana as reuniões de transição em Brasília, e as decisões da Fazenda até o fim do ano passam a ser compartilhadas com ele. Uma PEC precisa de dois turnos de votação em cada Casa, com 308 votos na Câmara e 49 no Senado.",
-   "fonte": "Brasil em Folhas",
-   "url": "https://brasilemfolhas.com.br/2026/12/governo-prepara-pec-de-controle-de-gastos-publicos/",
-   "ativos": [],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false,
-   "leituras": [
-    {
-     "quem": "Quem defende a PEC",
-     "diz": "limitar o crescimento das despesas obrigatórias é a única forma de o arcabouço fiscal parar de pé, e fazer isso por emenda dá mais segurança ao ajuste do que medidas pontuais."
-    },
-    {
-     "quem": "Quem critica",
-     "diz": "R$ 20 bilhões é pouco perto do tamanho do problema, e mexer em pisos de saúde e educação pode tirar recursos de serviços essenciais sem atacar outras fontes de gasto."
-    }
-   ]
   }
  ]
 }
