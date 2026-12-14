@@ -1,6 +1,26 @@
 {
- "atualizadoEm": "2026-12-14T12:58:00-03:00",
+ "atualizadoEm": "2026-12-14T19:15:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-14-bolsa",
+   "data": "2026-12-14",
+   "tema": "macro",
+   "titulo": "Ibovespa cai 1% com Vale e bancos; dólar sobe a R$ 5,77",
+   "resumo": "A bolsa fechou aos 163.550 pontos, pressionada pela queda de mais de 4% da Vale e pelos grandes bancos, num dia de piora das expectativas de inflação. Nos EUA, as bolsas viraram para queda à tarde.",
+   "texto": "O Ibovespa fechou a segunda-feira em queda de 0,98%, aos 163.550 pontos. O dólar à vista subiu 0,41%, a R$ 5,7739, acompanhando a alta da moeda americana no exterior.\n\nA Vale foi o principal peso, com queda de mais de 4% na esteira do minério de ferro, que chegou ao menor nível desde 2022. Os grandes bancos também recuaram. No campo doméstico, o Focus elevou pela quarta semana a inflação esperada para 2026, para 5,20%, e cortou o PIB de 2027 para 0,70%. A pesquisa Firmus, com empresários, também mostrou expectativas piores de inflação e crescimento, e o Prisma Fiscal elevou a dívida bruta esperada para este ano de 83,41% para 83,55% do PIB.\n\nEm Nova York, as bolsas abriram em alta, mas viraram durante a tarde: o Dow Jones caiu 1,01%, o S&P 500 1,15% e a Nasdaq 1,18%. Investidores esperam os balanços da Oracle e da Micron, vistos como termômetros dos investimentos em inteligência artificial, e um dirigente do Fed reforçou a chance de novas altas de juros.\n\nA semana tem a ata do Copom na terça-feira (15) e o Relatório de Política Monetária na quinta (17).",
+   "nota": "VALE3 caiu 4,3% e BPAC11 2,5%; QQQM e NASD11 recuaram com a virada de Wall Street.",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/",
+   "ativos": [
+    "VALE3",
+    "BPAC11",
+    "QQQM",
+    "NASD11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-14-vale",
    "data": "2026-12-14",
