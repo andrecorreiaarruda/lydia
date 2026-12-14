@@ -1,6 +1,40 @@
 {
- "atualizadoEm": "2026-12-11T19:15:00-03:00",
+ "atualizadoEm": "2026-12-14T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-14-vale",
+   "data": "2026-12-14",
+   "tema": "carteira",
+   "titulo": "Minério cai pela terceira vez e pressiona a Vale",
+   "resumo": "O minério de ferro recuou na China e em Cingapura, para o menor nível desde novembro de 2022, com a fraca demanda por aço e a manutenção anual dos altos-fornos. A Vale chegou a cair mais de 2% e foi a maior pressão sobre o Ibovespa.",
+   "texto": "As ações da Vale e das siderúrgicas caíram nesta segunda-feira (14), acompanhando a terceira queda seguida do minério de ferro. Por volta do meio-dia, VALE3 recuava cerca de 2,7%, segundo a brapi, e era uma das principais pressões sobre o Ibovespa, que trabalhava abaixo dos 164 mil pontos.\n\nNa China, o contrato de minério mais negociado na Bolsa de Dalian caiu 3,05%, para 619 iuanes por tonelada, cerca de US$ 92,65. Em Cingapura, a referência para janeiro perdeu 2,24%, para US$ 85,55 por tonelada, o menor nível desde 7 de novembro de 2022.\n\nSegundo analistas citados pelo InfoMoney, a demanda por aço para construção segue fraca e as usinas chinesas começaram a manutenção anual dos altos-fornos, o que reduz as compras de minério. As compras de aço pelas construtoras caíram 9,1% em novembro em relação a outubro.\n\nO minério é o principal produto da Vale, e preços mais baixos reduzem o caixa disponível para dividendos. A ação já vinha pressionada desde o fim de novembro, quando chegou a cair mais de 5% num só dia.",
+   "nota": "Minério no menor nível em três anos pesa sobre o lucro e os dividendos da VALE3; vale acompanhar se a queda persiste em 2027.",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/",
+   "ativos": [
+    "VALE3"
+   ],
+   "tipo": "fato",
+   "tese": "observar",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-14-focus",
+   "data": "2026-12-14",
+   "tema": "macro",
+   "titulo": "Focus sobe inflação de 2026 para 5,20% e corta PIB de 2027 pela nona vez",
+   "resumo": "A projeção do IPCA de 2026 subiu pela quarta semana seguida e a de 2027 ficou em 5,32%. O PIB esperado para 2027 caiu para 0,70%, e a Selic projetada para o fim de 2027 seguiu em 13%.",
+   "texto": "O Boletim Focus divulgado nesta segunda-feira (14) trouxe mais uma alta na inflação esperada. A mediana do IPCA de 2026 passou de 5,18% para 5,20%, quarta revisão seguida para cima e bem acima do teto da meta, de 4,5%. Para 2027, a projeção ficou estável em 5,32%, e para 2028, em 4,02%.\n\nO crescimento continua perdendo fôlego nas contas dos analistas. O PIB de 2026 ficou em 1,70%, mas o de 2027 caiu de 0,71% para 0,70%, nona semana seguida de corte, e o de 2028 recuou de 1,60% para 1,59%.\n\nNos juros, a Selic projetada para o fim de 2027 ficou em 13% pela terceira semana seguida; para 2028 e 2029, as estimativas seguem em 11% e 10,50%. O dólar esperado para o fim de 2026 ficou em R$ 5,60, e para 2027, em R$ 5,50.\n\nO boletim sai um dia antes da ata do Copom, prevista para terça-feira (15), que deve detalhar por que o Banco Central manteve a Selic em 13,75% na semana passada.",
+   "nota": "Inflação esperada em alta e crescimento fraco sustentam juros altos por mais tempo, bom para KNCR11 e Tesouro Selic, ruim para crédito dos bancos.",
+   "fonte": "IstoÉ Dinheiro",
+   "url": "https://istoedinheiro.com.br/focus-inflacao-2026-520-pib-dolar-selic-14-dezembro",
+   "ativos": [
+    "KNCR11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-11-pec",
    "data": "2026-12-11",
@@ -275,49 +309,6 @@
    "ativos": [
     "KNCR11",
     "ITUB4",
-    "BBAS3"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-04-adiamento",
-   "data": "2026-12-04",
-   "tema": "politica",
-   "titulo": "Governo adia para a próxima semana o envio do novo pacote fiscal",
-   "resumo": "A segunda etapa do ajuste, que deveria sair nesta sexta, ficou para segunda ou terça por divergências internas. O pacote tem uma PEC e um projeto de lei, com corte de emendas, de gastos administrativos e medidas de arrecadação.",
-   "texto": "O governo federal adiou para a semana que vem o envio ao Congresso da segunda etapa do ajuste fiscal, que vinha chamando de Plano de Desenvolvimento. A apresentação havia sido combinada para esta sexta-feira na reunião de quinta entre Lula e os presidentes da Câmara e do Senado, mas o texto ainda passa por ajustes finais; a nova previsão é segunda ou terça-feira.\n\nO conjunto deve ter uma proposta de emenda à Constituição e um projeto de lei, com impacto estimado entre R$ 70 bilhões e R$ 80 bilhões. Estão previstos cortes em emendas parlamentares, que somam R$ 57,5 bilhões no Orçamento do ano que vem, redução de gastos administrativos e medidas para aumentar a arrecadação.\n\nO principal ponto de desacordo é uma sugestão da Fazenda de criar uma trava para o crescimento dos gastos com saúde e educação caso a dívida pública suba rápido demais. Lula rejeitou a ideia, e ela pode ficar fora do texto.\n\nNo fim de semana, a equipe econômica atual deve fechar os detalhes com o futuro ministro da Fazenda, Luiz Carlos Trabuco. Alcolumbre e Motta querem aprovar as propostas antes do recesso parlamentar.",
-   "fonte": "CBN Caruaru",
-   "url": "https://cbncaruaru.com/2026/12/04/governo-adia-para-semana-que-vem-o-envio-do-novo-pacote-de-ajuste-fiscal-ao-congresso/",
-   "ativos": [],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false,
-   "leituras": [
-    {
-     "quem": "Quem vê o adiamento com bons olhos",
-     "diz": "mais alguns dias para ajustar o texto com Trabuco e com o Congresso aumentam a chance de aprovar um pacote consistente, em vez de anunciar medidas que depois caem na votação."
-    },
-    {
-     "quem": "Quem vê como mau sinal",
-     "diz": "adiar depois de marcar data, por briga interna sobre saúde e educação, mostra que o governo resiste a mexer nos maiores gastos e alimenta a desconfiança que já pressiona dólar e juros."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-bolsa",
-   "data": "2026-12-04",
-   "tema": "macro",
-   "titulo": "Dólar sobe pela quinta vez e fecha a semana em R$ 5,71",
-   "resumo": "O dólar subiu 0,40% e acumulou alta de 3,5% na semana, com o adiamento do pacote fiscal e o dado fraco de emprego nos EUA. O Ibovespa caiu 0,25%, aos 170,3 mil pontos.",
-   "texto": "O mercado brasileiro fechou a sexta-feira com mais cautela. O dólar comercial subiu 0,40%, a R$ 5,708, na quinta alta seguida, e acumulou valorização de cerca de 3,5% na semana. O Ibovespa recuou 0,25%, aos 170.284 pontos, no quarto pregão seguido de queda.\n\nO adiamento do novo pacote fiscal para a próxima semana manteve os investidores na defensiva. No Tesouro Direto, os prefixados abriram em forte alta: o Prefixado 2032 foi de 14,30% para 14,52% ao ano, segundo o InfoMoney.\n\nNo exterior, o relatório de emprego dos Estados Unidos apontou estagnação das vagas, e as preocupações com empresas de inteligência artificial pressionaram as bolsas americanas, especialmente as de tecnologia.\n\nNa B3, Petrobras subiu e empresas de educação e saneamento avançaram, mas os grandes bancos voltaram a cair, com Banco do Brasil entre os papéis mais negociados. Na próxima semana, o foco fica no envio do pacote fiscal e no Copom, que decide a Selic na quarta-feira (9).",
-   "nota": "QQQM e NASD11 caíram cerca de 2% com a queda das ações de tecnologia nos EUA; VALE3 e alguns FIIs subiram.",
-   "fonte": "Misto Brasil",
-   "url": "https://mistobrasil.com/2026/12/04/ibovespa-fecha-aos-1706-mil-pontos-e-dolar-sobe-a-r-5708/",
-   "ativos": [
-    "QQQM",
-    "NASD11",
     "BBAS3"
    ],
    "tipo": "fato",
