@@ -1,6 +1,26 @@
 {
- "atualizadoEm": "2026-12-15T12:58:00-03:00",
+ "atualizadoEm": "2026-12-15T19:15:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-15-bolsa",
+   "data": "2026-12-15",
+   "tema": "macro",
+   "titulo": "Ibovespa cai 0,7% após ata do Copom; FIIs recuam 1%",
+   "resumo": "A bolsa fechou na mínima do dia, aos 162.466 pontos, depois de a ata do Copom afastar cortes de juros no curto prazo. O IFIX, índice de fundos imobiliários, caiu 1,03%.",
+   "texto": "O Ibovespa fechou a terça-feira em queda de 0,66%, aos 162.466 pontos, exatamente na mínima do dia, segundo o InfoMoney. O dólar comercial virou no fim da sessão e terminou praticamente estável, com leve queda de 0,03%, a R$ 5,771, depois de passar de R$ 5,80 durante o dia.\n\nO principal assunto foi a ata do Copom. O Banco Central reconheceu que a economia está esfriando, mas indicou que a inflação longe da meta exige juros altos por mais tempo, o que o mercado leu como porta fechada para cortes no curto prazo.\n\nCom juros altos à vista, os fundos imobiliários sofreram: o IFIX caiu 1,03%, aos 3.471 pontos. Os grandes bancos também ficaram no vermelho, com o Itaú entre as maiores quedas do setor.\n\nNo exterior, o balanço da Oracle não acalmou as dúvidas sobre inteligência artificial, e a notícia de que a Nvidia suspendeu remessas de alguns chips para a China aumentou a cautela, levando investidores para o dólar e os títulos americanos. Na quinta-feira (17), o BC publica o Relatório de Política Monetária.",
+   "nota": "Quase todos os FIIs da carteira caíram, com KNSC11 e PVBI11 perto de 2%; ITUB4 recuou 1,9%.",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
+   "ativos": [
+    "ITUB4",
+    "KNSC11",
+    "PVBI11",
+    "KNCR11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-15-ata",
    "data": "2026-12-15",
