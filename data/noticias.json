@@ -1,6 +1,46 @@
 {
- "atualizadoEm": "2026-12-15T19:15:00-03:00",
+ "atualizadoEm": "2026-12-16T18:55:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-16-bolsa",
+   "data": "2026-12-16",
+   "tema": "macro",
+   "titulo": "Ibovespa sobe 0,7% e interrompe quatro quedas; bancos lideram",
+   "resumo": "A bolsa fechou aos 163.610 pontos, com compras de estrangeiros em bancos e setores defensivos. Vale caiu com o minério, e o dólar subiu 0,08%, a R$ 5,776.",
+   "texto": "O Ibovespa terminou a quarta-feira em alta de 0,70%, aos 163.610 pontos, e encerrou uma série de quatro pregões no vermelho. Durante o dia o índice variou entre 162.382 e 164.439 pontos, com giro de R$ 32,8 bilhões, segundo o BPMoney.\n\nPara o economista Bruno Perri, da Forum Investimentos, a alta foi modesta, mas o perfil dos ganhos sugere volta do investidor estrangeiro, que comprou principalmente bancos e empresas de setores defensivos, como energia elétrica. Banco do Brasil e BTG Pactual aparecem entre os destaques citados por ele.\n\nO que segurou um avanço maior foram os dois papéis de maior peso no índice: a Petrobras ficou perto da estabilidade e a Vale recuou cerca de 1,2%, ainda pressionada pela queda do minério de ferro. Entre as maiores altas do dia estiveram construtoras e siderúrgicas, como Tenda, Cury e Usiminas.\n\nO dólar subiu 0,08%, a R$ 5,776, acompanhando o fortalecimento global da moeda americana, puxado pela alta dos juros dos títulos do Tesouro dos EUA. Em Nova York, as bolsas subiram, com o Nasdaq avançando 1,48%. Na quinta-feira (17), o Banco Central publica o Relatório de Política Monetária.",
+   "nota": "BBAS3 +2,6%, CXSE3 +2,8% e BPAC11 +1,6%; VALE3 −1,1%. NASD11 +2,5% e QQQM +2,0% com o Nasdaq.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-070-fecha-163-mil-pontos-dolar-acompanha-exterior/",
+   "ativos": [
+    "BBAS3",
+    "BPAC11",
+    "VALE3",
+    "NASD11",
+    "QQQM"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": true,
+   "contraponto": "O próprio economista chamou a alta de tímida, e Vale e Petrobras, que pesam mais no índice, não acompanharam."
+  },
+  {
+   "id": "2026-12-16-xplg",
+   "data": "2026-12-16",
+   "tema": "carteira",
+   "titulo": "XPLG11 tem seis inquilinos em atraso e alerta para risco nos rendimentos",
+   "resumo": "O relatório de novembro mostra inadimplência de cerca de 2,3% da receita e diz que, se os atrasos continuarem, os rendimentos podem ser afetados. A cota caiu 5,7% no dia.",
+   "texto": "O XP Log (XPLG11) informou no relatório gerencial de novembro que terminou o mês com seis inquilinos com aluguéis em atraso. Os valores em aberto equivalem a cerca de 2,3% da receita mensal do fundo, segundo o Money Times. A gestão não revelou quem são os locatários e diz estar negociando o recebimento.\n\nO fundo avisou que, se os atrasos persistirem, a distribuição de rendimentos pode ser afetada. Também apontou que a falta de novas vendas de imóveis, que vinham reforçando o caixa, pode pressionar o patamar atual. Por ora, o rendimento de novembro foi mantido em R$ 0,82 por cota, valor pago desde janeiro de 2025, e há R$ 0,14 por cota de resultado acumulado em um veículo do próprio fundo.\n\nNem tudo é negativo: a vacância física caiu para 2,6%, o menor nível em 12 meses, depois de chegar a 8,8% em julho, com novas locações em Cajamar e no CD CLP. O Mercado Livre responde por 25% da receita.\n\nNo pregão, a cota fechou a R$ 81,40, queda de 5,7%, com o IFIX já acumulando queda de quase 6% em dezembro até a véspera. As fontes não ligam diretamente a queda ao relatório. O próximo ponto a acompanhar é o anúncio do rendimento de dezembro.",
+   "nota": "Queda de 5,7% no dia; DY 12m de 11,4% e P/VP de 0,83 pelo Funds Explorer.",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/fundo-imobiliario-xplg11-tem-seis-inquilinos-inadimplentes-e-alerta-para-risco-nos-dividendos-ifix-recua-igdl/",
+   "ativos": [
+    "XPLG11"
+   ],
+   "tipo": "fato",
+   "tese": "observar",
+   "confirma": false,
+   "contraponto": "A vacância caiu ao menor nível em 12 meses e o rendimento de R$ 0,82 foi mantido; os atrasos somam só 2,3% da receita."
+  },
   {
    "id": "2026-12-15-bolsa",
    "data": "2026-12-15",
@@ -268,42 +308,6 @@
    ],
    "tipo": "fato",
    "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-08-bolsa",
-   "data": "2026-12-08",
-   "tema": "macro",
-   "titulo": "Ibovespa cai pelo sexto dia e dólar volta a R$ 5,72 com pacote fiscal",
-   "resumo": "A bolsa recuou 0,68%, aos 167.726 pontos, e o dólar subiu 0,57%, a R$ 5,724, depois de passar de R$ 5,80. Para analistas, o pacote apoia-se demais em aumento de arrecadação.",
-   "texto": "O Ibovespa fechou a terça-feira em queda de 0,68%, aos 167.726 pontos, no sexto pregão seguido de baixa. O dólar comercial subiu 0,57%, a R$ 5,724, depois de oscilar entre R$ 5,702 e R$ 5,798 ao longo do dia.\n\nO principal motivo foi a reação ao pacote fiscal apresentado na véspera. Segundo um analista ouvido pelo BPMoney, as medidas não convenceram porque priorizam o aumento da arrecadação, enquanto os investidores esperavam cortes maiores de despesas. A saída de capital estrangeiro ajudou a pressionar o câmbio, e os juros futuros subiram. No Tesouro Direto, o Prefixado 2032 abriu a 14,61% ao ano, o maior nível desde 26 de novembro, segundo o InfoMoney.\n\nNa carteira, o Banco do Brasil foi exceção e subiu 7,45%, com a notícia de que Rossano Maranhão deve assumir o comando do banco, enquanto Itaú e BTG voltaram a cair com a proposta de aumento da CSLL.\n\nNesta quarta-feira (9) é a Super Quarta: o Copom anuncia a Selic à noite e o Federal Reserve decide os juros americanos.",
-   "nota": "Os prefixados do Tesouro pagam as maiores taxas desde o fim de novembro; ITUB4 e BPAC11 seguem pressionados pela proposta da CSLL.",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-sobe-pacote-fiscal-super-quarta/",
-   "ativos": [
-    "ITUB4",
-    "BPAC11",
-    "BBAS3"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-08-bb",
-   "data": "2026-12-08",
-   "tema": "carteira",
-   "titulo": "Rossano Maranhão deve assumir o Banco do Brasil, e ação sobe",
-   "resumo": "Segundo O Globo e o Estadão, Lula escolheu Rossano Maranhão, ex-presidente do BB e do Safra, para o lugar de Tarciana Medeiros; o anúncio oficial é esperado ainda nesta semana. O banco não comentou.",
-   "texto": "O presidente Lula teria escolhido Rossano Maranhão para comandar o Banco do Brasil no lugar de Tarciana Medeiros, segundo o colunista Lauro Jardim, do jornal O Globo, nesta terça-feira (8). O Estadão também confirmou a informação, e a expectativa é de anúncio oficial ainda nesta semana. Procurado, o BB disse que não comenta.\n\nMaranhão tem 68 anos e é funcionário de carreira do banco, que presidiu entre o fim de 2004 e 2006, no primeiro mandato de Lula. Depois, comandou o Banco Safra por 12 anos, até 2019. Segundo o Estadão, ele tem trânsito no mercado e em Brasília e é amigo de longa data do futuro ministro da Fazenda, Luiz Carlos Trabuco.\n\nNo fim de semana, Tarciana disse em entrevista que não havia recebido nenhum sinal de que deixaria o cargo e que tratava o assunto como especulação.\n\nA ação BBAS3 fechou em alta de 7,45%, a R$ 16,16, na contramão de Itaú e Bradesco, que caíam com a proposta de aumento da CSLL dos bancos. Analistas lembram que o novo nome não resolve sozinho os problemas do banco: o lucro ajustado caiu 66% no terceiro trimestre e a inadimplência no agronegócio continua pesando. O mercado quer saber quanta liberdade a nova gestão terá. Até o fechamento, a indicação ainda não havia sido oficializada.",
-   "nota": "Uma gestão com experiência no setor privado pode ajudar a recuperar a rentabilidade do BBAS3, mas a qualidade do crédito no agro segue como o ponto a acompanhar.",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-deve-ganhar-velho-conhecido-no-comando-e-acoes-sobem-mazv/",
-   "ativos": [
-    "BBAS3"
-   ],
-   "tipo": "rumor",
-   "tese": "observar",
    "confirma": false
   }
  ]
