@@ -1,13 +1,49 @@
 {
- "atualizadoEm": "2026-12-17T12:58:00-03:00",
+ "atualizadoEm": "2026-12-17T19:05:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-17-bolsa",
+   "data": "2026-12-17",
+   "tema": "macro",
+   "titulo": "Dólar cai 1,7% e Ibovespa sobe 0,9% com rali de tecnologia lá fora",
+   "resumo": "A bolsa fechou aos 165.026 pontos e o dólar recuou para R$ 5,677, num dia de apetite global por risco. O Nasdaq subiu 4,1%, puxado por chips e inteligência artificial.",
+   "texto": "O Ibovespa fechou a quinta-feira em alta de 0,87%, aos 165.026 pontos, no segundo dia seguido de ganhos. O índice oscilou entre 163.644 e 165.829 pontos, com giro de R$ 29,3 bilhões, segundo o BPMoney.\n\nO impulso veio de fora. Em Nova York, o Nasdaq disparou 4,14%, o S&P 500 subiu 3,19% e o Dow Jones 2,19%, com as ações de semicondutores animadas por notícias de possível ampliação da cooperação entre Estados Unidos e China no mercado de chips; a Nvidia subiu perto de 10%. O petróleo também avançou cerca de 4%, com o Brent a US$ 89,66, o que ajudou a Petrobras.\n\nO dólar comercial caiu 1,72%, para R$ 5,677, acompanhando a fraqueza da moeda americana no exterior: o índice DXY recuou 0,55%. Para o gestor ouvido pelo site, a queda reflete o maior apetite por risco no mundo todo.\n\nNo Brasil, o dia também teve o Relatório de Política Monetária do Banco Central, que cortou pela metade a projeção de crescimento do PIB de 2027, e a aprovação do Orçamento de 2027 na comissão mista do Congresso.",
+   "nota": "QQQM subiu 4,5% e NASD11 2,4% com o Nasdaq; as ações da carteira tiveram altas menores, e BBAS3 caiu 0,9%.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-087-fecha-165-mil-pontos-dolar-recua/",
+   "ativos": [
+    "QQQM",
+    "NASD11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-17-rpm",
+   "data": "2026-12-17",
+   "tema": "macro",
+   "titulo": "BC corta pela metade a previsão do PIB de 2027, para 0,7%",
+   "resumo": "O Relatório de Política Monetária reduziu o crescimento esperado para 2027 de 1,4% para 0,7% e não vê a inflação no centro da meta antes de 2029. No horizonte que guia os juros, o IPCA previsto é de 3,6%.",
+   "texto": "O Banco Central reduziu de 1,4% para 0,7% a projeção de crescimento do PIB em 2027, no Relatório de Política Monetária divulgado nesta quinta-feira (17), segundo a Folhapress, publicada em O Tempo. Para 2026, a estimativa passou de 1,8% para 1,7%, por causa de um segundo semestre mais fraco do que o esperado.\n\nO BC atribui a revisão aos juros altos por mais tempo, à pouca folga na capacidade de produção, à perda de força dos estímulos fiscal e de crédito e a um cenário externo mais adverso. Também cita o choque de alimentos associado ao El Niño e a adaptação das empresas ao fim da escala 6x1. Do lado positivo, menciona o Bolsa Família maior e a proibição das bets.\n\nNa inflação, o BC não espera o IPCA no centro da meta de 3% antes do segundo trimestre de 2029. No segundo trimestre de 2028, o período que orienta as decisões de juros, a projeção é de 3,6%.\n\nA projeção do BC para 2027 é igual à do boletim Focus e bem abaixo dos 1,8% previstos pelo Ministério da Fazenda. A Selic está em 13,75% e a próxima reunião do Copom fica para 2027.",
+   "nota": "Economia mais fraca com juros altos tende a pesar sobre crédito e lucro dos bancos, como BBAS3 e ITUB4.",
+   "fonte": "O Tempo (Folhapress)",
+   "url": "https://www.otempo.com.br/economia/2026/12/17/banco-central-reduz-pela-metade-a-projecao-de-crescimento-do-pib-em-2027-quase-estagnado",
+   "ativos": [
+    "BBAS3",
+    "ITUB4"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-17-orcamento",
    "data": "2026-12-17",
    "tema": "politica",
    "titulo": "Orçamento de 2027 vai a voto com recorde de R$ 68,9 bi em emendas",
    "resumo": "O parecer do relator Eduardo Braga prevê o maior volume de emendas parlamentares da história e superávit de R$ 108,5 bilhões. A receita extra vem do pacote fiscal, que inclui imposto maior sobre o lucro dos bancos.",
-   "texto": "O Congresso marcou para esta quinta-feira (17), em sessão conjunta, a votação do Orçamento da União de 2027. O relator, senador Eduardo Braga (MDB-AM), apresentou o parecer final com R$ 68,9 bilhões em emendas parlamentares, o maior valor já reservado para recursos indicados por deputados e senadores, segundo O Povo e o ND Mais.\n\nA proposta original do governo previa R$ 44,8 bilhões em emendas. Os R$ 24,1 bilhões a mais vieram de cortes em despesas do Executivo e de uma estimativa de arrecadação R$ 31,5 bilhões maior, por causa do pacote fiscal aprovado neste mês: corte de benefícios tributários, taxação das big techs e aumento do imposto sobre o lucro dos bancos.\n\nO parecer projeta superávit de R$ 108,5 bilhões, acima da meta de R$ 73,2 bilhões. Sem os R$ 64,7 bilhões que podem ficar fora do cálculo, como parte dos precatórios, o saldo efetivo cai para R$ 43,8 bilhões. O Bolsa Família sobe para R$ 173,3 bilhões, enquanto o Pé-de-Meia Universitário cai de R$ 3,75 bilhões para R$ 1,75 bilhão e a saúde indígena perde R$ 336 milhões.\n\nO corte de 10% nas emendas previsto no ajuste fiscal não entrou no texto: caberá ao governo aplicá-lo ao longo de 2027. A sessão também analisa a LDO e 36 vetos. O resultado da votação entra na próxima atualização.",
+   "texto": "O Congresso marcou para esta quinta-feira (17), em sessão conjunta, a votação do Orçamento da União de 2027. O relator, senador Eduardo Braga (MDB-AM), apresentou o parecer final com R$ 68,9 bilhões em emendas parlamentares, o maior valor já reservado para recursos indicados por deputados e senadores, segundo O Povo e o ND Mais.\n\nA proposta original do governo previa R$ 44,8 bilhões em emendas. Os R$ 24,1 bilhões a mais vieram de cortes em despesas do Executivo e de uma estimativa de arrecadação R$ 31,5 bilhões maior, por causa do pacote fiscal aprovado neste mês: corte de benefícios tributários, taxação das big techs e aumento do imposto sobre o lucro dos bancos.\n\nO parecer projeta superávit de R$ 108,5 bilhões, acima da meta de R$ 73,2 bilhões. Sem os R$ 64,7 bilhões que podem ficar fora do cálculo, como parte dos precatórios, o saldo efetivo cai para R$ 43,8 bilhões. O Bolsa Família sobe para R$ 173,3 bilhões, enquanto o Pé-de-Meia Universitário cai de R$ 3,75 bilhões para R$ 1,75 bilhão e a saúde indígena perde R$ 336 milhões.\n\nO corte de 10% nas emendas previsto no ajuste fiscal não entrou no texto: caberá ao governo aplicá-lo ao longo de 2027. A sessão também analisa a LDO e 36 vetos. Na tarde de quinta, a Comissão Mista de Orçamento aprovou o texto, com R$ 68,7 bilhões em emendas na conta do Investidor10, e ele seguiu para a sessão conjunta; o resultado do plenário entra na próxima atualização.",
    "nota": "O imposto maior sobre o lucro dos bancos, que ajuda a fechar a conta, atinge BBAS3, ITUB4 e BPAC11.",
    "fonte": "O Povo",
    "url": "https://www.opovo.com.br/noticias/economia/2026/12/17/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17.html",
