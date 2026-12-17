@@ -1,11 +1,10 @@
 {
- "atualizadoEm": "2026-12-16T18:44:56-03:00",
- "hoje": "2026-12-16",
+ "atualizadoEm": "2026-12-17T12:44:49-03:00",
+ "hoje": "2026-12-17",
  "pregaoHoje": true,
  "motivoSemPregao": null,
- "ultimoPregao": "2026-12-16",
+ "ultimoPregao": "2026-12-17",
  "proximosPregoes": [
-  "2026-12-17",
   "2026-12-18",
   "2026-12-21",
   "2026-12-22",
@@ -14,7 +13,8 @@
   "2026-12-29",
   "2026-12-30",
   "2027-01-04",
-  "2027-01-05"
+  "2027-01-05",
+  "2027-01-06"
  ],
  "horario": {
   "de": "2026-11-03",
@@ -27,11 +27,6 @@
   "url": "https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/"
  },
  "feriados": [
-  {
-   "d": "2026-11-15",
-   "nome": "Proclamação da República",
-   "diaUtil": false
-  },
   {
    "d": "2026-11-20",
    "nome": "Dia da Consciência Negra",

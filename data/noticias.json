@@ -1,6 +1,51 @@
 {
- "atualizadoEm": "2026-12-16T18:55:00-03:00",
+ "atualizadoEm": "2026-12-17T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-17-orcamento",
+   "data": "2026-12-17",
+   "tema": "politica",
+   "titulo": "Orçamento de 2027 vai a voto com recorde de R$ 68,9 bi em emendas",
+   "resumo": "O parecer do relator Eduardo Braga prevê o maior volume de emendas parlamentares da história e superávit de R$ 108,5 bilhões. A receita extra vem do pacote fiscal, que inclui imposto maior sobre o lucro dos bancos.",
+   "texto": "O Congresso marcou para esta quinta-feira (17), em sessão conjunta, a votação do Orçamento da União de 2027. O relator, senador Eduardo Braga (MDB-AM), apresentou o parecer final com R$ 68,9 bilhões em emendas parlamentares, o maior valor já reservado para recursos indicados por deputados e senadores, segundo O Povo e o ND Mais.\n\nA proposta original do governo previa R$ 44,8 bilhões em emendas. Os R$ 24,1 bilhões a mais vieram de cortes em despesas do Executivo e de uma estimativa de arrecadação R$ 31,5 bilhões maior, por causa do pacote fiscal aprovado neste mês: corte de benefícios tributários, taxação das big techs e aumento do imposto sobre o lucro dos bancos.\n\nO parecer projeta superávit de R$ 108,5 bilhões, acima da meta de R$ 73,2 bilhões. Sem os R$ 64,7 bilhões que podem ficar fora do cálculo, como parte dos precatórios, o saldo efetivo cai para R$ 43,8 bilhões. O Bolsa Família sobe para R$ 173,3 bilhões, enquanto o Pé-de-Meia Universitário cai de R$ 3,75 bilhões para R$ 1,75 bilhão e a saúde indígena perde R$ 336 milhões.\n\nO corte de 10% nas emendas previsto no ajuste fiscal não entrou no texto: caberá ao governo aplicá-lo ao longo de 2027. A sessão também analisa a LDO e 36 vetos. O resultado da votação entra na próxima atualização.",
+   "nota": "O imposto maior sobre o lucro dos bancos, que ajuda a fechar a conta, atinge BBAS3, ITUB4 e BPAC11.",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/17/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17.html",
+   "ativos": [
+    "BBAS3",
+    "ITUB4",
+    "BPAC11"
+   ],
+   "tipo": "fato",
+   "tese": "observar",
+   "confirma": true,
+   "contraponto": "as emendas levam recursos a obras e serviços locais que Brasília não enxerga, e o superávit previsto fica acima da meta mesmo com elas.",
+   "leituras": [
+    {
+     "quem": "Defensores do texto",
+     "diz": "O Orçamento cumpre a meta fiscal com folga, preserva programas sociais e dá a deputados e senadores, eleitos pelos estados, voz sobre onde o dinheiro é gasto."
+    },
+    {
+     "quem": "Críticos do texto",
+     "diz": "O ajuste fiscal virou aumento de imposto para pagar emendas recordes, enquanto programas como o Pé-de-Meia perdem verba e o corte das emendas fica para depois."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-bce",
+   "data": "2026-12-17",
+   "tema": "macro",
+   "titulo": "Banco Central Europeu sobe juros em 0,25 ponto",
+   "resumo": "O BCE elevou as três taxas básicas em 0,25 ponto, levando a taxa de depósito a 2,75%. A justificativa é o choque de energia que começou em março e se mostrou mais persistente.",
+   "texto": "O Banco Central Europeu decidiu nesta quinta-feira (17) aumentar em 0,25 ponto percentual as suas três taxas básicas de juros. Com isso, a taxa de depósito vai a 2,75%, a das operações principais de refinanciamento a 2,90% e a da facilidade de empréstimo a 3,15%, a partir de 23 de dezembro, segundo o comunicado oficial.\n\nO BCE explicou que o choque nos preços de energia iniciado em março ficou mais persistente nos últimos meses e deve gerar pressões de inflação mais fortes, sobretudo no curto prazo. A alta era esperada: a agenda do InfoMoney já trazia a projeção do Bradesco de 0,25 ponto, para 2,75%.\n\nPara o Brasil, juros mais altos na Europa e nos Estados Unidos tendem a fortalecer o dólar e a tornar mais caro o dinheiro para países emergentes. No mesmo dia, o Banco Central brasileiro publica o Relatório de Política Monetária, uma semana depois de manter a Selic em 13,75%, e o Banco da Inglaterra também anuncia a sua decisão.",
+   "nota": "Juros mais altos lá fora costumam pesar sobre o real e sobre ações de crescimento, como as do QQQM e do NASD11.",
+   "fonte": "Banco Central Europeu",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-16-bolsa",
    "data": "2026-12-16",
@@ -249,62 +294,6 @@
    "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
    "ativos": [
     "KNCR11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-09-fed",
-   "data": "2026-12-09",
-   "tema": "macro",
-   "titulo": "Fed sobe juros para 4% a 4,25% e indica mais duas altas em 2027",
-   "resumo": "A decisão foi unânime e veio em linha com o esperado. As projeções dos dirigentes apontam mais 0,5 ponto de alta até o fim de 2027, apesar da pressão de Trump por cortes.",
-   "texto": "O Federal Reserve elevou os juros americanos em 0,25 ponto nesta quarta-feira (9), para a faixa de 4% a 4,25% ao ano. A decisão foi unânime e estava dentro do esperado pelo mercado. Segundo o banco central, os principais indicadores de inflação ganharam força desde a reunião de outubro, e os dirigentes passaram a duvidar de que os preços cedam sem juros mais altos.\n\nAs projeções divulgadas junto com a decisão mostram que a mediana dos dirigentes vê necessidade de subir os juros mais 0,5 ponto até o fim de 2027, revertendo essas altas até o fim de 2028. Em setembro, a projeção era de nenhuma alta em 2027.\n\nA decisão contraria o presidente Donald Trump, que vem pressionando o Fed por cortes e chegou a dizer que reagiria com descontentamento a uma alta.\n\nNo Brasil, o dólar caiu 0,66%, a R$ 5,686, e o Ibovespa subiu 0,23%. Juros americanos mais altos tendem a atrair capital para os EUA e a pesar sobre ações de tecnologia, mas hoje o mercado já esperava o movimento.",
-   "nota": "Juros mais altos nos EUA por mais tempo costumam pressionar as ações de tecnologia do QQQM e do NASD11.",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/economia/federal-reserve-decisao-juros-eua-dezembro-2026/",
-   "ativos": [
-    "QQQM",
-    "NASD11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-09-bolsa",
-   "data": "2026-12-09",
-   "tema": "macro",
-   "titulo": "Ibovespa interrompe seis quedas e dólar cai a R$ 5,69",
-   "resumo": "A bolsa subiu 0,23%, aos 168.112 pontos, com a expectativa de mudanças no pacote fiscal no Congresso. O dólar recuou 0,66% e os juros futuros cederam.",
-   "texto": "O Ibovespa fechou a quarta-feira em alta de 0,23%, aos 168.112 pontos, e interrompeu uma sequência de seis pregões de queda. O dólar comercial caiu 0,66%, a R$ 5,686, e os juros futuros também recuaram.\n\nSegundo um analista do Andbank ouvido pelo BPMoney, o mercado passou a contar com mudanças no pacote fiscal durante a tramitação no Congresso, ou até com uma redução do alcance das medidas, o que diminuiu parte do prêmio de risco. Ele pondera, porém, que um pacote desidratado pode comprometer a credibilidade do ajuste.\n\nNo Tesouro Direto, as taxas abriram em queda depois de duas altas seguidas: o Prefixado 2032 foi de 14,53% para 14,45% ao ano, segundo o InfoMoney.\n\nNa carteira, BPAC11 subiu 2,6%, enquanto BBAS3 devolveu 2,0% depois da forte alta de terça. Entre os FIIs, PVBI11 caiu 2,7%. O Copom divulga a decisão sobre a Selic depois do fechamento, e o mercado espera manutenção em 13,75%.",
-   "nota": "O alívio do dia foi pequeno perto das quedas recentes; o rumo do pacote no Congresso segue como principal fator para bancos e Tesouro.",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-alivio-fiscal-dolar-cai-5-68/",
-   "ativos": [
-    "BPAC11",
-    "BBAS3",
-    "PVBI11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-09-superquarta",
-   "data": "2026-12-09",
-   "tema": "macro",
-   "titulo": "Super Quarta: Copom deve manter Selic em 13,75% e Fed deve subir juros",
-   "resumo": "Levantamento com 33 instituições aponta Selic parada pela segunda reunião seguida, com decisão a partir das 18h30. Nos EUA, a expectativa é de alta de 0,25 ponto, para 4% a 4,25%, com anúncio às 16h.",
-   "texto": "Esta quarta-feira (9) é a última Super Quarta de 2026, dia em que Brasil e Estados Unidos anunciam suas decisões de juros. O Federal Reserve divulga a sua às 16h, no horário de Brasília, e o Copom, a partir das 18h30, depois do fechamento da bolsa.\n\nPor aqui, um levantamento com 33 instituições financeiras aponta manutenção da Selic em 13,75% ao ano. Seria a segunda reunião seguida sem mudança, depois de cinco cortes ao longo de 2026, ano que começou com a taxa em 15%. A dúvida agora é quando os cortes voltam: as projeções dos bancos vão de queda a partir de junho de 2027 a juros parados o ano todo.\n\nO que segura o Banco Central é a inflação acima do teto da meta. O IPCA-15 acumulou 4,64% em 12 meses até novembro, contra meta de 3% e limite de 4,5%, e a projeção do Focus para 2027 subiu para 5,32%. O dólar, perto de R$ 5,72, também pesa: segundo uma economista do C6 Bank, o câmbio de referência da última reunião estava em R$ 5,20.\n\nNos Estados Unidos, a expectativa é de alta de 0,25 ponto, para a faixa de 4% a 4,25% ao ano. O mercado vai olhar as projeções dos dirigentes do Fed para entender o ritmo de 2027.",
-   "nota": "Selic alta por mais tempo mantém o KNCR11 e o Tesouro Selic rendendo bem; juros americanos maiores tendem a pesar sobre ações de tecnologia, como as do QQQM e do NASD11.",
-   "fonte": "Times Brasil",
-   "url": "https://timesbrasil.com.br/brasil/economia-brasileira/juros-e-selic/superquarta-copom-fed-expectativa-selic-juros-eua/",
-   "ativos": [
-    "KNCR11",
-    "QQQM",
-    "NASD11"
    ],
    "tipo": "fato",
    "tese": "nao",
