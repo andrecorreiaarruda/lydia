@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T19:05:00-03:00",
+ "atualizadoEm": "2026-12-18T12:58:00-03:00",
  "itens": [
   {
    "id": "2026-12-17-bolsa",
@@ -41,12 +41,12 @@
    "id": "2026-12-17-orcamento",
    "data": "2026-12-17",
    "tema": "politica",
-   "titulo": "Orçamento de 2027 vai a voto com recorde de R$ 68,9 bi em emendas",
-   "resumo": "O parecer do relator Eduardo Braga prevê o maior volume de emendas parlamentares da história e superávit de R$ 108,5 bilhões. A receita extra vem do pacote fiscal, que inclui imposto maior sobre o lucro dos bancos.",
-   "texto": "O Congresso marcou para esta quinta-feira (17), em sessão conjunta, a votação do Orçamento da União de 2027. O relator, senador Eduardo Braga (MDB-AM), apresentou o parecer final com R$ 68,9 bilhões em emendas parlamentares, o maior valor já reservado para recursos indicados por deputados e senadores, segundo O Povo e o ND Mais.\n\nA proposta original do governo previa R$ 44,8 bilhões em emendas. Os R$ 24,1 bilhões a mais vieram de cortes em despesas do Executivo e de uma estimativa de arrecadação R$ 31,5 bilhões maior, por causa do pacote fiscal aprovado neste mês: corte de benefícios tributários, taxação das big techs e aumento do imposto sobre o lucro dos bancos.\n\nO parecer projeta superávit de R$ 108,5 bilhões, acima da meta de R$ 73,2 bilhões. Sem os R$ 64,7 bilhões que podem ficar fora do cálculo, como parte dos precatórios, o saldo efetivo cai para R$ 43,8 bilhões. O Bolsa Família sobe para R$ 173,3 bilhões, enquanto o Pé-de-Meia Universitário cai de R$ 3,75 bilhões para R$ 1,75 bilhão e a saúde indígena perde R$ 336 milhões.\n\nO corte de 10% nas emendas previsto no ajuste fiscal não entrou no texto: caberá ao governo aplicá-lo ao longo de 2027. A sessão também analisa a LDO e 36 vetos. Na tarde de quinta, a Comissão Mista de Orçamento aprovou o texto, com R$ 68,7 bilhões em emendas na conta do Investidor10, e ele seguiu para a sessão conjunta; o resultado do plenário entra na próxima atualização.",
+   "titulo": "Congresso aprova Orçamento de 2027 com R$ 68,7 bi em emendas",
+   "resumo": "Em votação simbólica, deputados e senadores aprovaram a LOA e a LDO de 2027, que seguem para sanção. O texto traz o maior volume de emendas desde 2014 e conta com receita do imposto maior sobre o lucro dos bancos.",
+   "texto": "O Congresso aprovou na noite de quinta-feira (17), em sessão conjunta, o Orçamento da União de 2027 e a Lei de Diretrizes Orçamentárias. Os dois textos passaram em votação simbólica, com voto contrário do Novo, e seguem para a sanção do presidente Lula, segundo a Agência Senado e O Tempo.\n\nO Orçamento reserva R$ 68,7 bilhões para emendas parlamentares, o maior valor desde 2014, quando o pagamento dessas indicações passou a ser obrigatório. Desse total, R$ 57,4 bilhões são emendas individuais e de bancadas e comissões. A proposta original do governo previa R$ 44,8 bilhões.\n\nO texto incorpora o pacote de ajuste fiscal aprovado neste mês, que inclui corte de benefícios tributários, taxação das big techs e aumento do imposto sobre o lucro dos bancos. Descontados os repasses a estados e municípios, o ganho de receita para a União é estimado em R$ 31,5 bilhões, e o relatório prevê superávit primário de R$ 43,8 bilhões. O salário mínimo fica em R$ 1.743.\n\nO corte de 10% nas emendas previsto no ajuste fiscal não entrou no texto: caberá ao governo aplicá-lo durante 2027, por bloqueio de verbas. A LDO também abriu exceção para corrigir o auxílio-moradia de parlamentares e garantiu as emendas de 129 deputados e senadores que não se reelegeram. O próximo passo é a sanção, que pode vir com vetos.",
    "nota": "O imposto maior sobre o lucro dos bancos, que ajuda a fechar a conta, atinge BBAS3, ITUB4 e BPAC11.",
-   "fonte": "O Povo",
-   "url": "https://www.opovo.com.br/noticias/economia/2026/12/17/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17.html",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/congresso-nacional-aprova-orcamento-de-2027-e-analisa-vetos-presidenciais",
    "ativos": [
     "BBAS3",
     "ITUB4",
