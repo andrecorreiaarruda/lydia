@@ -1,6 +1,25 @@
 {
- "atualizadoEm": "2026-12-18T12:58:00-03:00",
+ "atualizadoEm": "2026-12-18T19:00:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-18-bolsa",
+   "data": "2026-12-18",
+   "tema": "macro",
+   "titulo": "Ibovespa fica estável na sexta e dólar cai a R$ 5,66",
+   "resumo": "A bolsa fechou praticamente no zero a zero, aos 165.061 pontos, e o dólar recuou 0,31%. Os investidores pesaram o déficit externo de novembro e o Orçamento de 2027 aprovado na véspera.",
+   "texto": "O Ibovespa terminou a sexta-feira com alta de apenas 0,02%, aos 165.061 pontos, segundo a SpaceMoney. O índice chegou a cair pela manhã, mas recuperou a perda ao longo do dia. O dólar à vista recuou 0,31%, para R$ 5,6603, depois da queda forte de quinta-feira.\n\nNo noticiário, o mercado avaliou o déficit de US$ 4,4 bilhões nas contas externas do Brasil em novembro, divulgado pelo Banco Central, e os desdobramentos do Orçamento de 2027, aprovado pelo Congresso na noite anterior com recorde de emendas parlamentares. O texto ainda depende da sanção presidencial.\n\nOs fundos imobiliários tiveram um dia de recuperação. No meio do pregão, o IFIX subia cerca de 1,5%, depois de fechar a quinta-feira aos 3.425 pontos, com queda de 0,81%, segundo o Status Invest.\n\nCom a semana encerrada, o Ibovespa termina estes cinco pregões perto dos 165 mil pontos, depois de uma sequência de quedas no início do período. A próxima semana é mais curta para a bolsa por causa do Natal: a B3 não abre na véspera nem no dia 25.",
+   "nota": "Os FIIs da carteira subiram quase todos, com XPLG11 +4,2% e PVBI11 +2,2%; RBRP11 caiu 2,1%.",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/economia/macroeconomia/ibovespa-estavel-dolar-recua-bolsas-eua",
+   "ativos": [
+    "XPLG11",
+    "PVBI11",
+    "RBRP11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-17-bolsa",
    "data": "2026-12-17",
