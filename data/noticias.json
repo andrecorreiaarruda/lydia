@@ -1,6 +1,52 @@
 {
- "atualizadoEm": "2026-12-21T12:55:00-03:00",
+ "atualizadoEm": "2026-12-21T19:05:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-21-reforma",
+   "data": "2026-12-21",
+   "tema": "politica",
+   "titulo": "STF homologa acordo e adia para março a cobrança da CBS e do IBS",
+   "resumo": "Toffoli validou o acordo entre governo e entidades empresariais que empurra o início dos novos impostos sobre consumo de 1º de janeiro para 1º de março de 2027. A decisão vale já, mas passa por referendo do plenário.",
+   "texto": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou nesta segunda-feira (21) o acordo entre o governo federal e entidades do setor produtivo que adia para 1º de março de 2027 o início da cobrança dos novos tributos da reforma tributária do consumo: a CBS, o IBS e o Imposto Seletivo, segundo o InfoMoney e O Tempo.\n\nAté lá continuam valendo os tributos atuais, como PIS, Cofins, IPI, ICMS e ISS. Toffoli tratou o adiamento como excepcional e sem nova prorrogação, citando dificuldades das empresas para adaptar seus sistemas: um levantamento das entidades mostrou que 43% das empresas fora do Simples ainda não destacavam a CBS em todas as notas até 17 de dezembro.\n\nA mudança acontece dias depois de o plenário do STF ter confirmado o cronograma original, com início em janeiro. No sábado (19), a AGU apresentou o acordo e pediu homologação urgente.\n\nO governo estima perda de arrecadação de até R$ 16,9 bilhões; considerando compensações, o impacto no resultado primário fica entre R$ 8,8 bilhões e R$ 11,3 bilhões. Toffoli mandou ajustar o Orçamento de 2027. O presidente do STF, Edson Fachin, convocou sessão virtual extraordinária para referendar a decisão, e a homologação não encerra as ações que questionam pontos da reforma.",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem apoia o adiamento",
+     "diz": "Dois meses a mais evitam erros em notas fiscais e multas numa transição gigantesca, já que parte das regras só saiu nas últimas semanas e muitas empresas não estavam prontas."
+    },
+    {
+     "quem": "Quem critica o adiamento",
+     "diz": "Mudar o cronograma dias depois de o próprio STF confirmá-lo gera insegurança jurídica, custa até R$ 16,9 bilhões aos cofres e premia quem deixou a adaptação para a última hora."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-bolsa",
+   "data": "2026-12-21",
+   "tema": "macro",
+   "titulo": "Ibovespa sobe 1,4% e FIIs têm dia forte",
+   "resumo": "A bolsa voltou aos 167 mil pontos, com bancos e Vale em alta, e o dólar fechou quase estável, a R$ 5,6565. Os fundos imobiliários da carteira subiram com força, alguns acima de 5%.",
+   "texto": "O Ibovespa fechou a segunda-feira em alta de cerca de 1,4%, perto dos 167,4 mil pontos pela brapi; o GPS Brasília registrou 167.529 pontos, alta de 1,49%. O índice oscilou entre 165,2 mil e 167,8 mil pontos, mas ainda acumula queda de cerca de 4% em dezembro.\n\nO dólar à vista recuou 0,07%, para R$ 5,6565, acompanhando a moeda americana no exterior. Pela manhã chegou a R$ 5,69. No noticiário, o destaque foi a homologação, pelo STF, do acordo que adia para março o início da CBS e do IBS da reforma tributária.\n\nOs fundos imobiliários da carteira subiram com força: RBRP11 subiu 6,7%, KNRI11 5,7%, KNSC11 4,9% e PVBI11 3,4%. Na sexta-feira, o IFIX já tinha subido 1,27%, mas fechou a semana passada com queda de 1,08%. O Focus desta segunda passou a prever Selic de 12,75% no fim de 2027, abaixo dos 13% da semana anterior. Nenhuma notícia do dia explica diretamente o movimento dos FIIs.\n\nNa quarta-feira (23), saem o IPCA-15 de dezembro e o índice de inflação PCE dos Estados Unidos. A B3 fecha nos dias 24 e 25.",
+   "nota": "ITUB4 +2,0%, BPAC11 +1,9% e VALE3 +1,3%; BBAS3 caiu 1,3%.",
+   "fonte": "GPS Brasília",
+   "url": "https://gpsbrasilia.com.br/ibovespa-sobe-149-aos-167-529-pontos-e-dolar-cai-a-r-565-com-fraqueza-externa/",
+   "ativos": [
+    "KNRI11",
+    "RBRP11",
+    "KNSC11",
+    "PVBI11",
+    "ITUB4",
+    "BBAS3"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-21-focus",
    "data": "2026-12-21",
