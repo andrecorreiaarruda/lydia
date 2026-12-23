@@ -1,6 +1,27 @@
 {
- "atualizadoEm": "2026-12-23T12:58:00-03:00",
+ "atualizadoEm": "2026-12-23T19:05:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-23-bolsa",
+   "data": "2026-12-23",
+   "tema": "macro",
+   "titulo": "Ibovespa sobe 0,6% antes do Natal com equipe econômica de Trabuco",
+   "resumo": "A bolsa fechou aos 166.987 pontos e o dólar recuou a R$ 5,6476, com o mercado reagindo aos nomes confirmados para a Fazenda. Na semana encurtada, o índice subiu 1,16%.",
+   "texto": "O Ibovespa fechou o último pregão antes do Natal em alta de 0,63%, aos 166.987 pontos, segundo o Money Times. Na semana, encurtada pelo feriado, o índice acumulou valorização de 1,16%. O dólar à vista caiu 0,10%, para R$ 5,6476, e recuou 0,22% na semana.\n\nO principal assunto foi a formação da nova equipe econômica. O futuro ministro da Fazenda, Luiz Carlos Trabuco, confirmou Samuel Pessôa na Secretaria de Política Econômica, George Santoro na Secretaria-Executiva e Laura Carvalho na Secretaria de Reformas Econômicas. Para um gestor ouvido pelo site, o perfil técnico dos nomes ajudou a reduzir o prêmio de risco, mas o mercado ainda espera medidas concretas para as contas públicas.\n\nTambém ficaram no radar o adiamento da reforma tributária, por seu efeito na arrecadação de 2027, e o IPCA-15, que subiu 0,67% em dezembro e fechou o ano em 5,08%. Em Wall Street, as bolsas fecharam em alta com Nvidia, mesmo com inflação acima do esperado.\n\nA B3 fica fechada na quinta (24) e na sexta-feira (25) e volta a operar na segunda-feira, 28 de dezembro.",
+   "nota": "Os FIIs da carteira subiram todos, com RBRP11 +4,0%, PVBI11 +3,6% e XPLG11 +3,3%; BBSE3 +1,2% e BPAC11 +1,2%.",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
+   "ativos": [
+    "RBRP11",
+    "PVBI11",
+    "XPLG11",
+    "BBSE3",
+    "BPAC11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-23-ipca15",
    "data": "2026-12-23",
