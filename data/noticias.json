@@ -1,6 +1,40 @@
 {
- "atualizadoEm": "2026-12-22T19:05:00-03:00",
+ "atualizadoEm": "2026-12-23T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-23-ipca15",
+   "data": "2026-12-23",
+   "tema": "macro",
+   "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%",
+   "resumo": "A prévia da inflação acelerou ante os 0,22% de novembro, puxada por alimentos e passagens aéreas. Em 12 meses, o índice fica acima do teto da meta, de 4,5%.",
+   "texto": "O IPCA-15, prévia da inflação oficial, subiu 0,67% em dezembro, segundo o IBGE, conforme reportaram a Remessa Online e outros sites nesta quarta-feira (23). O resultado acelerou em relação aos 0,22% de novembro e veio em linha com a projeção de 0,66% de uma pesquisa da Reuters. No ano, o índice acumulou 5,08%, acima do teto da meta de inflação, de 4,5%.\n\nTrês grupos, Alimentação e bebidas, Transportes e Habitação, responderam por cerca de 82% do resultado do mês. A alimentação em casa subiu 1,43%, com altas fortes de tomate, cebola e batata, e as passagens aéreas dispararam 12,47%, o maior impacto individual. Artigos de residência foi o único grupo em queda, de 0,35%.\n\nA alta de dezembro é a quarta maior variação mensal de 2026 e fica acima da média do ano, de 0,41%. Com a inflação ainda acima do teto, o dado reforça a leitura do Banco Central de que os juros precisam ficar altos por mais tempo.\n\nO IPCA cheio de dezembro, que fecha oficialmente a inflação de 2026, sai em janeiro. A próxima reunião do Copom acontece em 2027.",
+   "nota": "Inflação persistente adia cortes da Selic, o que mantém alto o rendimento do KNCR11 e pesa sobre FIIs de tijolo.",
+   "fonte": "Remessa Online",
+   "url": "https://www.remessaonline.com.br/blog/ipca-15-dezembro-2026/",
+   "ativos": [
+    "KNCR11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-23-bbse",
+   "data": "2026-12-23",
+   "tema": "carteira",
+   "titulo": "BB Seguridade vai distribuir 100% do lucro de 2026 em dividendos",
+   "resumo": "O conselho aprovou na sexta-feira (18) o repasse integral do lucro do ano, descontados os dividendos já pagos em setembro. Valor por ação e datas saem com o balanço, em 15 de fevereiro.",
+   "texto": "O Conselho de Administração da BB Seguridade aprovou na sexta-feira (18) destinar aos acionistas todo o lucro líquido de 2026 na forma de dividendos, segundo fato relevante da companhia noticiado pelo BPMoney e outros sites.\n\nDo total, serão descontados os dividendos intercalares do primeiro semestre, pagos em 3 de setembro, e somados os dividendos que prescreveram, isto é, que não foram reclamados pelos acionistas no prazo, ao longo do segundo semestre.\n\nA empresa ainda não informou quanto cada ação vai receber. O valor por ação, a data de pagamento e a data a partir da qual a ação passa a ser negociada sem direito ao provento serão divulgados junto com o balanço de 2026, previsto para 15 de fevereiro de 2027. O pagamento deve acontecer em até 60 dias depois disso.\n\nA BB Seguridade é controlada pelo Banco do Brasil e reúne negócios de seguros, previdência e capitalização vendidos principalmente na rede do banco.",
+   "nota": "BBSE3 está na carteira e tem DY de cerca de 12,9% pela HG; a decisão confirma o perfil de alta distribuição.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/negocios/empresas-na-bolsa/bb-seguridade-bbse3-100-lucro-2026-dividendos/",
+   "ativos": [
+    "BBSE3"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-22-dino",
    "data": "2026-12-22",
@@ -266,43 +300,6 @@
    "tese": "observar",
    "confirma": false,
    "contraponto": "A vacância caiu ao menor nível em 12 meses e o rendimento de R$ 0,82 foi mantido; os atrasos somam só 2,3% da receita."
-  },
-  {
-   "id": "2026-12-15-bolsa",
-   "data": "2026-12-15",
-   "tema": "macro",
-   "titulo": "Ibovespa cai 0,7% após ata do Copom; FIIs recuam 1%",
-   "resumo": "A bolsa fechou na mínima do dia, aos 162.466 pontos, depois de a ata do Copom afastar cortes de juros no curto prazo. O IFIX, índice de fundos imobiliários, caiu 1,03%.",
-   "texto": "O Ibovespa fechou a terça-feira em queda de 0,66%, aos 162.466 pontos, exatamente na mínima do dia, segundo o InfoMoney. O dólar comercial virou no fim da sessão e terminou praticamente estável, com leve queda de 0,03%, a R$ 5,771, depois de passar de R$ 5,80 durante o dia.\n\nO principal assunto foi a ata do Copom. O Banco Central reconheceu que a economia está esfriando, mas indicou que a inflação longe da meta exige juros altos por mais tempo, o que o mercado leu como porta fechada para cortes no curto prazo.\n\nCom juros altos à vista, os fundos imobiliários sofreram: o IFIX caiu 1,03%, aos 3.471 pontos. Os grandes bancos também ficaram no vermelho, com o Itaú entre as maiores quedas do setor.\n\nNo exterior, o balanço da Oracle não acalmou as dúvidas sobre inteligência artificial, e a notícia de que a Nvidia suspendeu remessas de alguns chips para a China aumentou a cautela, levando investidores para o dólar e os títulos americanos. Na quinta-feira (17), o BC publica o Relatório de Política Monetária.",
-   "nota": "Quase todos os FIIs da carteira caíram, com KNSC11 e PVBI11 perto de 2%; ITUB4 recuou 1,9%.",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
-   "ativos": [
-    "ITUB4",
-    "KNSC11",
-    "PVBI11",
-    "KNCR11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-15-ata",
-   "data": "2026-12-15",
-   "tema": "macro",
-   "titulo": "Ata do Copom: economia perde força, mas juros seguem altos por mais tempo",
-   "resumo": "O Banco Central reconheceu que a atividade está desacelerando, mas disse que isso ainda não basta para voltar a cortar a Selic. Suas projeções colocam o IPCA em 5,5% em 2026 e 5,1% em 2027, acima do teto da meta.",
-   "texto": "O Banco Central divulgou nesta terça-feira (15) a ata da reunião em que manteve a Selic em 13,75% ao ano. O documento reconhece que os juros altos já pesam de forma mais clara sobre a economia, com comércio, serviços e PIB abaixo do esperado, mas afirma que essa perda de fôlego ainda não dá segurança para retomar os cortes.\n\nNas projeções do BC, o IPCA termina 2026 em 5,5% e recua para 5,1% em 2027, ambos acima do teto da meta, de 4,5%. No horizonte de junho de 2028, que hoje guia as decisões, a inflação projetada é de 3,6%, ainda 0,6 ponto acima do centro da meta. O cenário usa câmbio inicial de R$ 5,70, bem acima dos R$ 5,20 da reunião anterior.\n\nO comitê aponta pressões vindas tanto da demanda quanto dos custos, do câmbio e do cenário externo, e destaca que as expectativas de inflação estão distantes da meta nos prazos mais longos. Por isso, defende uma política monetária mais rigorosa e prolongada.\n\nA ata não indica quando os cortes podem voltar, o que aumenta a incerteza sobre o calendário de 2027. Na quinta-feira (17), o BC publica o Relatório de Política Monetária, com mais detalhes.",
-   "nota": "Selic alta por mais tempo favorece o KNCR11 e os títulos do Tesouro, e segue pesando sobre o crédito dos bancos e os FIIs de tijolo.",
-   "fonte": "Gazeta Mercantil",
-   "url": "https://gazetamercantil.com/ata-copom-desaceleracao-economia-inflacao-juros",
-   "ativos": [
-    "KNCR11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "ativos": {
   "BBAS3": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 3.95,
    "fonte": "brapi.dev",
    "hist": [
@@ -131,10 +131,10 @@
     }
    ],
    "pl": 7.57,
-   "preco": 14.5,
+   "preco": 14.47,
    "pvp": 0.43,
    "url": "https://brapi.dev/quote/BBAS3",
-   "var": -2.88,
+   "var": -0.21,
    "velas": [
     {
      "c": 19.28,
@@ -872,10 +872,11 @@
      "c": 14.5,
      "v": 28493400
     }
-   ]
+   ],
+   "obs": "cotação das 12h44"
   },
   "BBSE3": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 12.85,
    "fonte": "brapi.dev",
    "hist": [
@@ -1009,10 +1010,10 @@
     }
    ],
    "pl": 7.57,
-   "preco": 35.82,
+   "preco": 36.11,
    "pvp": 5.16,
    "url": "https://brapi.dev/quote/BBSE3",
-   "var": -0.5,
+   "var": 0.81,
    "velas": [
     {
      "c": 37.26,
@@ -1750,10 +1751,11 @@
      "c": 35.82,
      "v": 2516500
     }
-   ]
+   ],
+   "obs": "cotação das 12h43"
   },
   "BPAC11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 1.71,
    "fonte": "brapi.dev",
    "hist": [
@@ -1887,10 +1889,10 @@
     }
    ],
    "pl": 8.97,
-   "preco": 54.25,
+   "preco": 54.32,
    "pvp": 2.25,
    "url": "https://brapi.dev/quote/BPAC11",
-   "var": -1.72,
+   "var": 0.13,
    "velas": [
     {
      "c": 50.13,
@@ -2628,10 +2630,11 @@
      "c": 54.25,
      "v": 5786300
     }
-   ]
+   ],
+   "obs": "cotação das 12h43"
   },
   "CXSE3": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 7.42,
    "fonte": "brapi.dev",
    "hist": [
@@ -2761,10 +2764,10 @@
     }
    ],
    "pl": 12.28,
-   "preco": 18.62,
+   "preco": 18.72,
    "pvp": 4.0,
    "url": "https://brapi.dev/quote/CXSE3",
-   "var": -0.96,
+   "var": 0.54,
    "velas": [
     {
      "c": 18.45,
@@ -3502,10 +3505,11 @@
      "c": 18.62,
      "v": 3689600
     }
-   ]
+   ],
+   "obs": "cotação das 12h44"
   },
   "HGLG11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 9.22,
    "fonte": "brapi.dev",
    "hist": [
@@ -3546,7 +3550,7 @@
      "p": 146.91
     }
    ],
-   "preco": 146.91,
+   "preco": 148.41,
    "pvp": 0.88,
    "ultimoRend": {
     "dataCom": "2026-11-30",
@@ -3554,7 +3558,7 @@
     "valor": 1.17
    },
    "url": "https://brapi.dev/quote/HGLG11",
-   "var": -0.06,
+   "var": 1.02,
    "velas": [
     {
      "c": 145.55,
@@ -4293,10 +4297,10 @@
      "v": 111002
     }
    ],
-   "obs": "DY, P/VP e rendimento do Funds Explorer"
+   "obs": "cotação das 12h44; DY, P/VP e rendimento do Funds Explorer"
   },
   "ITUB4": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 2.39,
    "fonte": "brapi.dev",
    "hist": [
@@ -4426,10 +4430,10 @@
     }
    ],
    "pl": 7.75,
-   "preco": 38.86,
+   "preco": 38.81,
    "pvp": 1.79,
    "url": "https://brapi.dev/quote/ITUB4",
-   "var": -0.79,
+   "var": -0.13,
    "velas": [
     {
      "c": 39,
@@ -5167,10 +5171,11 @@
      "c": 38.86,
      "v": 19542200
     }
-   ]
+   ],
+   "obs": "cotação das 12h43"
   },
   "KNCR11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 13.27,
    "fonte": "brapi.dev",
    "hist": [
@@ -5211,7 +5216,7 @@
      "p": 103.0
     }
    ],
-   "preco": 103.0,
+   "preco": 103.71,
    "pvp": 1.0,
    "ultimoRend": {
     "dataCom": "2026-11-30",
@@ -5219,7 +5224,7 @@
     "valor": 1.0
    },
    "url": "https://brapi.dev/quote/KNCR11",
-   "var": 0.68,
+   "var": 0.69,
    "velas": [
     {
      "c": 105.6,
@@ -5958,10 +5963,10 @@
      "v": 204098
     }
    ],
-   "obs": "DY, P/VP e rendimento do Funds Explorer"
+   "obs": "cotação das 12h44; DY, P/VP e rendimento do Funds Explorer"
   },
   "KNRI11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 8.69,
    "fonte": "brapi.dev",
    "hist": [
@@ -6002,7 +6007,7 @@
      "p": 155.2
     }
    ],
-   "preco": 155.2,
+   "preco": 157.36,
    "pvp": 0.94,
    "ultimoRend": {
     "dataCom": "2026-11-30",
@@ -6010,7 +6015,7 @@
     "valor": 1.1
    },
    "url": "https://brapi.dev/quote/KNRI11",
-   "var": 0.52,
+   "var": 1.39,
    "velas": [
     {
      "c": 152.18,
@@ -6749,10 +6754,10 @@
      "v": 41237
     }
    ],
-   "obs": "DY, P/VP e rendimento do Funds Explorer"
+   "obs": "cotação das 12h44; DY, P/VP e rendimento do Funds Explorer"
   },
   "KNSC11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 13.57,
    "fonte": "brapi.dev",
    "hist": [
@@ -6793,7 +6798,7 @@
      "p": 8.26
     }
    ],
-   "preco": 8.26,
+   "preco": 8.34,
    "pvp": 0.92,
    "ultimoRend": {
     "dataCom": "2026-11-30",
@@ -6801,7 +6806,7 @@
     "valor": 0.08
    },
    "url": "https://brapi.dev/quote/KNSC11",
-   "var": 0.98,
+   "var": 0.97,
    "velas": [
     {
      "c": 8.96,
@@ -7540,10 +7545,10 @@
      "v": 1008215
     }
    ],
-   "obs": "DY, P/VP e rendimento do Funds Explorer"
+   "obs": "cotação das 12h44; DY, P/VP e rendimento do Funds Explorer"
   },
   "NASD11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "fonte": "brapi.dev",
    "hist": [
     {
@@ -7671,9 +7676,9 @@
      "p": 21.71
     }
    ],
-   "preco": 21.71,
+   "preco": 21.78,
    "url": "https://brapi.dev/quote/NASD11",
-   "var": -0.82,
+   "var": 0.41,
    "velas": [
     {
      "c": 21.23,
@@ -8414,10 +8419,11 @@
    ],
    "dy": null,
    "pl": null,
-   "pvp": null
+   "pvp": null,
+   "obs": "cotação das 12h44"
   },
   "PVBI11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 7.98,
    "fonte": "brapi.dev",
    "hist": [
@@ -8458,7 +8464,7 @@
      "p": 61.31
     }
    ],
-   "preco": 61.31,
+   "preco": 62.53,
    "pvp": 0.58,
    "ultimoRend": {
     "dataCom": "2026-11-30",
@@ -8466,7 +8472,7 @@
     "valor": 0.37
    },
    "url": "https://brapi.dev/quote/PVBI11",
-   "var": 1.34,
+   "var": 1.99,
    "velas": [
     {
      "c": 65.34,
@@ -9205,10 +9211,10 @@
      "v": 58967
     }
    ],
-   "obs": "DY, P/VP e rendimento do Funds Explorer"
+   "obs": "cotação das 12h44; DY, P/VP e rendimento do Funds Explorer"
   },
   "QQQM": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "fonte": "brapi.dev",
    "hist": [
     {
@@ -9272,9 +9278,9 @@
      "p": 275.61
     }
    ],
-   "preco": 275.61,
+   "preco": 276.73,
    "url": "https://brapi.dev/quote/QQQM",
-   "var": -1.29,
+   "var": 0.41,
    "velas": [
     {
      "c": 295.83,
@@ -10032,10 +10038,10 @@
    "dy": null,
    "pl": null,
    "pvp": null,
-   "obs": "cotação das 18h00 de Brasília, pode incluir o after-market"
+   "obs": "cotação das 12h44 de Brasília"
   },
   "RBRP11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 9.77,
    "fonte": "brapi.dev",
    "hist": [
@@ -10076,7 +10082,7 @@
      "p": 46.65
     }
    ],
-   "preco": 46.65,
+   "preco": 47.9,
    "pvp": 0.57,
    "ultimoRend": {
     "dataCom": "2026-12-07",
@@ -10084,7 +10090,7 @@
     "valor": 0.35
    },
    "url": "https://brapi.dev/quote/RBRP11",
-   "var": 0.15,
+   "var": 2.68,
    "velas": [
     {
      "c": 42.84,
@@ -10823,10 +10829,10 @@
      "v": 9761
     }
    ],
-   "obs": "DY, P/VP e rendimento do Funds Explorer"
+   "obs": "cotação das 12h44; DY, P/VP e rendimento do Funds Explorer"
   },
   "VALE3": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 3.7,
    "fonte": "brapi.dev",
    "hist": [
@@ -10956,10 +10962,10 @@
     }
    ],
    "pl": 111.44,
-   "preco": 54.94,
+   "preco": 54.81,
    "pvp": 1.22,
    "url": "https://brapi.dev/quote/VALE3",
-   "var": -1.45,
+   "var": -0.24,
    "velas": [
     {
      "c": 74.4,
@@ -11697,10 +11703,11 @@
      "c": 54.94,
      "v": 13767900
     }
-   ]
+   ],
+   "obs": "cotação das 12h43"
   },
   "XPLG11": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "dy": 11.88,
    "fonte": "brapi.dev",
    "hist": [
@@ -11741,7 +11748,7 @@
      "p": 83.4
     }
    ],
-   "preco": 83.4,
+   "preco": 84.9,
    "pvp": 0.8,
    "ultimoRend": {
     "dataCom": "2026-11-30",
@@ -11749,7 +11756,7 @@
     "valor": 0.82
    },
    "url": "https://brapi.dev/quote/XPLG11",
-   "var": 0.72,
+   "var": 1.8,
    "velas": [
     {
      "c": 89.91,
@@ -12488,10 +12495,10 @@
      "v": 71606
     }
    ],
-   "obs": "DY, P/VP e rendimento do Funds Explorer"
+   "obs": "cotação das 12h44; DY, P/VP e rendimento do Funds Explorer"
   }
  },
- "atualizadoEm": "2026-12-22T19:05:00-03:00",
+ "atualizadoEm": "2026-12-23T12:47:00-03:00",
  "fechamento": "2026-12-22",
  "indicadores": {
   "cdi": {
