@@ -1,6 +1,30 @@
 {
- "atualizadoEm": "2026-12-24T18:50:00-03:00",
+ "atualizadoEm": "2026-12-25T12:55:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-23-fazenda",
+   "data": "2026-12-23",
+   "tema": "politica",
+   "titulo": "Trabuco confirma equipe da Fazenda com Pessôa, Salto e Laura Carvalho",
+   "resumo": "O futuro ministro anunciou os principais nomes que assumem em janeiro de 2027, depois de reunião com Lula. Receita Federal e PGFN mantêm os atuais comandos.",
+   "texto": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, confirmou na quarta-feira (23) os nomes da equipe que assume a pasta em janeiro de 2027, segundo a Agência Estado, publicada pelo O Povo. O anúncio veio depois de reunião com o presidente Lula no Palácio da Alvorada.\n\nO economista Samuel Pessôa vai para a Secretaria de Política Econômica, George Santoro para a Secretaria-Executiva e Laura Carvalho para a Secretaria de Reformas Econômicas. Felipe Salto, que deixou o posto de economista-chefe da Warren Investimentos, assume o Tesouro Nacional. Rodrigo Toneto fica com a chefia de gabinete e Bráulio Borges será subsecretário de Política Econômica.\n\nO secretário da Receita Federal, Robinson Barreirinhas, e a procuradora-geral da Fazenda Nacional, Anelize de Almeida, continuam nos cargos. As secretarias de Prêmios e Apostas e de Mercado de Carbono também mantêm seus atuais titulares.\n\nNo pregão do mesmo dia, o mercado reagiu bem aos nomes, segundo o Money Times: o Ibovespa subiu 0,63% e o dólar recuou. O primeiro desafio da nova equipe deve ser o ajuste do Orçamento de 2027 e as medidas para as contas públicas.",
+   "fonte": "O Povo (Agência Estado)",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/23/trabuco-confirma-composicao-de-parte-de-seu-ministerio-depois-de-aval-de-lula.html",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem vê com otimismo",
+     "diz": "Os nomes têm perfil técnico e reputação no mercado, como Pessôa e Salto, o que pode reduzir o prêmio de risco e dar mais credibilidade às metas fiscais."
+    },
+    {
+     "quem": "Quem vê com cautela",
+     "diz": "Equipe boa não resolve sozinha: a decisão final é do presidente, e uma equipe com visões econômicas diferentes pode ter dificuldade para aprovar cortes de gastos num governo de coalizão."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-indulto",
    "data": "2026-12-23",
@@ -221,87 +245,6 @@
     "PVBI11",
     "RBRP11"
    ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-17-bolsa",
-   "data": "2026-12-17",
-   "tema": "macro",
-   "titulo": "Dólar cai 1,7% e Ibovespa sobe 0,9% com rali de tecnologia lá fora",
-   "resumo": "A bolsa fechou aos 165.026 pontos e o dólar recuou para R$ 5,677, num dia de apetite global por risco. O Nasdaq subiu 4,1%, puxado por chips e inteligência artificial.",
-   "texto": "O Ibovespa fechou a quinta-feira em alta de 0,87%, aos 165.026 pontos, no segundo dia seguido de ganhos. O índice oscilou entre 163.644 e 165.829 pontos, com giro de R$ 29,3 bilhões, segundo o BPMoney.\n\nO impulso veio de fora. Em Nova York, o Nasdaq disparou 4,14%, o S&P 500 subiu 3,19% e o Dow Jones 2,19%, com as ações de semicondutores animadas por notícias de possível ampliação da cooperação entre Estados Unidos e China no mercado de chips; a Nvidia subiu perto de 10%. O petróleo também avançou cerca de 4%, com o Brent a US$ 89,66, o que ajudou a Petrobras.\n\nO dólar comercial caiu 1,72%, para R$ 5,677, acompanhando a fraqueza da moeda americana no exterior: o índice DXY recuou 0,55%. Para o gestor ouvido pelo site, a queda reflete o maior apetite por risco no mundo todo.\n\nNo Brasil, o dia também teve o Relatório de Política Monetária do Banco Central, que cortou pela metade a projeção de crescimento do PIB de 2027, e a aprovação do Orçamento de 2027 na comissão mista do Congresso.",
-   "nota": "QQQM subiu 4,5% e NASD11 2,4% com o Nasdaq; as ações da carteira tiveram altas menores, e BBAS3 caiu 0,9%.",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-087-fecha-165-mil-pontos-dolar-recua/",
-   "ativos": [
-    "QQQM",
-    "NASD11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-17-rpm",
-   "data": "2026-12-17",
-   "tema": "macro",
-   "titulo": "BC corta pela metade a previsão do PIB de 2027, para 0,7%",
-   "resumo": "O Relatório de Política Monetária reduziu o crescimento esperado para 2027 de 1,4% para 0,7% e não vê a inflação no centro da meta antes de 2029. No horizonte que guia os juros, o IPCA previsto é de 3,6%.",
-   "texto": "O Banco Central reduziu de 1,4% para 0,7% a projeção de crescimento do PIB em 2027, no Relatório de Política Monetária divulgado nesta quinta-feira (17), segundo a Folhapress, publicada em O Tempo. Para 2026, a estimativa passou de 1,8% para 1,7%, por causa de um segundo semestre mais fraco do que o esperado.\n\nO BC atribui a revisão aos juros altos por mais tempo, à pouca folga na capacidade de produção, à perda de força dos estímulos fiscal e de crédito e a um cenário externo mais adverso. Também cita o choque de alimentos associado ao El Niño e a adaptação das empresas ao fim da escala 6x1. Do lado positivo, menciona o Bolsa Família maior e a proibição das bets.\n\nNa inflação, o BC não espera o IPCA no centro da meta de 3% antes do segundo trimestre de 2029. No segundo trimestre de 2028, o período que orienta as decisões de juros, a projeção é de 3,6%.\n\nA projeção do BC para 2027 é igual à do boletim Focus e bem abaixo dos 1,8% previstos pelo Ministério da Fazenda. A Selic está em 13,75% e a próxima reunião do Copom fica para 2027.",
-   "nota": "Economia mais fraca com juros altos tende a pesar sobre crédito e lucro dos bancos, como BBAS3 e ITUB4.",
-   "fonte": "O Tempo (Folhapress)",
-   "url": "https://www.otempo.com.br/economia/2026/12/17/banco-central-reduz-pela-metade-a-projecao-de-crescimento-do-pib-em-2027-quase-estagnado",
-   "ativos": [
-    "BBAS3",
-    "ITUB4"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-17-orcamento",
-   "data": "2026-12-17",
-   "tema": "politica",
-   "titulo": "Congresso aprova Orçamento de 2027 com R$ 68,7 bi em emendas",
-   "resumo": "Em votação simbólica, deputados e senadores aprovaram a LOA e a LDO de 2027, que seguem para sanção. O texto traz o maior volume de emendas desde 2014 e conta com receita do imposto maior sobre o lucro dos bancos.",
-   "texto": "O Congresso aprovou na noite de quinta-feira (17), em sessão conjunta, o Orçamento da União de 2027 e a Lei de Diretrizes Orçamentárias. Os dois textos passaram em votação simbólica, com voto contrário do Novo, e seguem para a sanção do presidente Lula, segundo a Agência Senado e O Tempo.\n\nO Orçamento reserva R$ 68,7 bilhões para emendas parlamentares, o maior valor desde 2014, quando o pagamento dessas indicações passou a ser obrigatório. Desse total, R$ 57,4 bilhões são emendas individuais e de bancadas e comissões. A proposta original do governo previa R$ 44,8 bilhões.\n\nO texto incorpora o pacote de ajuste fiscal aprovado neste mês, que inclui corte de benefícios tributários, taxação das big techs e aumento do imposto sobre o lucro dos bancos. Descontados os repasses a estados e municípios, o ganho de receita para a União é estimado em R$ 31,5 bilhões, e o relatório prevê superávit primário de R$ 43,8 bilhões. O salário mínimo fica em R$ 1.743.\n\nO corte de 10% nas emendas previsto no ajuste fiscal não entrou no texto: caberá ao governo aplicá-lo durante 2027, por bloqueio de verbas. A LDO também abriu exceção para corrigir o auxílio-moradia de parlamentares e garantiu as emendas de 129 deputados e senadores que não se reelegeram. O próximo passo é a sanção, que pode vir com vetos.",
-   "nota": "O imposto maior sobre o lucro dos bancos, que ajuda a fechar a conta, atinge BBAS3, ITUB4 e BPAC11.",
-   "fonte": "Agência Senado",
-   "url": "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/congresso-nacional-aprova-orcamento-de-2027-e-analisa-vetos-presidenciais",
-   "ativos": [
-    "BBAS3",
-    "ITUB4",
-    "BPAC11"
-   ],
-   "tipo": "fato",
-   "tese": "observar",
-   "confirma": true,
-   "contraponto": "as emendas levam recursos a obras e serviços locais que Brasília não enxerga, e o superávit previsto fica acima da meta mesmo com elas.",
-   "leituras": [
-    {
-     "quem": "Defensores do texto",
-     "diz": "O Orçamento cumpre a meta fiscal com folga, preserva programas sociais e dá a deputados e senadores, eleitos pelos estados, voz sobre onde o dinheiro é gasto."
-    },
-    {
-     "quem": "Críticos do texto",
-     "diz": "O ajuste fiscal virou aumento de imposto para pagar emendas recordes, enquanto programas como o Pé-de-Meia perdem verba e o corte das emendas fica para depois."
-    }
-   ]
-  },
-  {
-   "id": "2026-12-17-bce",
-   "data": "2026-12-17",
-   "tema": "macro",
-   "titulo": "Banco Central Europeu sobe juros em 0,25 ponto",
-   "resumo": "O BCE elevou as três taxas básicas em 0,25 ponto, levando a taxa de depósito a 2,75%. A justificativa é o choque de energia que começou em março e se mostrou mais persistente.",
-   "texto": "O Banco Central Europeu decidiu nesta quinta-feira (17) aumentar em 0,25 ponto percentual as suas três taxas básicas de juros. Com isso, a taxa de depósito vai a 2,75%, a das operações principais de refinanciamento a 2,90% e a da facilidade de empréstimo a 3,15%, a partir de 23 de dezembro, segundo o comunicado oficial.\n\nO BCE explicou que o choque nos preços de energia iniciado em março ficou mais persistente nos últimos meses e deve gerar pressões de inflação mais fortes, sobretudo no curto prazo. A alta era esperada: a agenda do InfoMoney já trazia a projeção do Bradesco de 0,25 ponto, para 2,75%.\n\nPara o Brasil, juros mais altos na Europa e nos Estados Unidos tendem a fortalecer o dólar e a tornar mais caro o dinheiro para países emergentes. No mesmo dia, o Banco Central brasileiro publica o Relatório de Política Monetária, uma semana depois de manter a Selic em 13,75%, e o Banco da Inglaterra também anuncia a sua decisão.",
-   "nota": "Juros mais altos lá fora costumam pesar sobre o real e sobre ações de crescimento, como as do QQQM e do NASD11.",
-   "fonte": "Banco Central Europeu",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html",
-   "ativos": [],
    "tipo": "fato",
    "tese": "nao",
    "confirma": false
