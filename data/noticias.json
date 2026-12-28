@@ -1,6 +1,25 @@
 {
- "atualizadoEm": "2026-12-28T12:58:00-03:00",
+ "atualizadoEm": "2026-12-28T19:05:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-28-bolsa",
+   "data": "2026-12-28",
+   "tema": "macro",
+   "titulo": "Ibovespa fica estável e dólar sobe a R$ 5,68 com ataque a Cuba",
+   "resumo": "A bolsa chegou a cair mais de 1% durante o dia, mas fechou perto da estabilidade, em torno de 167 mil pontos. O dólar subiu 0,57% com a tensão geopolítica.",
+   "texto": "O Ibovespa terminou a segunda-feira praticamente estável, perto dos 167 mil pontos. O BPMoney registrou leve queda de 0,03%, aos 166.942 pontos, enquanto a brapi mostra alta de 0,01%. Durante o pregão, o índice chegou à mínima de 165.166 pontos, mais de 1% abaixo da abertura, antes de recuperar as perdas.\n\nO principal fator de tensão foi o ataque dos Estados Unidos a alvos militares em Cuba, anunciado por Donald Trump. Com a busca por proteção, o dólar à vista subiu 0,57%, para R$ 5,6796. Em Nova York, os três principais índices fecharam em leve queda, com o Nasdaq recuando 0,38%.\n\nO mercado também acompanhou o último Boletim Focus de 2026, que elevou a inflação esperada para este ano a 5,21% e cortou a previsão de crescimento para 1,67%. Entre as ações, Magazine Luiza liderou as altas, e BB Seguridade subiu 1,65%.\n\nO ano tem só mais dois pregões: terça (29) e quarta-feira (30). A B3 fecha no dia 31 e volta a operar em 4 de janeiro.",
+   "nota": "BBSE3 subiu 1,6%; os FIIs de tijolo recuaram, com KNRI11 −2,0% e XPLG11 −1,6%.",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-estavel-dolar-sobe-ataque-eua-cuba/",
+   "ativos": [
+    "BBSE3",
+    "KNRI11",
+    "XPLG11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-28-focus",
    "data": "2026-12-28",
