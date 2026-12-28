@@ -1,6 +1,48 @@
 {
- "atualizadoEm": "2026-12-25T18:50:00-03:00",
+ "atualizadoEm": "2026-12-28T12:58:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-28-focus",
+   "data": "2026-12-28",
+   "tema": "macro",
+   "titulo": "Último Focus do ano: inflação de 2026 sobe a 5,21% e PIB cai a 1,67%",
+   "resumo": "O mercado elevou levemente a previsão de inflação deste ano e cortou a de crescimento, enquanto manteve as projeções de 2027. A Selic esperada para o fim de 2027 seguiu em 12,75%.",
+   "texto": "O Boletim Focus desta segunda-feira (28), o último de 2026, elevou a mediana da inflação deste ano de 5,20% para 5,21%, acima do teto da meta de 4,5%, segundo a Bloomberg Línea e o Monitor do Mercado. A projeção para 2028 subiu pela segunda semana seguida, para 4,10%.\n\nPara 2027, as estimativas ficaram estáveis depois de semanas de piora: IPCA em 5,38%, Selic em 12,75% no fim do ano e dólar em R$ 5,55. Para o fim de 2026, a projeção do câmbio permaneceu em R$ 5,68.\n\nO crescimento da economia em 2026 foi revisado de 1,69% para 1,67%, a segunda queda semanal seguida, e o de 2027 ficou em 0,60%. Pelas projeções, a inflação só volta para baixo do teto da meta em 2028.\n\nO quadro é de inflação persistente e atividade em desaceleração. A Selic está em 13,75% e a próxima reunião do Copom é em 2027. Nesta segunda, segundo a ADVFN, o Ibovespa operava em queda pela manhã, pressionado também pelo ataque dos Estados Unidos a Cuba.",
+   "nota": "Juros altos por mais tempo seguem favorecendo o KNCR11, que acompanha o CDI.",
+   "fonte": "Bloomberg Línea",
+   "url": "https://bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027",
+   "ativos": [
+    "KNCR11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-28-cuba",
+   "data": "2026-12-28",
+   "tema": "politica",
+   "titulo": "EUA bombardeiam alvos militares em Cuba e Brasil condena o ataque",
+   "resumo": "Trump anunciou que aviões americanos atingiram uma instalação militar e um estaleiro naval em Havana. O Itamaraty classificou a ação como violação do direito internacional e pediu o fim imediato das hostilidades.",
+   "texto": "O presidente dos Estados Unidos, Donald Trump, anunciou em uma rede social que aviões de guerra americanos bombardearam instalações militares em Havana, capital de Cuba, segundo a Agência Brasil e a Reuters, publicada pela Forbes Brasil. Trump disse que foram atingidos uma instalação militar e um estaleiro naval e ameaçou um ataque mais forte se Cuba fizer qualquer movimento ofensivo contra os EUA.\n\nO governo brasileiro condenou a ação nesta segunda-feira (28) em nota do Ministério das Relações Exteriores, que a classificou como violação do direito internacional e da Carta da ONU. O Itamaraty pediu o fim imediato das hostilidades e voltou a defender o fim do bloqueio econômico americano à ilha. O presidente Lula se reuniu com o futuro chanceler para discutir o caso.\n\nAs reações internacionais se dividiram: China, Rússia e Irã criticaram o ataque, enquanto Argentina e Colômbia o apoiaram, segundo a Agência Brasil.\n\nNos mercados, segundo a Bloomberg Línea, o dólar subiu e ações de países emergentes caíram com o ataque e com as novas restrições americanas a chips.",
+   "nota": "Tensão geopolítica costuma fortalecer o dólar e pesar sobre a bolsa brasileira.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao",
+   "ativos": [],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false,
+   "leituras": [
+    {
+     "quem": "Quem apoia o ataque",
+     "diz": "O regime cubano é uma ditadura que reprime a própria população e é aliado de adversários dos EUA; agir contra alvos militares protege a segurança da região, como entenderam Argentina e Colômbia."
+    },
+    {
+     "quem": "Quem condena o ataque",
+     "diz": "Bombardear um país soberano sem autorização da ONU nem prova pública de ameaça viola o direito internacional, arrisca escalada na América Latina e piora a situação da população civil cubana."
+    }
+   ]
+  },
   {
    "id": "2026-12-23-fazenda",
    "data": "2026-12-23",
@@ -225,25 +267,6 @@
     "KNCR11",
     "KNRI11",
     "HGLG11"
-   ],
-   "tipo": "fato",
-   "tese": "nao",
-   "confirma": false
-  },
-  {
-   "id": "2026-12-18-bolsa",
-   "data": "2026-12-18",
-   "tema": "macro",
-   "titulo": "Ibovespa fica estável na sexta e dólar cai a R$ 5,66",
-   "resumo": "A bolsa fechou praticamente no zero a zero, aos 165.061 pontos, e o dólar recuou 0,31%. Os investidores pesaram o déficit externo de novembro e o Orçamento de 2027 aprovado na véspera.",
-   "texto": "O Ibovespa terminou a sexta-feira com alta de apenas 0,02%, aos 165.061 pontos, segundo a SpaceMoney. O índice chegou a cair pela manhã, mas recuperou a perda ao longo do dia. O dólar à vista recuou 0,31%, para R$ 5,6603, depois da queda forte de quinta-feira.\n\nNo noticiário, o mercado avaliou o déficit de US$ 4,4 bilhões nas contas externas do Brasil em novembro, divulgado pelo Banco Central, e os desdobramentos do Orçamento de 2027, aprovado pelo Congresso na noite anterior com recorde de emendas parlamentares. O texto ainda depende da sanção presidencial.\n\nOs fundos imobiliários tiveram um dia de recuperação. No meio do pregão, o IFIX subia cerca de 1,5%, depois de fechar a quinta-feira aos 3.425 pontos, com queda de 0,81%, segundo o Status Invest.\n\nCom a semana encerrada, o Ibovespa termina estes cinco pregões perto dos 165 mil pontos, depois de uma sequência de quedas no início do período. A próxima semana é mais curta para a bolsa por causa do Natal: a B3 não abre na véspera nem no dia 25.",
-   "nota": "Os FIIs da carteira subiram quase todos, com XPLG11 +4,2% e PVBI11 +2,2%; RBRP11 caiu 2,1%.",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/economia/macroeconomia/ibovespa-estavel-dolar-recua-bolsas-eua",
-   "ativos": [
-    "XPLG11",
-    "PVBI11",
-    "RBRP11"
    ],
    "tipo": "fato",
    "tese": "nao",
