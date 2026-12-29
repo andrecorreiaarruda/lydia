@@ -1,6 +1,44 @@
 {
- "atualizadoEm": "2026-12-29T12:57:00-03:00",
+ "atualizadoEm": "2026-12-29T19:05:00-03:00",
  "itens": [
+  {
+   "id": "2026-12-29-bb",
+   "data": "2026-12-29",
+   "tema": "carteira",
+   "titulo": "Banco do Brasil confirma Rossano Maranhão na presidência",
+   "resumo": "Em fato relevante, o BB informou que Maranhão vai suceder Tarciana Medeiros no novo mandato de Lula. A ação subiu 2,5% no dia.",
+   "texto": "O Banco do Brasil confirmou nesta terça-feira (29), em fato relevante enviado ao mercado, que o economista Rossano Maranhão será o novo presidente do banco, segundo o ABCD News e o Money Times. Ele vai suceder Tarciana Medeiros, primeira mulher a comandar a instituição, durante o novo mandato do presidente Lula, que começa em 5 de janeiro de 2027.\n\nA indicação foi comunicada por ofício do Ministério da Fazenda e ainda precisa passar pelos órgãos de governança do banco, como exige a lei. Até lá, Tarciana continua no cargo. Maranhão já presidiu o BB em 2004, no primeiro governo Lula.\n\nO nome circulava desde o início de dezembro, e o banco havia dito à CVM que não tinha recebido comunicação oficial. A confirmação animou o mercado: a ação BBAS3 subiu 2,5% e fechou a R$ 14,92, e o Ibovespa renovou a máxima do dia logo depois da notícia.\n\nO novo presidente assume um banco com lucro em queda forte em 2026 e ação negociada a menos da metade do valor patrimonial. A tarefa principal apontada pela imprensa é recuperar a rentabilidade.",
+   "nota": "BBAS3 está na carteira: a troca de comando é o principal fato do papel no ano e vale acompanhar os primeiros sinais da nova gestão.",
+   "fonte": "ABCD News",
+   "url": "https://www.abcdnews.com.br/noticia/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-a-presidencia",
+   "ativos": [
+    "BBAS3",
+    "BBSE3"
+   ],
+   "tipo": "fato",
+   "tese": "observar",
+   "confirma": false
+  },
+  {
+   "id": "2026-12-29-bolsa",
+   "data": "2026-12-29",
+   "tema": "macro",
+   "titulo": "Ibovespa sobe 0,7% com troca no Banco do Brasil",
+   "resumo": "A bolsa fechou aos 168.225 pontos, puxada pelo BB após a confirmação de Rossano Maranhão. O dólar ficou estável, a R$ 5,6778.",
+   "texto": "O Ibovespa fechou a terça-feira em alta de 0,74%, aos 168.225 pontos, segundo o Money Times. O índice chegou a subir 1,10% e a marcar 168.810 pontos logo depois da notícia da troca no comando do Banco do Brasil, que levou BBAS3 a liderar as altas entre os bancos. A ação chegou a entrar em leilão na B3, mecanismo que pausa a negociação quando o preço oscila demais em pouco tempo.\n\nO dólar à vista recuou 0,03%, para R$ 5,6778. Em Nova York, as bolsas fecharam em leve queda à espera da ata do Federal Reserve, com o Nasdaq recuando 0,62%. O petróleo caiu cerca de 1%.\n\nNo noticiário, o IBGE informou que a taxa de desemprego ficou em 5% no trimestre até novembro, a menor da série histórica. Os FIIs da carteira subiram em bloco, e a BB Seguridade avançou 1,8%.\n\nQuarta-feira (30) é o último pregão de 2026. A B3 fecha no dia 31 e reabre em 4 de janeiro.",
+   "nota": "BBAS3 +2,5%, BBSE3 +1,8% e RBRP11 +2,0%; VALE3 −0,7%.",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/",
+   "ativos": [
+    "BBAS3",
+    "BBSE3",
+    "KNRI11",
+    "RBRP11"
+   ],
+   "tipo": "fato",
+   "tese": "nao",
+   "confirma": false
+  },
   {
    "id": "2026-12-29-btg",
    "data": "2026-12-29",
